@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-11-27T15:06:34.175Z",
+  "actualizado": "2026-11-28T14:13:31.928Z",
   "codigoPostal": "48950",
   "almacen": "4293",
   "totalProductos": 4412,
@@ -31376,7 +31376,7 @@
       "pesoAproximado": true,
       "sección": "Cuidado del cabello",
       "subcategoria": "Gomina y cera",
-      "imagen": "https://prod-mercadona.imgix.net/images/b702bec08a5a52f3a433041a9d5002e9.jpg?fit=crop&h=300&w=300",
+      "imagen": "https://prod-mercadona.imgix.net/images/9054278c08e4bfa60c3c1f42ed10085c.jpg?fit=crop&h=300&w=300",
       "url": "https://tienda.mercadona.es/product/17986/gel-fijador-cabello-con-aloe-vera-nature-deliplus-0-alcohol-bote",
       "disponible": true
     },
@@ -40213,6 +40213,22 @@
       "disponible": true
     },
     {
+      "productoId": "85845",
+      "nombre": "Mantecado de cacao sin gluten La Muralla",
+      "precio": 0.22,
+      "precioReferencia": 5.5,
+      "formato": "Envase",
+      "unidadesTotales": 0,
+      "tamañoUnidad": 0.04,
+      "formatoUnidad": "kg",
+      "pesoAproximado": true,
+      "sección": "Panadería y pastelería",
+      "subcategoria": "Polvorones y mazapanes",
+      "imagen": "https://prod-mercadona.imgix.net/images/ba2b8c7f775d87bbfa96a8085ba743db.jpg?fit=crop&h=300&w=300",
+      "url": "https://tienda.mercadona.es/product/85845/mantecado-cacao-sin-gluten-muralla",
+      "disponible": true
+    },
+    {
       "productoId": "85733",
       "nombre": "Mantecado de canela La Muralla",
       "precio": 0.22,
@@ -40258,6 +40274,22 @@
       "subcategoria": "Polvorones y mazapanes",
       "imagen": "https://prod-mercadona.imgix.net/images/4d0d32b502951758c0da1a255db1e7e4.jpg?fit=crop&h=300&w=300",
       "url": "https://tienda.mercadona.es/product/85725/mantecado-limon-muralla",
+      "disponible": true
+    },
+    {
+      "productoId": "85780",
+      "nombre": "Mantecado de limón sin azúcar añadido La Muralla",
+      "precio": 0.25,
+      "precioReferencia": 5.5,
+      "formato": "Envase",
+      "unidadesTotales": 0,
+      "tamañoUnidad": 0.045,
+      "formatoUnidad": "kg",
+      "pesoAproximado": true,
+      "sección": "Panadería y pastelería",
+      "subcategoria": "Polvorones y mazapanes",
+      "imagen": "https://prod-mercadona.imgix.net/images/925d0bd86ade30a98278d3593af1f44b.jpg?fit=crop&h=300&w=300",
+      "url": "https://tienda.mercadona.es/product/85780/mantecado-limon-sin-azucar-anadido-muralla",
       "disponible": true
     },
     {
@@ -41538,22 +41570,6 @@
       "subcategoria": "Cejas",
       "imagen": "https://prod-mercadona.imgix.net/images/b7913f0cc16962e7b279e0a2e802d7bc.jpg?fit=crop&h=300&w=300",
       "url": "https://tienda.mercadona.es/product/21932/mascara-cejas-deliplus-02-marron-medio",
-      "disponible": true
-    },
-    {
-      "productoId": "21930",
-      "nombre": "Máscara de cejas Fixing Gel Deliplus transparente",
-      "precio": 4.25,
-      "precioReferencia": 4.25,
-      "formato": "ud.",
-      "unidadesTotales": 1,
-      "tamañoUnidad": 0.005,
-      "formatoUnidad": "l",
-      "pesoAproximado": true,
-      "sección": "Maquillaje",
-      "subcategoria": "Cejas",
-      "imagen": "https://prod-mercadona.imgix.net/images/8f9820cce8273766542fa0382a5b47d0.jpg?fit=crop&h=300&w=300",
-      "url": "https://tienda.mercadona.es/product/21930/mascara-cejas-fixing-gel-deliplus-transparente",
       "disponible": true
     },
     {
@@ -45840,7 +45856,7 @@
       "pesoAproximado": true,
       "sección": "Congelados",
       "subcategoria": "Carne",
-      "imagen": "https://prod-mercadona.imgix.net/images/2e7559503c6fff46be1fd14fe9d24240.jpg?fit=crop&h=300&w=300",
+      "imagen": "https://prod-mercadona.imgix.net/images/caa216f2191a00c8f2a70ad2883d0908.jpg?fit=crop&h=300&w=300",
       "url": "https://tienda.mercadona.es/product/4072/paletilla-lechal-entera-congelada-pieza",
       "disponible": true
     },
@@ -56597,22 +56613,6 @@
       "disponible": true
     },
     {
-      "productoId": "50935",
-      "nombre": "Queso tierno de vaca Hacendado",
-      "precio": 6,
-      "precioReferencia": 5.715,
-      "formato": "Pieza",
-      "unidadesTotales": 0,
-      "tamañoUnidad": 1.05,
-      "formatoUnidad": "kg",
-      "pesoAproximado": true,
-      "sección": "Charcutería y quesos",
-      "subcategoria": "Queso tierno",
-      "imagen": "https://prod-mercadona.imgix.net/images/6321f051781cee8452a9a4437ddef8df.jpg?fit=crop&h=300&w=300",
-      "url": "https://tienda.mercadona.es/product/50935/queso-tierno-vaca-hacendado-pieza",
-      "disponible": true
-    },
-    {
       "productoId": "50916",
       "nombre": "Queso tierno de vaca Hacendado cortado en cuñitas",
       "precio": 2.56,
@@ -58096,7 +58096,7 @@
       "pesoAproximado": true,
       "sección": "Agua y refrescos",
       "subcategoria": "Cola sin cafeína",
-      "imagen": "https://prod-mercadona.imgix.net/images/d1fc468acb8aa7ed4e1a9383e2fb466d.jpg?fit=crop&h=300&w=300",
+      "imagen": "https://prod-mercadona.imgix.net/images/b78be9ff312139f4672d4da073f32a22.jpg?fit=crop&h=300&w=300",
       "url": "https://tienda.mercadona.es/product/27559/refresco-coca-cola-zero-zero-lata",
       "disponible": true
     },
@@ -61655,8 +61655,8 @@
     {
       "productoId": "81100.2",
       "nombre": "Sardina limpia sin cabeza",
-      "precio": 1.19,
-      "precioReferencia": 5.95,
+      "precio": 0.99,
+      "precioReferencia": 4.95,
       "formato": "Granel",
       "unidadesTotales": 0,
       "tamañoUnidad": 0.2,
@@ -61671,8 +61671,8 @@
     {
       "productoId": "81100.1",
       "nombre": "Sardina sin limpiar",
-      "precio": 1.19,
-      "precioReferencia": 5.95,
+      "precio": 0.99,
+      "precioReferencia": 4.95,
       "formato": "Granel",
       "unidadesTotales": 0,
       "tamañoUnidad": 0.2,
@@ -62882,6 +62882,22 @@
       "subcategoria": "Queso tierno",
       "imagen": "https://prod-mercadona.imgix.net/images/ec36a5940e8d66756ef40258781861d1.jpg?fit=crop&h=300&w=300",
       "url": "https://tienda.mercadona.es/product/18440/snack-queso-madurado-vaca-hacendado-paquete",
+      "disponible": true
+    },
+    {
+      "productoId": "12996",
+      "nombre": "Snack frito Binkies sabor queso Hacendado",
+      "precio": 1,
+      "precioReferencia": 12.5,
+      "formato": "Paquete",
+      "unidadesTotales": 0,
+      "tamañoUnidad": 0.08,
+      "formatoUnidad": "kg",
+      "pesoAproximado": true,
+      "sección": "Aperitivos",
+      "subcategoria": "Snacks",
+      "imagen": "https://prod-mercadona.imgix.net/images/3d664c9fbf0f61f7c0c172b379ac99b0.jpg?fit=crop&h=300&w=300",
+      "url": "https://tienda.mercadona.es/product/12996/snack-frito-binkies-sabor-queso-hacendado-paquete",
       "disponible": true
     },
     {
@@ -66114,22 +66130,6 @@
       "subcategoria": "Tomate",
       "imagen": "https://prod-mercadona.imgix.net/images/f57a95e6f3f0cce02e36ec9bd75cbfc9.jpg?fit=crop&h=300&w=300",
       "url": "https://tienda.mercadona.es/product/16022/tomate-troceado-pelado-hacendado-freir-bote",
-      "disponible": true
-    },
-    {
-      "productoId": "69971",
-      "nombre": "Tomates",
-      "precio": 4.2,
-      "precioReferencia": 2.1,
-      "formato": "Malla",
-      "unidadesTotales": 0,
-      "tamañoUnidad": 2,
-      "formatoUnidad": "kg",
-      "pesoAproximado": true,
-      "sección": "Fruta y verdura",
-      "subcategoria": "Tomate",
-      "imagen": "https://prod-mercadona.imgix.net/images/8d8b0344fdd594338795d6d4e7f496aa.jpg?fit=crop&h=300&w=300",
-      "url": "https://tienda.mercadona.es/product/69971/tomates-malla",
       "disponible": true
     },
     {
@@ -70391,8 +70391,8 @@
     {
       "productoId": "5250",
       "nombre": "Zumo de naranja recién exprimido Hacendado",
-      "precio": 2.75,
-      "precioReferencia": 11,
+      "precio": 1.95,
+      "precioReferencia": 7.8,
       "formato": "Botella",
       "unidadesTotales": 0,
       "tamañoUnidad": 0.25,
@@ -70407,8 +70407,8 @@
     {
       "productoId": "3363",
       "nombre": "Zumo de naranja recién exprimido Hacendado",
-      "precio": 3.95,
-      "precioReferencia": 7.9,
+      "precio": 2.95,
+      "precioReferencia": 5.9,
       "formato": "Botella",
       "unidadesTotales": 0,
       "tamañoUnidad": 0.5,
@@ -70423,8 +70423,8 @@
     {
       "productoId": "3362",
       "nombre": "Zumo de naranja recién exprimido Hacendado",
-      "precio": 5.95,
-      "precioReferencia": 5.95,
+      "precio": 4.95,
+      "precioReferencia": 4.95,
       "formato": "Botella",
       "unidadesTotales": 0,
       "tamañoUnidad": 1,
