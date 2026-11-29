@@ -1,8 +1,8 @@
 {
-  "actualizado": "2026-11-28T14:13:31.928Z",
+  "actualizado": "2026-11-29T14:16:09.252Z",
   "codigoPostal": "48950",
   "almacen": "4293",
-  "totalProductos": 4412,
+  "totalProductos": 4411,
   "productos": [
     {
       "productoId": "40339",
@@ -38962,22 +38962,6 @@
       "subcategoria": "Embutido",
       "imagen": "https://prod-mercadona.imgix.net/images/435b9b2aa7b8fcafab0c64763e5a5fe9.jpeg?fit=crop&h=300&w=300",
       "url": "https://tienda.mercadona.es/product/6040/longaniza-magro-fresca-bandeja",
-      "disponible": true
-    },
-    {
-      "productoId": "17941",
-      "nombre": "Lote 12 Makeup Essentials Express Deliplus",
-      "precio": 14,
-      "precioReferencia": 14,
-      "formato": "Envase",
-      "unidadesTotales": 0,
-      "tamañoUnidad": 1,
-      "formatoUnidad": "ud",
-      "pesoAproximado": true,
-      "sección": "Maquillaje",
-      "subcategoria": "Pintalabios cremoso y brillos",
-      "imagen": "https://prod-mercadona.imgix.net/images/8569439d81874de4f21a2fc018c7cba9.jpg?fit=crop&h=300&w=300",
-      "url": "https://tienda.mercadona.es/product/17941/lote-12-makeup-essentials-express-deliplus",
       "disponible": true
     },
     {
