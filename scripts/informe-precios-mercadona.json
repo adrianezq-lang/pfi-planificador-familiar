@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-03T05:04:01.085Z",
+  "actualizado": "2026-12-04T05:59:23.153Z",
   "codigoPostal": "48950",
   "almacen": "4293",
   "totalObjetivos": 61,
@@ -80,7 +80,7 @@
       "ingrediente": "Patatas",
       "productoId": "69099",
       "nombreComercial": "Patatas",
-      "precio": 5.3,
+      "precio": 4.3,
       "puntuacion": 10000
     },
     {
@@ -192,7 +192,7 @@
       "ingrediente": "Dorada",
       "productoId": "81234.1",
       "nombreComercial": "Dorada limpia con cabeza",
-      "precio": 4.08,
+      "precio": 3.85,
       "puntuacion": 10000
     },
     {

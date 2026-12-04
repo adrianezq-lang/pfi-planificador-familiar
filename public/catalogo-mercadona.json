@@ -1,8 +1,8 @@
 {
-  "actualizado": "2026-12-03T05:02:40.775Z",
+  "actualizado": "2026-12-04T05:58:11.812Z",
   "codigoPostal": "48950",
   "almacen": "4293",
-  "totalProductos": 4438,
+  "totalProductos": 4436,
   "productos": [
     {
       "productoId": "40339",
@@ -1286,7 +1286,7 @@
     },
     {
       "productoId": "40315",
-      "nombre": "Activador Blanqueante ropa blanca Oxi Active Bosque Verde en polvo",
+      "nombre": "Activador quitamanchas ropa blanca Oxi Active Bosque Verde en polvo",
       "precio": 3.25,
       "precioReferencia": 3.25,
       "formato": "Bote",
@@ -1318,7 +1318,7 @@
     },
     {
       "productoId": "40317",
-      "nombre": "Activador Quitamanchas ropa de color Oxi Active Bosque Verde en polvo",
+      "nombre": "Activador quitamanchas ropa de color Oxi Active Bosque Verde en polvo",
       "precio": 3.25,
       "precioReferencia": 3.25,
       "formato": "Bote",
@@ -7328,7 +7328,7 @@
       "pesoAproximado": true,
       "sección": "Agua y refrescos",
       "subcategoria": "Energético",
-      "imagen": "https://prod-mercadona.imgix.net/images/b95452e321137c3cd0bf5934d2cad848.jpg?fit=crop&h=300&w=300",
+      "imagen": "https://prod-mercadona.imgix.net/images/d7244b0fadb21142213e9601f3602035.jpg?fit=crop&h=300&w=300",
       "url": "https://tienda.mercadona.es/product/21698/bebida-energetica-energy-drink-hacendado",
       "disponible": true
     },
@@ -7495,8 +7495,8 @@
     {
       "productoId": "18290",
       "nombre": "Bebida energética Vice Guava Monster Energy Ultra zero azúcar",
-      "precio": 1.89,
-      "precioReferencia": 3.78,
+      "precio": 1.49,
+      "precioReferencia": 2.98,
       "formato": "Lata",
       "unidadesTotales": 0,
       "tamañoUnidad": 0.5,
@@ -7520,7 +7520,7 @@
       "pesoAproximado": true,
       "sección": "Agua y refrescos",
       "subcategoria": "Energético",
-      "imagen": "https://prod-mercadona.imgix.net/images/a1d1d16006918ebe116a552747af36e0.jpg?fit=crop&h=300&w=300",
+      "imagen": "https://prod-mercadona.imgix.net/images/88d7be11a5ed922a01fb656dd59d0217.jpg?fit=crop&h=300&w=300",
       "url": "https://tienda.mercadona.es/product/21696/bebida-energetica-energy-drink-zero-hacendado",
       "disponible": true
     },
@@ -7536,7 +7536,7 @@
       "pesoAproximado": true,
       "sección": "Agua y refrescos",
       "subcategoria": "Energético",
-      "imagen": "https://prod-mercadona.imgix.net/images/97a264e55be50c2346aea11eac13f1d4.jpg?fit=crop&h=300&w=300",
+      "imagen": "https://prod-mercadona.imgix.net/images/6d7716b24e6362efea20a84e678133ee.jpg?fit=crop&h=300&w=300",
       "url": "https://tienda.mercadona.es/product/21697/bebida-energetica-energy-drink-zero-hacendado-lata",
       "disponible": true
     },
@@ -9360,7 +9360,7 @@
       "pesoAproximado": true,
       "sección": "Charcutería y quesos",
       "subcategoria": "Paté",
-      "imagen": "https://prod-mercadona.imgix.net/images/6a6c1f896f0344c44c6335a1be84e7c4.jpg?fit=crop&h=300&w=300",
+      "imagen": "https://prod-mercadona.imgix.net/images/ea029da49610c25ce9ece4df361ed63d.jpg?fit=crop&h=300&w=300",
       "url": "https://tienda.mercadona.es/product/52160/bloc-foie-gras-pato-martiko-lata",
       "disponible": true
     },
@@ -10133,22 +10133,6 @@
       "disponible": true
     },
     {
-      "productoId": "18240",
-      "nombre": "Bombones de chocolate con leche Cream Avellana Senzza",
-      "precio": 2.2,
-      "precioReferencia": 16.297,
-      "formato": "Paquete",
-      "unidadesTotales": 12,
-      "tamañoUnidad": 0.135,
-      "formatoUnidad": "kg",
-      "pesoAproximado": true,
-      "sección": "Azúcar, caramelos y chocolate",
-      "subcategoria": "Bombones",
-      "imagen": "https://prod-mercadona.imgix.net/images/f4b4746d3ca0556be55f14b935bc5581.jpg?fit=crop&h=300&w=300",
-      "url": "https://tienda.mercadona.es/product/18240/bombones-chocolate-con-leche-cream-avellana-senzza-paquete",
-      "disponible": true
-    },
-    {
       "productoId": "86496",
       "nombre": "Bombones de chocolate con leche Lindor Lindt",
       "precio": 7.95,
@@ -10263,8 +10247,8 @@
     {
       "productoId": "81661.2",
       "nombre": "Boquerón limpio sin cabeza",
-      "precio": 1.19,
-      "precioReferencia": 5.95,
+      "precio": 1.39,
+      "precioReferencia": 6.95,
       "formato": "Granel",
       "unidadesTotales": 0,
       "tamañoUnidad": 0.2,
@@ -10279,8 +10263,8 @@
     {
       "productoId": "81661.1",
       "nombre": "Boquerón sin limpiar",
-      "precio": 1.19,
-      "precioReferencia": 5.95,
+      "precio": 1.39,
+      "precioReferencia": 6.95,
       "formato": "Granel",
       "unidadesTotales": 0,
       "tamañoUnidad": 0.2,
@@ -10951,8 +10935,8 @@
     {
       "productoId": "12017",
       "nombre": "Cacao en polvo a la taza Valor",
-      "precio": 3.95,
-      "precioReferencia": 7.9,
+      "precio": 3.5,
+      "precioReferencia": 7,
       "formato": "Paquete",
       "unidadesTotales": 0,
       "tamañoUnidad": 0.5,
@@ -14935,8 +14919,8 @@
     {
       "productoId": "66026",
       "nombre": "Cerveza especial San Miguel",
-      "precio": 9,
-      "precioReferencia": 2.273,
+      "precio": 5.64,
+      "precioReferencia": 1.425,
       "formato": "Pack-12",
       "unidadesTotales": 12,
       "tamañoUnidad": 3.96,
@@ -14951,8 +14935,8 @@
     {
       "productoId": "27103",
       "nombre": "Cerveza especial San Miguel",
-      "precio": 0.75,
-      "precioReferencia": 2.273,
+      "precio": 0.77,
+      "precioReferencia": 2.334,
       "formato": "Lata",
       "unidadesTotales": 0,
       "tamañoUnidad": 0.33,
@@ -16775,8 +16759,8 @@
     {
       "productoId": "12129",
       "nombre": "Chocolate para hacer a la taza Valor",
-      "precio": 4.5,
-      "precioReferencia": 15,
+      "precio": 3.95,
+      "precioReferencia": 13.167,
       "formato": "Tableta",
       "unidadesTotales": 0,
       "tamañoUnidad": 0.3,
@@ -17495,8 +17479,8 @@
     {
       "productoId": "15545",
       "nombre": "Churros Hacendado ultracongelados",
-      "precio": 1.5,
-      "precioReferencia": 3,
+      "precio": 1.4,
+      "precioReferencia": 2.8,
       "formato": "Paquete",
       "unidadesTotales": 0,
       "tamañoUnidad": 0.5,
@@ -17616,7 +17600,7 @@
       "pesoAproximado": true,
       "sección": "Huevos, leche y mantequilla",
       "subcategoria": "Huevos",
-      "imagen": "https://prod-mercadona.imgix.net/images/cde7e603fa71c589abe8e10279bd36ab.jpeg?fit=crop&h=300&w=300",
+      "imagen": "https://prod-mercadona.imgix.net/images/4084421a005f36597a58bb89980c0feb.jpg?fit=crop&h=300&w=300",
       "url": "https://tienda.mercadona.es/product/31312/claras-huevo-liquidas-pasteurizadas-botella",
       "disponible": true
     },
@@ -17862,7 +17846,7 @@
     },
     {
       "productoId": "62051",
-      "nombre": "Cocochas de bacalao MareDeus ultracongeladas",
+      "nombre": "Cocochas de bacalao Hacendado ultracongeladas",
       "precio": 8.45,
       "precioReferencia": 28.167,
       "formato": "Paquete",
@@ -24631,8 +24615,8 @@
     {
       "productoId": "81234.5",
       "nombre": "Dorada a filetes sin cabeza y sin espina",
-      "precio": 4.46,
-      "precioReferencia": 9.5,
+      "precio": 4.21,
+      "precioReferencia": 8.95,
       "formato": "Pieza",
       "unidadesTotales": 0,
       "tamañoUnidad": 0.47,
@@ -24647,8 +24631,8 @@
     {
       "productoId": "81234.2",
       "nombre": "Dorada abierta a la espalda con espinas y con cabeza",
-      "precio": 4.28,
-      "precioReferencia": 9.5,
+      "precio": 4.03,
+      "precioReferencia": 8.95,
       "formato": "Pieza",
       "unidadesTotales": 0,
       "tamañoUnidad": 0.45,
@@ -24663,8 +24647,8 @@
     {
       "productoId": "81234.4",
       "nombre": "Dorada abierta en libro sin cabeza y sin espina",
-      "precio": 4.46,
-      "precioReferencia": 9.5,
+      "precio": 4.21,
+      "precioReferencia": 8.95,
       "formato": "Pieza",
       "unidadesTotales": 0,
       "tamañoUnidad": 0.47,
@@ -24679,8 +24663,8 @@
     {
       "productoId": "81234.1",
       "nombre": "Dorada limpia con cabeza",
-      "precio": 4.08,
-      "precioReferencia": 9.5,
+      "precio": 3.85,
+      "precioReferencia": 8.95,
       "formato": "Pieza",
       "unidadesTotales": 0,
       "tamañoUnidad": 0.43,
@@ -24695,8 +24679,8 @@
     {
       "productoId": "81234.3",
       "nombre": "Dorada sin limpiar",
-      "precio": 5.28,
-      "precioReferencia": 9.5,
+      "precio": 4.98,
+      "precioReferencia": 8.95,
       "formato": "Pieza",
       "unidadesTotales": 0,
       "tamañoUnidad": 0.556,
@@ -28214,7 +28198,7 @@
     },
     {
       "productoId": "24016",
-      "nombre": "Filetes de bacalao MareDeus ultracongelado",
+      "nombre": "Filetes de bacalao Hacendado ultracongelado",
       "precio": 7.4,
       "precioReferencia": 19.734,
       "formato": "Paquete",
@@ -29744,7 +29728,7 @@
       "pesoAproximado": true,
       "sección": "Charcutería y quesos",
       "subcategoria": "Mortadela",
-      "imagen": "https://prod-mercadona.imgix.net/images/252dd9981d09640a18449bec4ef3e2d7.jpg?fit=crop&h=300&w=300",
+      "imagen": "https://prod-mercadona.imgix.net/images/b70033fb553046fc72dc2965c82fe45a.jpg?fit=crop&h=300&w=300",
       "url": "https://tienda.mercadona.es/product/16861/galantina-con-pistacho-trufa-hacendado-finas-lonchas-paquete",
       "disponible": true
     },
@@ -33541,6 +33525,22 @@
       "disponible": true
     },
     {
+      "productoId": "85715",
+      "nombre": "Hojaldrada al chocolate La Muralla",
+      "precio": 0.33,
+      "precioReferencia": 5.5,
+      "formato": "Envase",
+      "unidadesTotales": 0,
+      "tamañoUnidad": 0.06,
+      "formatoUnidad": "kg",
+      "pesoAproximado": true,
+      "sección": "Panadería y pastelería",
+      "subcategoria": "Polvorones y mazapanes",
+      "imagen": "https://prod-mercadona.imgix.net/images/abca278fce74469f1d1661fc21ef296d.jpg?fit=crop&h=300&w=300",
+      "url": "https://tienda.mercadona.es/product/85715/hojaldrada-chocolate-muralla",
+      "disponible": true
+    },
+    {
       "productoId": "18752",
       "nombre": "Hojaldrada de crema La Muralla",
       "precio": 0.25,
@@ -36560,7 +36560,7 @@
       "pesoAproximado": true,
       "sección": "Huevos, leche y mantequilla",
       "subcategoria": "Leche desnatada",
-      "imagen": "https://prod-mercadona.imgix.net/images/fec001e16543d9bf191d0fb0770a37a4.jpg?fit=crop&h=300&w=300",
+      "imagen": "https://prod-mercadona.imgix.net/images/f6454eae4635483a86b860f190f35b27.jpg?fit=crop&h=300&w=300",
       "url": "https://tienda.mercadona.es/product/10532/leche-desnatada-asturiana-pack-6",
       "disponible": true
     },
@@ -37024,7 +37024,7 @@
       "pesoAproximado": true,
       "sección": "Huevos, leche y mantequilla",
       "subcategoria": "Leche semidesnatada",
-      "imagen": "https://prod-mercadona.imgix.net/images/2131c6c4a05a707eb66025fb0d86a95d.jpg?fit=crop&h=300&w=300",
+      "imagen": "https://prod-mercadona.imgix.net/images/2131c6c4a05a707eb66025fb0d86a95d.jpeg?fit=crop&h=300&w=300",
       "url": "https://tienda.mercadona.es/product/10531/leche-semidesnatada-asturiana-pack-6",
       "disponible": true
     },
@@ -38742,7 +38742,7 @@
     },
     {
       "productoId": "62050",
-      "nombre": "Lomo de bacalao MareDeus ultracongelado",
+      "nombre": "Lomo de bacalao Hacendado ultracongelado",
       "precio": 9.22,
       "precioReferencia": 24,
       "formato": "Paquete",
@@ -43398,7 +43398,7 @@
     },
     {
       "productoId": "24023",
-      "nombre": "Migas de bacalao sin piel MareDeus ultracongeladas",
+      "nombre": "Migas de bacalao sin piel Hacendado ultracongeladas",
       "precio": 5.5,
       "precioReferencia": 18.334,
       "formato": "Paquete",
@@ -48071,8 +48071,8 @@
     {
       "productoId": "47835",
       "nombre": "Papel higiénico doble hoja Bosque Verde",
-      "precio": 2.4,
-      "precioReferencia": 0.2,
+      "precio": 2.45,
+      "precioReferencia": 0.205,
       "formato": "Paquete",
       "unidadesTotales": 12,
       "tamañoUnidad": 1,
@@ -48087,8 +48087,8 @@
     {
       "productoId": "47818",
       "nombre": "Papel higiénico Doble Rollo Bosque Verde",
-      "precio": 4.6,
-      "precioReferencia": 0.384,
+      "precio": 4.7,
+      "precioReferencia": 0.392,
       "formato": "Paquete",
       "unidadesTotales": 12,
       "tamañoUnidad": 1,
@@ -48103,8 +48103,8 @@
     {
       "productoId": "47819",
       "nombre": "Papel higiénico Doble Rollo Bosque Verde",
-      "precio": 2.4,
-      "precioReferencia": 0.4,
+      "precio": 2.45,
+      "precioReferencia": 0.409,
       "formato": "Paquete",
       "unidadesTotales": 6,
       "tamañoUnidad": 1,
@@ -48151,8 +48151,8 @@
     {
       "productoId": "12912",
       "nombre": "Papel higiénico Suave Bosque Verde",
-      "precio": 3.7,
-      "precioReferencia": 0.463,
+      "precio": 3.75,
+      "precioReferencia": 0.469,
       "formato": "Paquete",
       "unidadesTotales": 8,
       "tamañoUnidad": 1,
@@ -48167,8 +48167,8 @@
     {
       "productoId": "49619",
       "nombre": "Papel hogar Compacto Absorbente Bosque Verde",
-      "precio": 2.3,
-      "precioReferencia": 0.767,
+      "precio": 2.4,
+      "precioReferencia": 0.8,
       "formato": "Paquete",
       "unidadesTotales": 300,
       "tamañoUnidad": 3,
@@ -48183,8 +48183,8 @@
     {
       "productoId": "49173",
       "nombre": "Papel Multiusos Resistente Bosque Verde",
-      "precio": 3.75,
-      "precioReferencia": 3.75,
+      "precio": 3.85,
+      "precioReferencia": 3.85,
       "formato": "Paquete",
       "unidadesTotales": 600,
       "tamañoUnidad": 1,
@@ -48498,22 +48498,6 @@
       "subcategoria": "Limpieza de cara",
       "imagen": "https://prod-mercadona.imgix.net/images/cd3f45818cbfe95c0dabe9a309dfb7d5.jpg?fit=crop&h=300&w=300",
       "url": "https://tienda.mercadona.es/product/16472/parches-faciales-hidrocoloides-deliplus-oil-free-caja",
-      "disponible": true
-    },
-    {
-      "productoId": "18419",
-      "nombre": "Parches hidrogel para ojos Antiarrugas Deliplus con oro y péptidos",
-      "precio": 1.75,
-      "precioReferencia": 0.875,
-      "formato": "Paquete",
-      "unidadesTotales": 0,
-      "tamañoUnidad": 2,
-      "formatoUnidad": "ud",
-      "pesoAproximado": true,
-      "sección": "Cuidado facial y corporal",
-      "subcategoria": "Contorno de ojos",
-      "imagen": "https://prod-mercadona.imgix.net/images/58a056bc440b3280afd79c63a336036b.jpg?fit=crop&h=300&w=300",
-      "url": "https://tienda.mercadona.es/product/18419/parches-hidrogel-ojos-antiarrugas-deliplus-con-oro-peptidos-paquete",
       "disponible": true
     },
     {
@@ -49223,8 +49207,8 @@
     {
       "productoId": "69099",
       "nombre": "Patatas",
-      "precio": 5.3,
-      "precioReferencia": 1.06,
+      "precio": 4.3,
+      "precioReferencia": 0.86,
       "formato": "Malla",
       "unidadesTotales": 0,
       "tamañoUnidad": 5,
@@ -50770,22 +50754,6 @@
       "subcategoria": "Perfilador labios",
       "imagen": "https://prod-mercadona.imgix.net/images/42ff9839349da2678e70b0447c53d27e.jpeg?fit=crop&h=300&w=300",
       "url": "https://tienda.mercadona.es/product/35407/perfilador-labios-deliplus-08-rojo",
-      "disponible": true
-    },
-    {
-      "productoId": "17663",
-      "nombre": "Perfilador de labios líquido Tint Deliplus 01 nude rosado",
-      "precio": 3.25,
-      "precioReferencia": 3.25,
-      "formato": "Envase",
-      "unidadesTotales": 0,
-      "tamañoUnidad": 1,
-      "formatoUnidad": "ud",
-      "pesoAproximado": true,
-      "sección": "Maquillaje",
-      "subcategoria": "Perfilador labios",
-      "imagen": "https://prod-mercadona.imgix.net/images/c77ce061d4ace747f8cb7b6cd93241bd.jpg?fit=crop&h=300&w=300",
-      "url": "https://tienda.mercadona.es/product/17663/perfilador-labios-liquido-tint-deliplus-01-nude-rosado",
       "disponible": true
     },
     {
@@ -53990,7 +53958,7 @@
     },
     {
       "productoId": "62049",
-      "nombre": "Porciones de bacalao sin piel MareDeus ultracongeladas",
+      "nombre": "Porciones de bacalao sin piel Hacendado ultracongeladas",
       "precio": 6.9,
       "precioReferencia": 17.25,
       "formato": "Paquete",
@@ -57367,8 +57335,8 @@
     {
       "productoId": "69487",
       "nombre": "Rama de Tomates",
-      "precio": 2.26,
-      "precioReferencia": 2.7,
+      "precio": 2.18,
+      "precioReferencia": 2.6,
       "formato": "Granel",
       "unidadesTotales": 0,
       "tamañoUnidad": 0.838,
@@ -58208,7 +58176,7 @@
       "pesoAproximado": true,
       "sección": "Agua y refrescos",
       "subcategoria": "Cola zero",
-      "imagen": "https://prod-mercadona.imgix.net/images/2ddc55dcc0894b32a22ba70dcc38583b.jpg?fit=crop&h=300&w=300",
+      "imagen": "https://prod-mercadona.imgix.net/images/c8c31369fbacf80d1b5e2627dfbdd452.jpg?fit=crop&h=300&w=300",
       "url": "https://tienda.mercadona.es/product/27426/refresco-coca-cola-zero-azucar-pack-12",
       "disponible": true
     },
@@ -58327,8 +58295,8 @@
     {
       "productoId": "26997",
       "nombre": "Refresco Coca-Cola zero azúcar zero cafeína",
-      "precio": 11.64,
-      "precioReferencia": 2.94,
+      "precio": 10.8,
+      "precioReferencia": 2.728,
       "formato": "latas",
       "unidadesTotales": 12,
       "tamañoUnidad": 3.96,
@@ -58352,7 +58320,7 @@
       "pesoAproximado": true,
       "sección": "Agua y refrescos",
       "subcategoria": "Cola sin cafeína",
-      "imagen": "https://prod-mercadona.imgix.net/images/b78be9ff312139f4672d4da073f32a22.jpg?fit=crop&h=300&w=300",
+      "imagen": "https://prod-mercadona.imgix.net/images/d1fc468acb8aa7ed4e1a9383e2fb466d.jpg?fit=crop&h=300&w=300",
       "url": "https://tienda.mercadona.es/product/27559/refresco-coca-cola-zero-zero-lata",
       "disponible": true
     },
@@ -59568,7 +59536,7 @@
       "pesoAproximado": true,
       "sección": "Congelados",
       "subcategoria": "Carne rebozada",
-      "imagen": "https://prod-mercadona.imgix.net/images/84adc6ad27ca9c31c3e4eedcf0819b9f.jpg?fit=crop&h=300&w=300",
+      "imagen": "https://prod-mercadona.imgix.net/images/146aba030cd6757aa3a0e05ab0596759.jpg?fit=crop&h=300&w=300",
       "url": "https://tienda.mercadona.es/product/13778/relleno-kebab-con-carne-pollo-asado-hacendado-ultracongelado-paquete",
       "disponible": true
     },
@@ -62631,8 +62599,8 @@
     {
       "productoId": "49701",
       "nombre": "Servilleta papel Cocktail Bosque Verde",
-      "precio": 2.2,
-      "precioReferencia": 0.011,
+      "precio": 2.25,
+      "precioReferencia": 0.012,
       "formato": "Paquete",
       "unidadesTotales": 0,
       "tamañoUnidad": 200,
@@ -62679,7 +62647,7 @@
     {
       "productoId": "49710",
       "nombre": "Servilleta papel decorada Resistente Bosque Verde",
-      "precio": 2.15,
+      "precio": 2.2,
       "precioReferencia": 0.022,
       "formato": "Paquete",
       "unidadesTotales": 0,
@@ -66359,8 +66327,8 @@
     {
       "productoId": "69912",
       "nombre": "Tomate pera",
-      "precio": 0.28,
-      "precioReferencia": 2.2,
+      "precio": 0.25,
+      "precioReferencia": 2,
       "formato": "Pieza",
       "unidadesTotales": 0,
       "tamañoUnidad": 0.125,
@@ -66551,8 +66519,8 @@
     {
       "productoId": "69975",
       "nombre": "Tomates pera",
-      "precio": 2.58,
-      "precioReferencia": 2.3,
+      "precio": 2.35,
+      "precioReferencia": 2.1,
       "formato": "Envase",
       "unidadesTotales": 0,
       "tamañoUnidad": 1.12,
@@ -66615,8 +66583,8 @@
     {
       "productoId": "27666",
       "nombre": "Tónica original Schweppes",
-      "precio": 7.68,
-      "precioReferencia": 2.91,
+      "precio": 5.6,
+      "precioReferencia": 2.122,
       "formato": "Pack-8",
       "unidadesTotales": 8,
       "tamañoUnidad": 2.64,
@@ -66695,8 +66663,8 @@
     {
       "productoId": "27487",
       "nombre": "Tónica Zero Schweppes",
-      "precio": 7.68,
-      "precioReferencia": 2.91,
+      "precio": 5.6,
+      "precioReferencia": 2.122,
       "formato": "latas",
       "unidadesTotales": 8,
       "tamañoUnidad": 2.64,
