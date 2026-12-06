@@ -1,8 +1,8 @@
 {
-  "actualizado": "2026-12-05T14:23:10.635Z",
+  "actualizado": "2026-12-06T14:26:17.570Z",
   "codigoPostal": "48950",
   "almacen": "4293",
-  "totalProductos": 4449,
+  "totalProductos": 4446,
   "productos": [
     {
       "productoId": "40339",
@@ -10098,22 +10098,6 @@
       "subcategoria": "Bombones",
       "imagen": "https://prod-mercadona.imgix.net/images/d351996ca0f041c1f2cf62b309c7537c.jpg?fit=crop&h=300&w=300",
       "url": "https://tienda.mercadona.es/product/35909/bombones-cereza-licor-hacendado-con-chocolate-negro-paquete",
-      "disponible": true
-    },
-    {
-      "productoId": "18240",
-      "nombre": "Bombones de chocolate con leche Cream Avellana Senzza",
-      "precio": 2.2,
-      "precioReferencia": 16.297,
-      "formato": "Paquete",
-      "unidadesTotales": 12,
-      "tamañoUnidad": 0.135,
-      "formatoUnidad": "kg",
-      "pesoAproximado": true,
-      "sección": "Azúcar, caramelos y chocolate",
-      "subcategoria": "Bombones",
-      "imagen": "https://prod-mercadona.imgix.net/images/f4b4746d3ca0556be55f14b935bc5581.jpg?fit=crop&h=300&w=300",
-      "url": "https://tienda.mercadona.es/product/18240/bombones-chocolate-con-leche-cream-avellana-senzza-paquete",
       "disponible": true
     },
     {
@@ -46021,22 +46005,6 @@
       "disponible": true
     },
     {
-      "productoId": "86906",
-      "nombre": "Paleta de bellota ibérica 50% La Hacienda del ibérico",
-      "precio": 100,
-      "precioReferencia": 25,
-      "formato": "Pieza",
-      "unidadesTotales": 0,
-      "tamañoUnidad": 4.5,
-      "formatoUnidad": "kg",
-      "pesoAproximado": true,
-      "sección": "Charcutería y quesos",
-      "subcategoria": "Jamón serrano",
-      "imagen": "https://prod-mercadona.imgix.net/images/45f30ef872fdfad6be5f3eeab50e9cf4.jpg?fit=crop&h=300&w=300",
-      "url": "https://tienda.mercadona.es/product/86906/paleta-bellota-iberica-50-hacienda-iberico-pieza",
-      "disponible": true
-    },
-    {
       "productoId": "11525",
       "nombre": "Paleta de cebo ibérica 50% La Hacienda del Ibérico",
       "precio": 65,
@@ -62866,22 +62834,6 @@
       "subcategoria": "Absorbeolores y antihumedad",
       "imagen": "https://prod-mercadona.imgix.net/images/0f7ea24a52272c5bd634ce000cc16c17.jpg?fit=crop&h=300&w=300",
       "url": "https://tienda.mercadona.es/product/72514/set-antihumedad-con-aromas-citricos-bosque-verde-incluye-recambio",
-      "disponible": true
-    },
-    {
-      "productoId": "17940",
-      "nombre": "Set de labios Felin Deliplus",
-      "precio": 9,
-      "precioReferencia": 9,
-      "formato": "Caja",
-      "unidadesTotales": 0,
-      "tamañoUnidad": 1,
-      "formatoUnidad": "ud",
-      "pesoAproximado": true,
-      "sección": "Maquillaje",
-      "subcategoria": "Pintalabios mate",
-      "imagen": "https://prod-mercadona.imgix.net/images/2bcd7f1af97b0fe5b76b87e4683f6971.jpg?fit=crop&h=300&w=300",
-      "url": "https://tienda.mercadona.es/product/17940/set-labios-felin-deliplus-caja",
       "disponible": true
     },
     {
