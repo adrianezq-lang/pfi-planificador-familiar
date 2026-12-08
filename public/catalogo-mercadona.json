@@ -1,8 +1,8 @@
 {
-  "actualizado": "2026-12-07T17:01:02.167Z",
+  "actualizado": "2026-12-08T16:44:18.258Z",
   "codigoPostal": "48950",
   "almacen": "4293",
-  "totalProductos": 4446,
+  "totalProductos": 4445,
   "productos": [
     {
       "productoId": "40339",
@@ -16130,6 +16130,22 @@
       "subcategoria": "Otros postres",
       "imagen": "https://prod-mercadona.imgix.net/images/d1f17ea49b16248dd97c551d7b91a611.jpg?fit=crop&h=300&w=300",
       "url": "https://tienda.mercadona.es/product/13053/cheesecake-con-arandanos-hacendado",
+      "disponible": true
+    },
+    {
+      "productoId": "18792",
+      "nombre": "Cheesecake con turrón muy cremoso Hacendado congelado",
+      "precio": 5.7,
+      "precioReferencia": 16.286,
+      "formato": "Tarrina",
+      "unidadesTotales": 0,
+      "tamañoUnidad": 0.35,
+      "formatoUnidad": "kg",
+      "pesoAproximado": true,
+      "sección": "Panadería y pastelería",
+      "subcategoria": "Tartas",
+      "imagen": "https://prod-mercadona.imgix.net/images/21ef04dfce14833379ed7af5e30496df.jpg?fit=crop&h=300&w=300",
+      "url": "https://tienda.mercadona.es/product/18792/cheesecake-con-turron-muy-cremoso-hacendado-congelado-tarrina",
       "disponible": true
     },
     {
@@ -35733,22 +35749,6 @@
       "disponible": true
     },
     {
-      "productoId": "17584",
-      "nombre": "Laca de uñas alto brillo Deliplus 156 chocolate medio",
-      "precio": 2.5,
-      "precioReferencia": 2.5,
-      "formato": "ud.",
-      "unidadesTotales": 1,
-      "tamañoUnidad": 0.011,
-      "formatoUnidad": "l",
-      "pesoAproximado": true,
-      "sección": "Cuidado facial y corporal",
-      "subcategoria": "Laca de uñas",
-      "imagen": "https://prod-mercadona.imgix.net/images/0ace8c73f9b4d5042d8d4f7e884b695e.jpg?fit=crop&h=300&w=300",
-      "url": "https://tienda.mercadona.es/product/17584/laca-unas-alto-brillo-deliplus-156-chocolate-medio",
-      "disponible": true
-    },
-    {
       "productoId": "42294",
       "nombre": "Laca de uñas alto brillo Deliplus 18 suave peonia",
       "precio": 2.5,
@@ -52466,22 +52466,6 @@
       "subcategoria": "Pintalabios mate",
       "imagen": "https://prod-mercadona.imgix.net/images/878ee50f0fc9080d17d28b4f3d058288.jpg?fit=crop&h=300&w=300",
       "url": "https://tienda.mercadona.es/product/18266/pintalabios-mate-deliplus-102-rosa-petalo",
-      "disponible": true
-    },
-    {
-      "productoId": "18267",
-      "nombre": "Pintalabios Mate Deliplus 103 caramelo",
-      "precio": 4.5,
-      "precioReferencia": 4.5,
-      "formato": "Envase",
-      "unidadesTotales": 0,
-      "tamañoUnidad": 1,
-      "formatoUnidad": "ud",
-      "pesoAproximado": true,
-      "sección": "Maquillaje",
-      "subcategoria": "Pintalabios mate",
-      "imagen": "https://prod-mercadona.imgix.net/images/8d39d81e52f6e315621661b82a3b010b.jpg?fit=crop&h=300&w=300",
-      "url": "https://tienda.mercadona.es/product/18267/pintalabios-mate-deliplus-103-caramelo",
       "disponible": true
     },
     {
