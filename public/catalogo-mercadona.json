@@ -1,8 +1,8 @@
 {
-  "actualizado": "2026-12-08T16:44:18.258Z",
+  "actualizado": "2026-12-09T18:58:59.595Z",
   "codigoPostal": "48950",
   "almacen": "4293",
-  "totalProductos": 4445,
+  "totalProductos": 4449,
   "productos": [
     {
       "productoId": "40339",
@@ -1440,7 +1440,7 @@
       "pesoAproximado": true,
       "sección": "Agua y refrescos",
       "subcategoria": "Agua con gas",
-      "imagen": "https://prod-mercadona.imgix.net/images/3395f81f81e5342ad8c140b9a6b7b0cd.jpg?fit=crop&h=300&w=300",
+      "imagen": "https://prod-mercadona.imgix.net/images/ddc6776b3615cc8564813d5299315252.jpg?fit=crop&h=300&w=300",
       "url": "https://tienda.mercadona.es/product/27203/agua-soda-con-sifon-casa-botella",
       "disponible": true
     },
@@ -4743,8 +4743,8 @@
     {
       "productoId": "19897",
       "nombre": "Azúcar blanco Hacendado",
-      "precio": 0.9,
-      "precioReferencia": 0.9,
+      "precio": 0.85,
+      "precioReferencia": 0.85,
       "formato": "Paquete",
       "unidadesTotales": 0,
       "tamañoUnidad": 1,
@@ -4775,8 +4775,8 @@
     {
       "productoId": "22349",
       "nombre": "Azúcar moreno de caña Hacendado",
-      "precio": 1.9,
-      "precioReferencia": 1.9,
+      "precio": 1.8,
+      "precioReferencia": 1.8,
       "formato": "Paquete",
       "unidadesTotales": 0,
       "tamañoUnidad": 1,
@@ -6130,6 +6130,22 @@
       "subcategoria": "Barritas de cereales",
       "imagen": "https://prod-mercadona.imgix.net/images/55ba625ed8baee3f6cf50363a463fe9f.jpeg?fit=crop&h=300&w=300",
       "url": "https://tienda.mercadona.es/product/52493/barritas-cereales-con-frutos-secos-hacendado-caja",
+      "disponible": true
+    },
+    {
+      "productoId": "17702",
+      "nombre": "Barritas de chocolate con leche Hacendado rellenas de leche",
+      "precio": 2.2,
+      "precioReferencia": 11,
+      "formato": "Paquete",
+      "unidadesTotales": 16,
+      "tamañoUnidad": 0.2,
+      "formatoUnidad": "kg",
+      "pesoAproximado": true,
+      "sección": "Azúcar, caramelos y chocolate",
+      "subcategoria": "Chocolatinas",
+      "imagen": "https://prod-mercadona.imgix.net/images/80ed20278bfdf737f42b6c581d92bc8a.jpg?fit=crop&h=300&w=300",
+      "url": "https://tienda.mercadona.es/product/17702/barritas-chocolate-con-leche-hacendado-rellenas-leche-paquete",
       "disponible": true
     },
     {
@@ -14935,8 +14951,8 @@
     {
       "productoId": "28078",
       "nombre": "Cerveza especial Keler",
-      "precio": 7.8,
-      "precioReferencia": 1.97,
+      "precio": 9.6,
+      "precioReferencia": 2.425,
       "formato": "latas",
       "unidadesTotales": 12,
       "tamañoUnidad": 3.96,
@@ -14951,8 +14967,8 @@
     {
       "productoId": "27981",
       "nombre": "Cerveza especial Keler",
-      "precio": 0.68,
-      "precioReferencia": 2.061,
+      "precio": 0.84,
+      "precioReferencia": 2.546,
       "formato": "Lata",
       "unidadesTotales": 0,
       "tamañoUnidad": 0.33,
@@ -16130,22 +16146,6 @@
       "subcategoria": "Otros postres",
       "imagen": "https://prod-mercadona.imgix.net/images/d1f17ea49b16248dd97c551d7b91a611.jpg?fit=crop&h=300&w=300",
       "url": "https://tienda.mercadona.es/product/13053/cheesecake-con-arandanos-hacendado",
-      "disponible": true
-    },
-    {
-      "productoId": "18792",
-      "nombre": "Cheesecake con turrón muy cremoso Hacendado congelado",
-      "precio": 5.7,
-      "precioReferencia": 16.286,
-      "formato": "Tarrina",
-      "unidadesTotales": 0,
-      "tamañoUnidad": 0.35,
-      "formatoUnidad": "kg",
-      "pesoAproximado": true,
-      "sección": "Panadería y pastelería",
-      "subcategoria": "Tartas",
-      "imagen": "https://prod-mercadona.imgix.net/images/21ef04dfce14833379ed7af5e30496df.jpg?fit=crop&h=300&w=300",
-      "url": "https://tienda.mercadona.es/product/18792/cheesecake-con-turron-muy-cremoso-hacendado-congelado-tarrina",
       "disponible": true
     },
     {
@@ -22871,8 +22871,8 @@
     {
       "productoId": "74817",
       "nombre": "Cuidado hidratante Hydra energetic L'Oréal men expert anti-fatiga 24h",
-      "precio": 6.95,
-      "precioReferencia": 13.9,
+      "precio": 8.95,
+      "precioReferencia": 17.9,
       "formato": "Bote",
       "unidadesTotales": 0,
       "tamañoUnidad": 0.05,
@@ -23728,7 +23728,7 @@
       "pesoAproximado": true,
       "sección": "Cuidado facial y corporal",
       "subcategoria": "Desodorante Spray",
-      "imagen": "https://prod-mercadona.imgix.net/images/54fc28199db003fa2fcecd4cd5894060.jpg?fit=crop&h=300&w=300",
+      "imagen": "https://prod-mercadona.imgix.net/images/1ea55c7de912cd6ba126070a6fe17f9a.jpg?fit=crop&h=300&w=300",
       "url": "https://tienda.mercadona.es/product/46107/desodorante-dermo-extra-control-sanex-antitranspirante-spray",
       "disponible": true
     },
@@ -28103,8 +28103,8 @@
     {
       "productoId": "8645",
       "nombre": "Fideos orientales Yatekomo sabor pollo Gallina Blanca",
-      "precio": 3.45,
-      "precioReferencia": 19.167,
+      "precio": 4.1,
+      "precioReferencia": 22.778,
       "formato": "vasos",
       "unidadesTotales": 3,
       "tamañoUnidad": 0.18,
@@ -28119,8 +28119,8 @@
     {
       "productoId": "8618",
       "nombre": "Fideos orientales Yatekomo sabor pollo Gallina Blanca",
-      "precio": 1.4,
-      "precioReferencia": 23.334,
+      "precio": 1.65,
+      "precioReferencia": 27.5,
       "formato": "Vaso",
       "unidadesTotales": 0,
       "tamañoUnidad": 0.06,
@@ -30880,7 +30880,7 @@
       "pesoAproximado": true,
       "sección": "Agua y refrescos",
       "subcategoria": "Gaseosa",
-      "imagen": "https://prod-mercadona.imgix.net/images/24c4eeaae78fda9ffb5b645c2b7a86db.jpg?fit=crop&h=300&w=300",
+      "imagen": "https://prod-mercadona.imgix.net/images/305ef50d902cd5153a21fbba512fb8b1.jpg?fit=crop&h=300&w=300",
       "url": "https://tienda.mercadona.es/product/21733/gaseosa-grande-hacendado-botella",
       "disponible": true
     },
@@ -32229,6 +32229,22 @@
       "disponible": true
     },
     {
+      "productoId": "18243",
+      "nombre": "Golosinas nubes bañadas al cacao Choc Mallows Hacendado",
+      "precio": 1.2,
+      "precioReferencia": 15,
+      "formato": "Paquete",
+      "unidadesTotales": 0,
+      "tamañoUnidad": 0.08,
+      "formatoUnidad": "kg",
+      "pesoAproximado": true,
+      "sección": "Azúcar, caramelos y chocolate",
+      "subcategoria": "Golosinas",
+      "imagen": "https://prod-mercadona.imgix.net/images/13aa4461190c6f82e2cf34b18547a27e.jpg?fit=crop&h=300&w=300",
+      "url": "https://tienda.mercadona.es/product/18243/golosinas-nubes-banadas-cacao-choc-mallows-hacendado-paquete",
+      "disponible": true
+    },
+    {
       "productoId": "65088",
       "nombre": "Golosinas Nubi Mallow Hacendado",
       "precio": 1,
@@ -32530,22 +32546,6 @@
       "subcategoria": "Guantes",
       "imagen": "https://prod-mercadona.imgix.net/images/dc9304ab539a6f2d1c8fe47cd726fefc.jpg?fit=crop&h=300&w=300",
       "url": "https://tienda.mercadona.es/product/71399/guantes-100-nitrilo-bosque-verde-talla-grande-resistentes-lejia-paquete",
-      "disponible": true
-    },
-    {
-      "productoId": "71398",
-      "nombre": "Guantes 100% nitrilo Bosque Verde talla mediana",
-      "precio": 1.95,
-      "precioReferencia": 0.975,
-      "formato": "Paquete",
-      "unidadesTotales": 2,
-      "tamañoUnidad": 1,
-      "formatoUnidad": "ud",
-      "pesoAproximado": true,
-      "sección": "Limpieza y hogar",
-      "subcategoria": "Guantes",
-      "imagen": "https://prod-mercadona.imgix.net/images/9611024dad30c9bb631e164c9285865e.jpg?fit=crop&h=300&w=300",
-      "url": "https://tienda.mercadona.es/product/71398/guantes-100-nitrilo-bosque-verde-talla-mediana-resistentes-lejia-paquete",
       "disponible": true
     },
     {
@@ -33239,8 +33239,8 @@
     {
       "productoId": "8966",
       "nombre": "Helado de vainilla Hacendado",
-      "precio": 2.4,
-      "precioReferencia": 2.4,
+      "precio": 2.05,
+      "precioReferencia": 2.05,
       "formato": "Tarrina",
       "unidadesTotales": 0,
       "tamañoUnidad": 1,
@@ -33488,7 +33488,7 @@
       "pesoAproximado": true,
       "sección": "Congelados",
       "subcategoria": "Hielo",
-      "imagen": "https://prod-mercadona.imgix.net/images/58a58d2dac231f62b518bdb84368e9fd.jpeg?fit=crop&h=300&w=300",
+      "imagen": "https://prod-mercadona.imgix.net/images/ff42993a0bb9e775d648778b7fa45c79.jpg?fit=crop&h=300&w=300",
       "url": "https://tienda.mercadona.es/product/64139/hielo-cocktail-paquete",
       "disponible": true
     },
@@ -35079,8 +35079,8 @@
     {
       "productoId": "18763",
       "nombre": "Jamón serrano Artysan",
-      "precio": 58,
-      "precioReferencia": 9.063,
+      "precio": 48,
+      "precioReferencia": 7.5,
       "formato": "Pieza",
       "unidadesTotales": 0,
       "tamañoUnidad": 6.4,
@@ -35415,8 +35415,8 @@
     {
       "productoId": "3914",
       "nombre": "Kaki",
-      "precio": 0.6,
-      "precioReferencia": 2.15,
+      "precio": 0.7,
+      "precioReferencia": 2.5,
       "formato": "Pieza",
       "unidadesTotales": 0,
       "tamañoUnidad": 0.278,
@@ -35431,8 +35431,8 @@
     {
       "productoId": "3928",
       "nombre": "Kakis",
-      "precio": 2.15,
-      "precioReferencia": 2.15,
+      "precio": 2.5,
+      "precioReferencia": 2.5,
       "formato": "Envase",
       "unidadesTotales": 0,
       "tamañoUnidad": 1,
@@ -40311,8 +40311,8 @@
     {
       "productoId": "3050",
       "nombre": "Mango",
-      "precio": 1.44,
-      "precioReferencia": 2.9,
+      "precio": 1.49,
+      "precioReferencia": 3,
       "formato": "Pieza",
       "unidadesTotales": 0,
       "tamañoUnidad": 0.497,
@@ -47781,6 +47781,22 @@
       "disponible": true
     },
     {
+      "productoId": "35245",
+      "nombre": "Pañal adulto talla L Deliplus",
+      "precio": 14.8,
+      "precioReferencia": 0.74,
+      "formato": "Paquete",
+      "unidadesTotales": 20,
+      "tamañoUnidad": 1,
+      "formatoUnidad": "ud",
+      "pesoAproximado": true,
+      "sección": "Cuidado facial y corporal",
+      "subcategoria": "Pañales para adulto",
+      "imagen": "https://prod-mercadona.imgix.net/images/fb6fb4ab46cead3ad95576cdcc5017e6.jpg?fit=crop&h=300&w=300",
+      "url": "https://tienda.mercadona.es/product/35245/panal-adulto-talla-l-deliplus-paquete",
+      "disponible": true
+    },
+    {
       "productoId": "35243",
       "nombre": "Pañal adulto talla M Deliplus",
       "precio": 13.55,
@@ -50645,6 +50661,22 @@
       "disponible": true
     },
     {
+      "productoId": "18747",
+      "nombre": "Pepitos rellenos de crema con cobertura de cacao",
+      "precio": 2.45,
+      "precioReferencia": 10.426,
+      "formato": "Bandeja",
+      "unidadesTotales": 2,
+      "tamañoUnidad": 0.235,
+      "formatoUnidad": "kg",
+      "pesoAproximado": true,
+      "sección": "Panadería y pastelería",
+      "subcategoria": "Bollería dulce",
+      "imagen": "https://prod-mercadona.imgix.net/images/20d6f4b8901a7e70b88f0df848099285.jpg?fit=crop&h=300&w=300",
+      "url": "https://tienda.mercadona.es/product/18747/pepitos-rellenos-crema-con-cobertura-cacao-bandeja",
+      "disponible": true
+    },
+    {
       "productoId": "60964",
       "nombre": "Pepperoni Hacendado lonchas",
       "precio": 1.6,
@@ -52533,6 +52565,22 @@
       "disponible": true
     },
     {
+      "productoId": "18272",
+      "nombre": "Pintalabios Mate Deliplus 108 rojo",
+      "precio": 4.5,
+      "precioReferencia": 4.5,
+      "formato": "Envase",
+      "unidadesTotales": 0,
+      "tamañoUnidad": 1,
+      "formatoUnidad": "ud",
+      "pesoAproximado": true,
+      "sección": "Maquillaje",
+      "subcategoria": "Pintalabios mate",
+      "imagen": "https://prod-mercadona.imgix.net/images/88e293b754e7ef1fa186bdcd9ba891e0.jpg?fit=crop&h=300&w=300",
+      "url": "https://tienda.mercadona.es/product/18272/pintalabios-mate-deliplus-108-rojo",
+      "disponible": true
+    },
+    {
       "productoId": "78071",
       "nombre": "Pinza de cejas Deliplus oblicua",
       "precio": 2,
@@ -53047,8 +53095,8 @@
     {
       "productoId": "63629",
       "nombre": "Pizza barbacoa familiar Hacendado",
-      "precio": 3.4,
-      "precioReferencia": 5.667,
+      "precio": 3.25,
+      "precioReferencia": 5.417,
       "formato": "Envase",
       "unidadesTotales": 0,
       "tamañoUnidad": 0.6,
@@ -53175,8 +53223,8 @@
     {
       "productoId": "63627",
       "nombre": "Pizza jamón y queso familiar Hacendado",
-      "precio": 3.4,
-      "precioReferencia": 5.667,
+      "precio": 3.25,
+      "precioReferencia": 5.417,
       "formato": "Envase",
       "unidadesTotales": 0,
       "tamañoUnidad": 0.6,
@@ -54021,6 +54069,22 @@
       "disponible": true
     },
     {
+      "productoId": "18600",
+      "nombre": "Polvos corporales Deliplus",
+      "precio": 1.8,
+      "precioReferencia": 9,
+      "formato": "Bote",
+      "unidadesTotales": 0,
+      "tamañoUnidad": 0.2,
+      "formatoUnidad": "kg",
+      "pesoAproximado": true,
+      "sección": "Bebé",
+      "subcategoria": "Accesorios",
+      "imagen": "https://prod-mercadona.imgix.net/images/8410157369192170b4be294ecce5a787.jpg?fit=crop&h=300&w=300",
+      "url": "https://tienda.mercadona.es/product/18600/polvos-corporales-deliplus-bote",
+      "disponible": true
+    },
+    {
       "productoId": "35595",
       "nombre": "Polvos de talco Deliplus",
       "precio": 1.8,
@@ -54226,6 +54290,22 @@
       "subcategoria": "Bayeta",
       "imagen": "https://prod-mercadona.imgix.net/images/0f3253e85e3474cd05865be14950d74b.jpg?fit=crop&h=300&w=300",
       "url": "https://tienda.mercadona.es/product/71055/posavajillas-bosque-verde-paquete",
+      "disponible": true
+    },
+    {
+      "productoId": "52564",
+      "nombre": "Postre 3 chocolates Hacendado",
+      "precio": 2.85,
+      "precioReferencia": 15.834,
+      "formato": "Pack-3",
+      "unidadesTotales": 3,
+      "tamañoUnidad": 0.18,
+      "formatoUnidad": "kg",
+      "pesoAproximado": true,
+      "sección": "Postres y yogures",
+      "subcategoria": "Otros postres",
+      "imagen": "https://prod-mercadona.imgix.net/images/29876a56e69e8b7f9e4bc923c9e0321e.jpg?fit=crop&h=300&w=300",
+      "url": "https://tienda.mercadona.es/product/52564/postre-3-chocolates-hacendado-pack-3",
       "disponible": true
     },
     {
@@ -60181,22 +60261,6 @@
       "disponible": true
     },
     {
-      "productoId": "87027",
-      "nombre": "Roscón de Reyes relleno de preparado a base de nata Hacendado congelado",
-      "precio": 9.3,
-      "precioReferencia": 11.625,
-      "formato": "Caja",
-      "unidadesTotales": 0,
-      "tamañoUnidad": 0.8,
-      "formatoUnidad": "kg",
-      "pesoAproximado": true,
-      "sección": "Panadería y pastelería",
-      "subcategoria": "Pastelería",
-      "imagen": "https://prod-mercadona.imgix.net/images/9203d33b32f8ef412a6ea499e18f5480.jpeg?fit=crop&h=300&w=300",
-      "url": "https://tienda.mercadona.es/product/87027/roscon-reyes-relleno-preparado-base-nata-congelado-caja",
-      "disponible": true
-    },
-    {
       "productoId": "87029",
       "nombre": "Roscón de Reyes sin relleno congelado",
       "precio": 6.3,
@@ -62071,8 +62135,8 @@
     {
       "productoId": "81100.2",
       "nombre": "Sardina limpia sin cabeza",
-      "precio": 0.99,
-      "precioReferencia": 4.95,
+      "precio": 0.9,
+      "precioReferencia": 4.5,
       "formato": "Granel",
       "unidadesTotales": 0,
       "tamañoUnidad": 0.2,
@@ -62087,8 +62151,8 @@
     {
       "productoId": "81100.1",
       "nombre": "Sardina sin limpiar",
-      "precio": 0.99,
-      "precioReferencia": 4.95,
+      "precio": 0.9,
+      "precioReferencia": 4.5,
       "formato": "Granel",
       "unidadesTotales": 0,
       "tamañoUnidad": 0.2,
@@ -65159,8 +65223,8 @@
     {
       "productoId": "70711",
       "nombre": "Tarta helada sabor nata y chocolate Hacendado",
-      "precio": 2,
-      "precioReferencia": 2,
+      "precio": 1.8,
+      "precioReferencia": 1.8,
       "formato": "Caja",
       "unidadesTotales": 0,
       "tamañoUnidad": 1,
@@ -71079,8 +71143,8 @@
     {
       "productoId": "39010",
       "nombre": "Zumo pura naranja Hacendado",
-      "precio": 1.85,
-      "precioReferencia": 1.85,
+      "precio": 1.75,
+      "precioReferencia": 1.75,
       "formato": "Brik",
       "unidadesTotales": 0,
       "tamañoUnidad": 1,
