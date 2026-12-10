@@ -1,8 +1,8 @@
 {
-  "actualizado": "2026-12-09T18:58:59.595Z",
+  "actualizado": "2026-12-10T20:54:29.619Z",
   "codigoPostal": "48950",
   "almacen": "4293",
-  "totalProductos": 4449,
+  "totalProductos": 4448,
   "productos": [
     {
       "productoId": "40339",
@@ -3877,22 +3877,6 @@
       "disponible": true
     },
     {
-      "productoId": "5507",
-      "nombre": "Arándanos",
-      "precio": 6.5,
-      "precioReferencia": 13,
-      "formato": "Tarrina",
-      "unidadesTotales": 0,
-      "tamañoUnidad": 0.5,
-      "formatoUnidad": "kg",
-      "pesoAproximado": true,
-      "sección": "Fruta y verdura",
-      "subcategoria": "Otras frutas",
-      "imagen": "https://prod-mercadona.imgix.net/images/7d54e6811369f227bf2fd9e5c5b6a69a.jpg?fit=crop&h=300&w=300",
-      "url": "https://tienda.mercadona.es/product/5507/arandanos-tarrina",
-      "disponible": true
-    },
-    {
       "productoId": "34605",
       "nombre": "Arándanos deshidratados Hacendado",
       "precio": 2.1,
@@ -5271,8 +5255,8 @@
     {
       "productoId": "3824",
       "nombre": "Banana",
-      "precio": 0.29,
-      "precioReferencia": 1.55,
+      "precio": 0.2,
+      "precioReferencia": 1.1,
       "formato": "Pieza",
       "unidadesTotales": 0,
       "tamañoUnidad": 0.184,
@@ -10247,8 +10231,8 @@
     {
       "productoId": "81661.2",
       "nombre": "Boquerón limpio sin cabeza",
-      "precio": 1.39,
-      "precioReferencia": 6.95,
+      "precio": 1.79,
+      "precioReferencia": 8.95,
       "formato": "Granel",
       "unidadesTotales": 0,
       "tamañoUnidad": 0.2,
@@ -10263,8 +10247,8 @@
     {
       "productoId": "81661.1",
       "nombre": "Boquerón sin limpiar",
-      "precio": 1.39,
-      "precioReferencia": 6.95,
+      "precio": 1.79,
+      "precioReferencia": 8.95,
       "formato": "Granel",
       "unidadesTotales": 0,
       "tamañoUnidad": 0.2,
@@ -12080,7 +12064,7 @@
       "pesoAproximado": true,
       "sección": "Cacao, café e infusiones",
       "subcategoria": "Café soluble",
-      "imagen": "https://prod-mercadona.imgix.net/images/89fab90cd637ca80e5e20ae99b8ff436.jpg?fit=crop&h=300&w=300",
+      "imagen": "https://prod-mercadona.imgix.net/images/be5c317ba1f6b8cf697c0c7bf28eaeb5.jpg?fit=crop&h=300&w=300",
       "url": "https://tienda.mercadona.es/product/14349/cafe-soluble-classic-sobres-hacendado-caja",
       "disponible": true
     },
@@ -12128,7 +12112,7 @@
       "pesoAproximado": true,
       "sección": "Cacao, café e infusiones",
       "subcategoria": "Café soluble",
-      "imagen": "https://prod-mercadona.imgix.net/images/8ca748e97fc906ab4e30344039d67cf7.jpg?fit=crop&h=300&w=300",
+      "imagen": "https://prod-mercadona.imgix.net/images/81d6f856aab4e5b68b11d4b0c6685359.jpg?fit=crop&h=300&w=300",
       "url": "https://tienda.mercadona.es/product/14350/cafe-soluble-descafeinado-sobres-hacendado-caja",
       "disponible": true
     },
@@ -27271,8 +27255,8 @@
     {
       "productoId": "69656",
       "nombre": "Espárragos verdes finos",
-      "precio": 4,
-      "precioReferencia": 16,
+      "precio": 4.55,
+      "precioReferencia": 18.2,
       "formato": "Manojo",
       "unidadesTotales": 0,
       "tamañoUnidad": 0.25,
@@ -27527,8 +27511,8 @@
     {
       "productoId": "70008",
       "nombre": "Esponja de calzado incoloro brillo y protección Yak",
-      "precio": 1.75,
-      "precioReferencia": 1.75,
+      "precio": 1.95,
+      "precioReferencia": 1.95,
       "formato": "Envase",
       "unidadesTotales": 0,
       "tamañoUnidad": 1,
@@ -29424,7 +29408,7 @@
       "pesoAproximado": true,
       "sección": "Fruta y verdura",
       "subcategoria": "Otras frutas",
-      "imagen": "https://prod-mercadona.imgix.net/images/c0a47add53ef148206d34d77d60f8370.jpg?fit=crop&h=300&w=300",
+      "imagen": "https://prod-mercadona.imgix.net/images/c0a47add53ef148206d34d77d60f8370.jpeg?fit=crop&h=300&w=300",
       "url": "https://tienda.mercadona.es/product/3715/freson-bandeja",
       "disponible": true
     },
@@ -31303,8 +31287,8 @@
     {
       "productoId": "20930",
       "nombre": "Gel de baño Frutal Deliplus piel normal",
-      "precio": 1.2,
-      "precioReferencia": 0.12,
+      "precio": 1.3,
+      "precioReferencia": 0.13,
       "formato": "Botella",
       "unidadesTotales": 0,
       "tamañoUnidad": 1,
@@ -34583,8 +34567,8 @@
     {
       "productoId": "46699",
       "nombre": "Jabón de manos dermoprotector Deliplus",
-      "precio": 0.8,
-      "precioReferencia": 0.16,
+      "precio": 0.9,
+      "precioReferencia": 0.18,
       "formato": "Bote",
       "unidadesTotales": 0,
       "tamañoUnidad": 0.5,
@@ -34695,8 +34679,8 @@
     {
       "productoId": "18284",
       "nombre": "Jabón de manos Vanilla Noir Deliplus",
-      "precio": 2.5,
-      "precioReferencia": 0.834,
+      "precio": 1.9,
+      "precioReferencia": 0.634,
       "formato": "Bote",
       "unidadesTotales": 0,
       "tamañoUnidad": 0.3,
@@ -34930,22 +34914,6 @@
       "subcategoria": "Jamón serrano",
       "imagen": "https://prod-mercadona.imgix.net/images/3c6cadae4434bb412f05ddf696a4e0cb.jpg?fit=crop&h=300&w=300",
       "url": "https://tienda.mercadona.es/product/21408/jamon-bellota-iberico-100-iberiberico-pieza",
-      "disponible": true
-    },
-    {
-      "productoId": "21536",
-      "nombre": "Jamón de bellota ibérico 100% La Hacienda del ibérico",
-      "precio": 275,
-      "precioReferencia": 39.286,
-      "formato": "Pieza",
-      "unidadesTotales": 0,
-      "tamañoUnidad": 6.5,
-      "formatoUnidad": "kg",
-      "pesoAproximado": true,
-      "sección": "Charcutería y quesos",
-      "subcategoria": "Jamón serrano",
-      "imagen": "https://prod-mercadona.imgix.net/images/cfa25e9e23130cd26182a80f3dcc0968.jpg?fit=crop&h=300&w=300",
-      "url": "https://tienda.mercadona.es/product/21536/jamon-bellota-iberico-100-hacienda-iberico-pieza",
       "disponible": true
     },
     {
@@ -38679,8 +38647,8 @@
     {
       "productoId": "42371",
       "nombre": "Limpiamáquinas lavavajillas Finish líquido",
-      "precio": 3.75,
-      "precioReferencia": 15,
+      "precio": 2.95,
+      "precioReferencia": 11.8,
       "formato": "Botella",
       "unidadesTotales": 0,
       "tamañoUnidad": 0.25,
@@ -39296,7 +39264,7 @@
       "pesoAproximado": true,
       "sección": "Maquillaje",
       "subcategoria": "Máscara de pestañas",
-      "imagen": "https://prod-mercadona.imgix.net/images/130eb2038dfd48c367a917f28014d9c8.jpg?fit=crop&h=300&w=300",
+      "imagen": "https://prod-mercadona.imgix.net/images/c78ce7eded2552d5a2cbfaa755d8ea6d.jpg?fit=crop&h=300&w=300",
       "url": "https://tienda.mercadona.es/product/17943/lote-face-beauty-deliplus",
       "disponible": true
     },
@@ -46128,7 +46096,7 @@
       "pesoAproximado": true,
       "sección": "Maquillaje",
       "subcategoria": "Sombra de ojos",
-      "imagen": "https://prod-mercadona.imgix.net/images/a70c3b01d6b817de4b0e9129da09bcfe.jpg?fit=crop&h=300&w=300",
+      "imagen": "https://prod-mercadona.imgix.net/images/f088f4beaa683ea49e8e7bc3fe0b86ce.jpg?fit=crop&h=300&w=300",
       "url": "https://tienda.mercadona.es/product/12089/paleta-sombras-ojos-deliplus-09-borgonas",
       "disponible": true
     },
@@ -56135,8 +56103,8 @@
     {
       "productoId": "51197",
       "nombre": "Queso feta mezcla Hacendado en dados",
-      "precio": 2.4,
-      "precioReferencia": 16,
+      "precio": 2.5,
+      "precioReferencia": 16.667,
       "formato": "Tarrina",
       "unidadesTotales": 0,
       "tamañoUnidad": 0.37,
@@ -60261,6 +60229,22 @@
       "disponible": true
     },
     {
+      "productoId": "87027",
+      "nombre": "Roscón de Reyes relleno de preparado a base de nata Hacendado congelado",
+      "precio": 9.3,
+      "precioReferencia": 11.625,
+      "formato": "Caja",
+      "unidadesTotales": 0,
+      "tamañoUnidad": 0.8,
+      "formatoUnidad": "kg",
+      "pesoAproximado": true,
+      "sección": "Panadería y pastelería",
+      "subcategoria": "Pastelería",
+      "imagen": "https://prod-mercadona.imgix.net/images/9203d33b32f8ef412a6ea499e18f5480.jpeg?fit=crop&h=300&w=300",
+      "url": "https://tienda.mercadona.es/product/87027/roscon-reyes-relleno-preparado-base-nata-congelado-caja",
+      "disponible": true
+    },
+    {
       "productoId": "87029",
       "nombre": "Roscón de Reyes sin relleno congelado",
       "precio": 6.3,
@@ -62135,8 +62119,8 @@
     {
       "productoId": "81100.2",
       "nombre": "Sardina limpia sin cabeza",
-      "precio": 0.9,
-      "precioReferencia": 4.5,
+      "precio": 1.19,
+      "precioReferencia": 5.95,
       "formato": "Granel",
       "unidadesTotales": 0,
       "tamañoUnidad": 0.2,
@@ -62151,8 +62135,8 @@
     {
       "productoId": "81100.1",
       "nombre": "Sardina sin limpiar",
-      "precio": 0.9,
-      "precioReferencia": 4.5,
+      "precio": 1.19,
+      "precioReferencia": 5.95,
       "formato": "Granel",
       "unidadesTotales": 0,
       "tamañoUnidad": 0.2,
@@ -69840,7 +69824,7 @@
       "pesoAproximado": true,
       "sección": "Bodega",
       "subcategoria": "Otros vinos tintos",
-      "imagen": "https://prod-mercadona.imgix.net/images/b20781383c320bba221ff536e3f871c0.jpg?fit=crop&h=300&w=300",
+      "imagen": "https://prod-mercadona.imgix.net/images/b20781383c320bba221ff536e3f871c0.jpeg?fit=crop&h=300&w=300",
       "url": "https://tienda.mercadona.es/product/37217/vino-tinto-do-dama-toro-farina-roble-botella",
       "disponible": true
     },
