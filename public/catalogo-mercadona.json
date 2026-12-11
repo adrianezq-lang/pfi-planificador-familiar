@@ -1,8 +1,8 @@
 {
-  "actualizado": "2026-12-10T20:54:29.619Z",
+  "actualizado": "2026-12-11T21:59:06.578Z",
   "codigoPostal": "48950",
   "almacen": "4293",
-  "totalProductos": 4448,
+  "totalProductos": 4447,
   "productos": [
     {
       "productoId": "40339",
@@ -3863,8 +3863,8 @@
     {
       "productoId": "5501",
       "nombre": "Arándanos",
-      "precio": 3.35,
-      "precioReferencia": 14.889,
+      "precio": 3.2,
+      "precioReferencia": 14.223,
       "formato": "Vaso",
       "unidadesTotales": 0,
       "tamañoUnidad": 0.225,
@@ -10080,7 +10080,7 @@
       "pesoAproximado": true,
       "sección": "Carne",
       "subcategoria": "Empanados y elaborados",
-      "imagen": "https://prod-mercadona.imgix.net/images/a72b8b3ea4884a97fc3474075fd3e792.jpg?fit=crop&h=300&w=300",
+      "imagen": "https://prod-mercadona.imgix.net/images/22b0ed438ae88b67ba9febd7a403b866.jpg?fit=crop&h=300&w=300",
       "url": "https://tienda.mercadona.es/product/17620/bocado-vacuno-bomba-carrillada-empanada-bandeja",
       "disponible": true
     },
@@ -10183,8 +10183,8 @@
     {
       "productoId": "12157",
       "nombre": "Bombones Ferrero Rocher",
-      "precio": 6.95,
-      "precioReferencia": 34.75,
+      "precio": 6.35,
+      "precioReferencia": 31.75,
       "formato": "Caja",
       "unidadesTotales": 16,
       "tamañoUnidad": 0.2,
@@ -10231,8 +10231,8 @@
     {
       "productoId": "81661.2",
       "nombre": "Boquerón limpio sin cabeza",
-      "precio": 1.79,
-      "precioReferencia": 8.95,
+      "precio": 1.39,
+      "precioReferencia": 6.95,
       "formato": "Granel",
       "unidadesTotales": 0,
       "tamañoUnidad": 0.2,
@@ -10247,8 +10247,8 @@
     {
       "productoId": "81661.1",
       "nombre": "Boquerón sin limpiar",
-      "precio": 1.79,
-      "precioReferencia": 8.95,
+      "precio": 1.39,
+      "precioReferencia": 6.95,
       "formato": "Granel",
       "unidadesTotales": 0,
       "tamañoUnidad": 0.2,
@@ -19959,8 +19959,8 @@
     {
       "productoId": "52101",
       "nombre": "Comida perro adulto Compy original",
-      "precio": 12.3,
-      "precioReferencia": 0.684,
+      "precio": 12,
+      "precioReferencia": 0.667,
       "formato": "Saco",
       "unidadesTotales": 0,
       "tamañoUnidad": 18,
@@ -19975,8 +19975,8 @@
     {
       "productoId": "13333",
       "nombre": "Comida perro con pollo fresco, frutas y verduras adulto Supreme Compy",
-      "precio": 24.5,
-      "precioReferencia": 2.45,
+      "precio": 23.5,
+      "precioReferencia": 2.35,
       "formato": "Saco",
       "unidadesTotales": 0,
       "tamañoUnidad": 10,
@@ -20007,8 +20007,8 @@
     {
       "productoId": "23207",
       "nombre": "Comida perro con pollo fresco, frutas y verduras júnior Supreme Compy",
-      "precio": 6,
-      "precioReferencia": 4,
+      "precio": 5.5,
+      "precioReferencia": 3.667,
       "formato": "Paquete",
       "unidadesTotales": 0,
       "tamañoUnidad": 1.5,
@@ -20039,8 +20039,8 @@
     {
       "productoId": "23204",
       "nombre": "Comida perro con pollo, arroz, frutas y verduras júnior Compy",
-      "precio": 6.75,
-      "precioReferencia": 1.688,
+      "precio": 6.4,
+      "precioReferencia": 1.6,
       "formato": "Paquete",
       "unidadesTotales": 0,
       "tamañoUnidad": 4,
@@ -20151,8 +20151,8 @@
     {
       "productoId": "15562",
       "nombre": "Comida perro con salmón fresco, frutas y verduras adulto Supreme Compy",
-      "precio": 6,
-      "precioReferencia": 4,
+      "precio": 5.5,
+      "precioReferencia": 3.667,
       "formato": "Paquete",
       "unidadesTotales": 0,
       "tamañoUnidad": 1.5,
@@ -37104,7 +37104,7 @@
       "pesoAproximado": true,
       "sección": "Huevos, leche y mantequilla",
       "subcategoria": "Leche semidesnatada",
-      "imagen": "https://prod-mercadona.imgix.net/images/7f91dfedcf0dff19cc00bf464475c052.jpg?fit=crop&h=300&w=300",
+      "imagen": "https://prod-mercadona.imgix.net/images/599728432d51afa362440f7a580864c7.jpeg?fit=crop&h=300&w=300",
       "url": "https://tienda.mercadona.es/product/10502/leche-semidesnatada-asturiana-botella",
       "disponible": true
     },
@@ -42727,8 +42727,8 @@
     {
       "productoId": "3515",
       "nombre": "Medio melón piel de sapo",
-      "precio": 4.42,
-      "precioReferencia": 2.6,
+      "precio": 3.99,
+      "precioReferencia": 2.35,
       "formato": "1/2 Pieza",
       "unidadesTotales": 0,
       "tamañoUnidad": 1.7,
@@ -43031,8 +43031,8 @@
     {
       "productoId": "3506",
       "nombre": "Melón piel de sapo",
-      "precio": 7.7,
-      "precioReferencia": 2.2,
+      "precio": 6.83,
+      "precioReferencia": 1.95,
       "formato": "Pieza",
       "unidadesTotales": 0,
       "tamañoUnidad": 3.5,
@@ -45943,8 +45943,8 @@
     {
       "productoId": "6305",
       "nombre": "Pajaritas vegetales Hacendado",
-      "precio": 1,
-      "precioReferencia": 2,
+      "precio": 1.1,
+      "precioReferencia": 2.2,
       "formato": "Paquete",
       "unidadesTotales": 0,
       "tamañoUnidad": 0.5,
@@ -49031,8 +49031,8 @@
     {
       "productoId": "17640",
       "nombre": "Pasta fusilloni vegetal Hacendado",
-      "precio": 1.15,
-      "precioReferencia": 2.3,
+      "precio": 1.25,
+      "precioReferencia": 2.5,
       "formato": "Paquete",
       "unidadesTotales": 0,
       "tamañoUnidad": 0.5,
@@ -49159,8 +49159,8 @@
     {
       "productoId": "6371",
       "nombre": "Pasta trottole vegetales Hacendado",
-      "precio": 1.15,
-      "precioReferencia": 2.3,
+      "precio": 1.25,
+      "precioReferencia": 2.5,
       "formato": "Paquete",
       "unidadesTotales": 0,
       "tamañoUnidad": 0.5,
@@ -59239,8 +59239,8 @@
     {
       "productoId": "27761",
       "nombre": "Refresco limón Schweppes original",
-      "precio": 7.76,
-      "precioReferencia": 2.94,
+      "precio": 5.2,
+      "precioReferencia": 1.97,
       "formato": "Pack-8",
       "unidadesTotales": 8,
       "tamañoUnidad": 2.64,
@@ -62119,8 +62119,8 @@
     {
       "productoId": "81100.2",
       "nombre": "Sardina limpia sin cabeza",
-      "precio": 1.19,
-      "precioReferencia": 5.95,
+      "precio": 0.99,
+      "precioReferencia": 4.95,
       "formato": "Granel",
       "unidadesTotales": 0,
       "tamañoUnidad": 0.2,
@@ -62135,8 +62135,8 @@
     {
       "productoId": "81100.1",
       "nombre": "Sardina sin limpiar",
-      "precio": 1.19,
-      "precioReferencia": 5.95,
+      "precio": 0.99,
+      "precioReferencia": 4.95,
       "formato": "Granel",
       "unidadesTotales": 0,
       "tamañoUnidad": 0.2,
@@ -63282,22 +63282,6 @@
       "subcategoria": "Snacks",
       "imagen": "https://prod-mercadona.imgix.net/images/c17299d93bee0b00dcbf1b46694dbcbe.jpg?fit=crop&h=300&w=300",
       "url": "https://tienda.mercadona.es/product/86358/snack-gato-crunchy-con-hierba-gatera-compy-cuidado-dientes-paquete",
-      "disponible": true
-    },
-    {
-      "productoId": "16253",
-      "nombre": "Snack de lentejas horneado Lentils Hacendado",
-      "precio": 1.25,
-      "precioReferencia": 12.5,
-      "formato": "Paquete",
-      "unidadesTotales": 0,
-      "tamañoUnidad": 0.1,
-      "formatoUnidad": "kg",
-      "pesoAproximado": true,
-      "sección": "Aperitivos",
-      "subcategoria": "Snacks",
-      "imagen": "https://prod-mercadona.imgix.net/images/e8f2273594390235dba90e7663cec87a.jpg?fit=crop&h=300&w=300",
-      "url": "https://tienda.mercadona.es/product/16253/snack-horneado-lentils-hacendado-paquete",
       "disponible": true
     },
     {
@@ -65520,7 +65504,7 @@
       "pesoAproximado": true,
       "sección": "Limpieza y hogar",
       "subcategoria": "Cubiertos, vajilla y mantel",
-      "imagen": "https://prod-mercadona.imgix.net/images/20ed85f5f043b509687ab4752fbc68d8.jpg?fit=crop&h=300&w=300",
+      "imagen": "https://prod-mercadona.imgix.net/images/3d91660dc2583c61872c2786631eee88.jpg?fit=crop&h=300&w=300",
       "url": "https://tienda.mercadona.es/product/13716/tenedores-plastico-bosque-verde-reutilizables-paquete",
       "disponible": true
     },
@@ -66807,8 +66791,8 @@
     {
       "productoId": "86117",
       "nombre": "Tónica original Schweppes",
-      "precio": 6.3,
-      "precioReferencia": 5.25,
+      "precio": 5.52,
+      "precioReferencia": 4.6,
       "formato": "Pack-6",
       "unidadesTotales": 6,
       "tamañoUnidad": 1.2,
@@ -66823,8 +66807,8 @@
     {
       "productoId": "86118",
       "nombre": "Tónica original Schweppes",
-      "precio": 1.1,
-      "precioReferencia": 5.5,
+      "precio": 0.99,
+      "precioReferencia": 4.95,
       "formato": "Botellín",
       "unidadesTotales": 0,
       "tamañoUnidad": 0.2,
@@ -69184,7 +69168,7 @@
       "pesoAproximado": true,
       "sección": "Bodega",
       "subcategoria": "Vinos semidulces",
-      "imagen": "https://prod-mercadona.imgix.net/images/4a970739f40ed8173b14c81d4fd93a7d.jpeg?fit=crop&h=300&w=300",
+      "imagen": "https://prod-mercadona.imgix.net/images/3a7cb45bae7625ac3282bbf30aa84d8e.jpg?fit=crop&h=300&w=300",
       "url": "https://tienda.mercadona.es/product/24077/vino-blanco-semidulce-verdejo-finca-malcriada-botella",
       "disponible": true
     },
@@ -69653,6 +69637,22 @@
       "disponible": true
     },
     {
+      "productoId": "12958",
+      "nombre": "Vino tinto dulce de aguja frizzante Rosso Dolce Cueva peccato",
+      "precio": 2.6,
+      "precioReferencia": 3.467,
+      "formato": "Botella",
+      "unidadesTotales": 0,
+      "tamañoUnidad": 0.75,
+      "formatoUnidad": "l",
+      "pesoAproximado": true,
+      "sección": "Bodega",
+      "subcategoria": "Vino lambrusco y espumoso",
+      "imagen": "https://prod-mercadona.imgix.net/images/ec67bb392349b880ae4fc04ccae1df51.jpg?fit=crop&h=300&w=300",
+      "url": "https://tienda.mercadona.es/product/12958/vino-tinto-dulce-aguja-rosso-dolce-cueva-peccato-frizzante-botella",
+      "disponible": true
+    },
+    {
       "productoId": "11583",
       "nombre": "Vino tinto Fariña DO Gran Dama de Toro",
       "precio": 5.9,
@@ -69682,22 +69682,6 @@
       "subcategoria": "Otros vinos tintos",
       "imagen": "https://prod-mercadona.imgix.net/images/db815b83a8383f9a956465e93794957c.jpg?fit=crop&h=300&w=300",
       "url": "https://tienda.mercadona.es/product/22502/vino-tinto-do-campo-borja-garnacha-mallacan-borsao-botella",
-      "disponible": true
-    },
-    {
-      "productoId": "35886",
-      "nombre": "Vino tinto Mar de Uvas DO Monterrei Mencia",
-      "precio": 3.9,
-      "precioReferencia": 5.2,
-      "formato": "Botella",
-      "unidadesTotales": 0,
-      "tamañoUnidad": 0.75,
-      "formatoUnidad": "l",
-      "pesoAproximado": true,
-      "sección": "Bodega",
-      "subcategoria": "Otros vinos tintos",
-      "imagen": "https://prod-mercadona.imgix.net/images/492f0e2f17b0c14b25b45bc592ddb8f0.jpg?fit=crop&h=300&w=300",
-      "url": "https://tienda.mercadona.es/product/35886/vino-tinto-do-monterrey-mencia-mar-uvas-botella",
       "disponible": true
     },
     {
