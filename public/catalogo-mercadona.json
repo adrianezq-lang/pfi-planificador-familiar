@@ -1,8 +1,8 @@
 {
-  "actualizado": "2026-12-11T21:59:06.578Z",
+  "actualizado": "2026-12-12T20:45:23.157Z",
   "codigoPostal": "48950",
   "almacen": "4293",
-  "totalProductos": 4447,
+  "totalProductos": 4444,
   "productos": [
     {
       "productoId": "40339",
@@ -9621,22 +9621,6 @@
       "disponible": true
     },
     {
-      "productoId": "9976",
-      "nombre": "Bollo preñao",
-      "precio": 0.95,
-      "precioReferencia": 15.834,
-      "formato": "Pieza",
-      "unidadesTotales": 0,
-      "tamañoUnidad": 0.06,
-      "formatoUnidad": "kg",
-      "pesoAproximado": true,
-      "sección": "Panadería y pastelería",
-      "subcategoria": "Bollería salada",
-      "imagen": "https://prod-mercadona.imgix.net/images/96bc7e7a2aa8e5c6967d007389154758.jpg?fit=crop&h=300&w=300",
-      "url": "https://tienda.mercadona.es/product/9976/bollo-prenao-pieza",
-      "disponible": true
-    },
-    {
       "productoId": "11656",
       "nombre": "Bollo relleno de mantequilla",
       "precio": 2.6,
@@ -10583,8 +10567,8 @@
     {
       "productoId": "62320",
       "nombre": "Buey de mar cocido Hacendado congelado",
-      "precio": 11.68,
-      "precioReferencia": 16.33,
+      "precio": 9.29,
+      "precioReferencia": 13,
       "formato": "Pieza",
       "unidadesTotales": 0,
       "tamañoUnidad": 0.715,
@@ -21941,22 +21925,6 @@
       "disponible": true
     },
     {
-      "productoId": "8447",
-      "nombre": "Crema de marisco Hacendado",
-      "precio": 2,
-      "precioReferencia": 4,
-      "formato": "Brik",
-      "unidadesTotales": 0,
-      "tamañoUnidad": 0.5,
-      "formatoUnidad": "l",
-      "pesoAproximado": true,
-      "sección": "Conservas, caldos y cremas",
-      "subcategoria": "Cremas y puré",
-      "imagen": "https://prod-mercadona.imgix.net/images/0d8342773ae2a6bae230564c9ea13e55.jpg?fit=crop&h=300&w=300",
-      "url": "https://tienda.mercadona.es/product/8447/crema-marisco-hacendado-brick",
-      "disponible": true
-    },
-    {
       "productoId": "8448",
       "nombre": "Crema de pollo Hacendado con verduras",
       "precio": 1,
@@ -27685,22 +27653,6 @@
       "disponible": true
     },
     {
-      "productoId": "9778",
-      "nombre": "Estropajo almohadilla Bosque Verde limpieza delicada",
-      "precio": 0.95,
-      "precioReferencia": 0.475,
-      "formato": "Paquete",
-      "unidadesTotales": 0,
-      "tamañoUnidad": 2,
-      "formatoUnidad": "ud",
-      "pesoAproximado": true,
-      "sección": "Limpieza y hogar",
-      "subcategoria": "Estropajo",
-      "imagen": "https://prod-mercadona.imgix.net/images/379643106017b4293ef399a4b52caa5d.jpg?fit=crop&h=300&w=300",
-      "url": "https://tienda.mercadona.es/product/9778/estropajo-almohadilla-bosque-verde-limpieza-delicada-paquete",
-      "disponible": true
-    },
-    {
       "productoId": "71309",
       "nombre": "Estropajo baño Bosque Verde",
       "precio": 1,
@@ -31557,22 +31509,6 @@
       "disponible": true
     },
     {
-      "productoId": "13924",
-      "nombre": "Gel fijador cabello con aceite de oliva Eco style",
-      "precio": 2.85,
-      "precioReferencia": 1.208,
-      "formato": "Bote",
-      "unidadesTotales": 0,
-      "tamañoUnidad": 0.237,
-      "formatoUnidad": "l",
-      "pesoAproximado": true,
-      "sección": "Cuidado del cabello",
-      "subcategoria": "Gomina y cera",
-      "imagen": "https://prod-mercadona.imgix.net/images/ace447e5f5b2c71f448f8e19e46f5a81.jpg?fit=crop&h=300&w=300",
-      "url": "https://tienda.mercadona.es/product/13924/gel-fijador-cabello-con-aceite-oliva-eco-style-bote",
-      "disponible": true
-    },
-    {
       "productoId": "17986",
       "nombre": "Gel fijador cabello con aloe vera Nature Deliplus 0% alcohol",
       "precio": 2.95,
@@ -32514,38 +32450,6 @@
       "subcategoria": "Esponjas",
       "imagen": "https://prod-mercadona.imgix.net/images/10394052f68ea53faecb81ffe5f4594c.jpg?fit=crop&h=300&w=300",
       "url": "https://tienda.mercadona.es/product/13655/guante-crin-exfoliante-deliplus-paquete",
-      "disponible": true
-    },
-    {
-      "productoId": "71399",
-      "nombre": "Guantes 100% nitrilo Bosque Verde talla grande",
-      "precio": 1.95,
-      "precioReferencia": 0.975,
-      "formato": "Paquete",
-      "unidadesTotales": 2,
-      "tamañoUnidad": 1,
-      "formatoUnidad": "ud",
-      "pesoAproximado": true,
-      "sección": "Limpieza y hogar",
-      "subcategoria": "Guantes",
-      "imagen": "https://prod-mercadona.imgix.net/images/dc9304ab539a6f2d1c8fe47cd726fefc.jpg?fit=crop&h=300&w=300",
-      "url": "https://tienda.mercadona.es/product/71399/guantes-100-nitrilo-bosque-verde-talla-grande-resistentes-lejia-paquete",
-      "disponible": true
-    },
-    {
-      "productoId": "71397",
-      "nombre": "Guantes 100% nitrilo Bosque Verde talla pequeña",
-      "precio": 1.95,
-      "precioReferencia": 0.975,
-      "formato": "Paquete",
-      "unidadesTotales": 2,
-      "tamañoUnidad": 1,
-      "formatoUnidad": "ud",
-      "pesoAproximado": true,
-      "sección": "Limpieza y hogar",
-      "subcategoria": "Guantes",
-      "imagen": "https://prod-mercadona.imgix.net/images/e3513870fc275671f44e360c98d41d16.jpg?fit=crop&h=300&w=300",
-      "url": "https://tienda.mercadona.es/product/71397/guantes-100-nitrilo-bosque-verde-talla-pequena-resistentes-lejia-paquete",
       "disponible": true
     },
     {
@@ -38085,22 +37989,6 @@
       "disponible": true
     },
     {
-      "productoId": "44303",
-      "nombre": "Limpia Tapicerías y Alfombras con espuma activa Bosque Verde",
-      "precio": 1.75,
-      "precioReferencia": 2.334,
-      "formato": "Botella",
-      "unidadesTotales": 0,
-      "tamañoUnidad": 0.75,
-      "formatoUnidad": "l",
-      "pesoAproximado": true,
-      "sección": "Limpieza y hogar",
-      "subcategoria": "Limpieza muebles",
-      "imagen": "https://prod-mercadona.imgix.net/images/cf4f1681a00a7928b8bf55256460e5fa.jpg?fit=crop&h=300&w=300",
-      "url": "https://tienda.mercadona.es/product/44303/limpia-tapicerias-alfombras-con-espuma-activa-bosque-verde-con-pistola-botella",
-      "disponible": true
-    },
-    {
       "productoId": "73207",
       "nombre": "Limpiacristales Bosque Verde",
       "precio": 1.9,
@@ -40306,6 +40194,22 @@
       "subcategoria": "Fruta desecada",
       "imagen": "https://prod-mercadona.imgix.net/images/1876e7d23c0b823d8ee3bff91f75577c.jpg?fit=crop&h=300&w=300",
       "url": "https://tienda.mercadona.es/product/34209/mango-deshidratado-hacendado-sin-azucar-anadido-paquete",
+      "disponible": true
+    },
+    {
+      "productoId": "18905",
+      "nombre": "Manitas de cerdo guisadas en salsa Hacendado",
+      "precio": 4,
+      "precioReferencia": 10.811,
+      "formato": "Caja",
+      "unidadesTotales": 0,
+      "tamañoUnidad": 0.37,
+      "formatoUnidad": "kg",
+      "pesoAproximado": true,
+      "sección": "Pizzas y platos preparados",
+      "subcategoria": "Carne",
+      "imagen": "https://prod-mercadona.imgix.net/images/0bd9091e47f138722bfefd3a2628a268.jpg?fit=crop&h=300&w=300",
+      "url": "https://tienda.mercadona.es/product/18905/manitas-cerdo-guisadas-salsa-hacendado-caja",
       "disponible": true
     },
     {
@@ -46565,6 +46469,22 @@
       "disponible": true
     },
     {
+      "productoId": "18598",
+      "nombre": "Pan con chorizo",
+      "precio": 1.2,
+      "precioReferencia": 10,
+      "formato": "ud.",
+      "unidadesTotales": 1,
+      "tamañoUnidad": 0.12,
+      "formatoUnidad": "kg",
+      "pesoAproximado": true,
+      "sección": "Panadería y pastelería",
+      "subcategoria": "Pan de bocadillo",
+      "imagen": "https://prod-mercadona.imgix.net/images/8fa505030f58d7ff3f1ebaabe6214aa6.jpg?fit=crop&h=300&w=300",
+      "url": "https://tienda.mercadona.es/product/18598/pan-con-chorizo",
+      "disponible": true
+    },
+    {
       "productoId": "18754",
       "nombre": "Pan de burger Bretzel Hacendado",
       "precio": 1.05,
@@ -51045,6 +50965,54 @@
       "disponible": true
     },
     {
+      "productoId": "17476",
+      "nombre": "Perfilador de ojos Eyeliner Multicromático Long Lasting Deliplus 02 verde",
+      "precio": 4,
+      "precioReferencia": 4,
+      "formato": "Envase",
+      "unidadesTotales": 0,
+      "tamañoUnidad": 1,
+      "formatoUnidad": "ud",
+      "pesoAproximado": true,
+      "sección": "Maquillaje",
+      "subcategoria": "Perfilador de ojos",
+      "imagen": "https://prod-mercadona.imgix.net/images/b0eb7a83003788f3f579776d5cf6fc5e.jpg?fit=crop&h=300&w=300",
+      "url": "https://tienda.mercadona.es/product/17476/perfilador-ojos-eyeliner-multicromatico-long-lasting-deliplus-02-verde",
+      "disponible": true
+    },
+    {
+      "productoId": "18492",
+      "nombre": "Perfilador de ojos Eyeliner Multicromático Long Lasting Deliplus 03 rojo",
+      "precio": 4,
+      "precioReferencia": 4,
+      "formato": "Envase",
+      "unidadesTotales": 0,
+      "tamañoUnidad": 1,
+      "formatoUnidad": "ud",
+      "pesoAproximado": true,
+      "sección": "Maquillaje",
+      "subcategoria": "Perfilador de ojos",
+      "imagen": "https://prod-mercadona.imgix.net/images/d99ec74a26999d413e5ec119b0ebfa01.jpg?fit=crop&h=300&w=300",
+      "url": "https://tienda.mercadona.es/product/18492/perfilador-ojos-eyeliner-multicromatico-long-lasting-deliplus-03-rojo",
+      "disponible": true
+    },
+    {
+      "productoId": "18493",
+      "nombre": "Perfilador de ojos Eyeliner Multicromático Long Lasting Deliplus 04 azul",
+      "precio": 4,
+      "precioReferencia": 4,
+      "formato": "Envase",
+      "unidadesTotales": 0,
+      "tamañoUnidad": 1,
+      "formatoUnidad": "ud",
+      "pesoAproximado": true,
+      "sección": "Maquillaje",
+      "subcategoria": "Perfilador de ojos",
+      "imagen": "https://prod-mercadona.imgix.net/images/f170081618df6ee4b38a64793adcaf86.jpg?fit=crop&h=300&w=300",
+      "url": "https://tienda.mercadona.es/product/18493/perfilador-ojos-eyeliner-multicromatico-long-lasting-deliplus-04-azul",
+      "disponible": true
+    },
+    {
       "productoId": "23199",
       "nombre": "Perfilador de ojos Waterproof Deliplus 01 negro",
       "precio": 2.5,
@@ -51351,8 +51319,8 @@
     {
       "productoId": "68029",
       "nombre": "Petit Nesquik Nestlé",
-      "precio": 1.85,
-      "precioReferencia": 5.139,
+      "precio": 1.95,
+      "precioReferencia": 5.417,
       "formato": "Pack-6",
       "unidadesTotales": 6,
       "tamañoUnidad": 0.36,
@@ -61045,22 +61013,6 @@
       "disponible": true
     },
     {
-      "productoId": "86445",
-      "nombre": "Salchichón extra Hacendado",
-      "precio": 4.25,
-      "precioReferencia": 4.25,
-      "formato": "Pieza",
-      "unidadesTotales": 0,
-      "tamañoUnidad": 0.4,
-      "formatoUnidad": "kg",
-      "pesoAproximado": true,
-      "sección": "Charcutería y quesos",
-      "subcategoria": "Salchichón",
-      "imagen": "https://prod-mercadona.imgix.net/images/12077ece3ab37a3279f2339246d2bd82.jpg?fit=crop&h=300&w=300",
-      "url": "https://tienda.mercadona.es/product/86445/salchichon-extra-hacendado",
-      "disponible": true
-    },
-    {
       "productoId": "59085",
       "nombre": "Salchichón extra Hacendado lonchas",
       "precio": 1.75,
@@ -62119,8 +62071,8 @@
     {
       "productoId": "81100.2",
       "nombre": "Sardina limpia sin cabeza",
-      "precio": 0.99,
-      "precioReferencia": 4.95,
+      "precio": 1.19,
+      "precioReferencia": 5.95,
       "formato": "Granel",
       "unidadesTotales": 0,
       "tamañoUnidad": 0.2,
@@ -62135,8 +62087,8 @@
     {
       "productoId": "81100.1",
       "nombre": "Sardina sin limpiar",
-      "precio": 0.99,
-      "precioReferencia": 4.95,
+      "precio": 1.19,
+      "precioReferencia": 5.95,
       "formato": "Granel",
       "unidadesTotales": 0,
       "tamañoUnidad": 0.2,
