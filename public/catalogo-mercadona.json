@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-16T15:59:28.855Z",
+  "actualizado": "2026-12-17T11:41:56.199Z",
   "codigoPostal": "48950",
   "almacen": "4293",
   "totalProductos": 4448,
@@ -4544,7 +4544,7 @@
       "pesoAproximado": true,
       "sección": "Conservas, caldos y cremas",
       "subcategoria": "Atún",
-      "imagen": "https://prod-mercadona.imgix.net/images/ff946d98e9578c45513cbf77bbf4127d.jpg?fit=crop&h=300&w=300",
+      "imagen": "https://prod-mercadona.imgix.net/images/dd2cb476da32dfaf081c2034d68df433.jpg?fit=crop&h=300&w=300",
       "url": "https://tienda.mercadona.es/product/18071/atun-claro-aceite-oliva-hacendado-lata",
       "disponible": true
     },
@@ -10082,22 +10082,6 @@
       "subcategoria": "Bombones",
       "imagen": "https://prod-mercadona.imgix.net/images/d351996ca0f041c1f2cf62b309c7537c.jpg?fit=crop&h=300&w=300",
       "url": "https://tienda.mercadona.es/product/35909/bombones-cereza-licor-hacendado-con-chocolate-negro-paquete",
-      "disponible": true
-    },
-    {
-      "productoId": "86496",
-      "nombre": "Bombones de chocolate con leche Lindor Lindt",
-      "precio": 6.8,
-      "precioReferencia": 34,
-      "formato": "Caja",
-      "unidadesTotales": 0,
-      "tamañoUnidad": 0.2,
-      "formatoUnidad": "kg",
-      "pesoAproximado": true,
-      "sección": "Azúcar, caramelos y chocolate",
-      "subcategoria": "Bombones",
-      "imagen": "https://prod-mercadona.imgix.net/images/51a498f0950bd79794882a52edcb8e79.jpg?fit=crop&h=300&w=300",
-      "url": "https://tienda.mercadona.es/product/86496/bombones-chocolate-con-leche-lindor-lindt-caja",
       "disponible": true
     },
     {
@@ -20512,7 +20496,7 @@
       "pesoAproximado": true,
       "sección": "Cuidado facial y corporal",
       "subcategoria": "Compresas",
-      "imagen": "https://prod-mercadona.imgix.net/images/bc008063f69095e635b64db696982ccc.jpg?fit=crop&h=300&w=300",
+      "imagen": "https://prod-mercadona.imgix.net/images/27e318d9022001eb488e6935ae1c79d5.jpg?fit=crop&h=300&w=300",
       "url": "https://tienda.mercadona.es/product/16293/compresa-sin-alas-normal-evax-cotton-like-paquete",
       "disponible": true
     },
@@ -23351,8 +23335,8 @@
     {
       "productoId": "73999",
       "nombre": "Dentífrico Max Fresh Colgate sabor menta fresca",
-      "precio": 2.25,
-      "precioReferencia": 2.25,
+      "precio": 2.85,
+      "precioReferencia": 2.85,
       "formato": "Tubo",
       "unidadesTotales": 0,
       "tamañoUnidad": 0.1,
@@ -23383,8 +23367,8 @@
     {
       "productoId": "13913",
       "nombre": "Dentífrico Pro-Expert Oral-B sabor menta especiada",
-      "precio": 2.5,
-      "precioReferencia": 3.334,
+      "precio": 2.85,
+      "precioReferencia": 3.8,
       "formato": "Tubo",
       "unidadesTotales": 0,
       "tamañoUnidad": 0.075,
@@ -30631,8 +30615,8 @@
     {
       "productoId": "24260",
       "nombre": "Gambón grande congelado",
-      "precio": 18,
-      "precioReferencia": 9,
+      "precio": 15.9,
+      "precioReferencia": 7.95,
       "formato": "Caja",
       "unidadesTotales": 0,
       "tamañoUnidad": 2,
@@ -33015,8 +32999,8 @@
     {
       "productoId": "64248",
       "nombre": "Helado bombón negro sabor nata Hacendado",
-      "precio": 3.2,
-      "precioReferencia": 4.445,
+      "precio": 3.3,
+      "precioReferencia": 4.584,
       "formato": "Caja",
       "unidadesTotales": 6,
       "tamañoUnidad": 0.72,
@@ -33223,8 +33207,8 @@
     {
       "productoId": "64179",
       "nombre": "Helado hielo sorbete con horchata Hacendado",
-      "precio": 2.3,
-      "precioReferencia": 3.067,
+      "precio": 2.35,
+      "precioReferencia": 3.134,
       "formato": "Caja",
       "unidadesTotales": 10,
       "tamañoUnidad": 0.75,
@@ -33239,8 +33223,8 @@
     {
       "productoId": "64491",
       "nombre": "Helado Mochi coco Hacendado",
-      "precio": 2.9,
-      "precioReferencia": 13.426,
+      "precio": 3,
+      "precioReferencia": 13.889,
       "formato": "Caja",
       "unidadesTotales": 6,
       "tamañoUnidad": 0.216,
@@ -33255,8 +33239,8 @@
     {
       "productoId": "64492",
       "nombre": "Helado Mochi mango Hacendado",
-      "precio": 2.9,
-      "precioReferencia": 13.426,
+      "precio": 3,
+      "precioReferencia": 13.889,
       "formato": "Caja",
       "unidadesTotales": 6,
       "tamañoUnidad": 0.216,
@@ -33335,8 +33319,8 @@
     {
       "productoId": "64146",
       "nombre": "Helado sándwich sabor nata Hacendado",
-      "precio": 2.3,
-      "precioReferencia": 2.875,
+      "precio": 2.4,
+      "precioReferencia": 3,
       "formato": "Caja",
       "unidadesTotales": 8,
       "tamañoUnidad": 0.8,
@@ -36311,8 +36295,8 @@
     {
       "productoId": "86379",
       "nombre": "Lavavajillas Total Somat en gel 5 en 1",
-      "precio": 5.25,
-      "precioReferencia": 0.165,
+      "precio": 4.55,
+      "precioReferencia": 0.143,
       "formato": "Botella",
       "unidadesTotales": 32,
       "tamañoUnidad": 0.576,
@@ -37696,7 +37680,7 @@
       "pesoAproximado": true,
       "sección": "Bodega",
       "subcategoria": "Cremas",
-      "imagen": "https://prod-mercadona.imgix.net/images/607984889d7b0eec6eaea2009f4a6645.jpg?fit=crop&h=300&w=300",
+      "imagen": "https://prod-mercadona.imgix.net/images/9a8da8ac85ac79cd9a0cbf423233c854.jpg?fit=crop&h=300&w=300",
       "url": "https://tienda.mercadona.es/product/22614/licor-crema-fresa-royal-swan-botella",
       "disponible": true
     },
@@ -39152,7 +39136,7 @@
       "pesoAproximado": true,
       "sección": "Cuidado facial y corporal",
       "subcategoria": "Lotes hombre",
-      "imagen": "https://prod-mercadona.imgix.net/images/1e7534b4e422aefb3f2ad14fa2753271.jpg?fit=crop&h=300&w=300",
+      "imagen": "https://prod-mercadona.imgix.net/images/3dceebf9ebf361f8fccf835fca455f9c.jpg?fit=crop&h=300&w=300",
       "url": "https://tienda.mercadona.es/product/60836/lote-corporal-hombre-axe-dark-temptation-contiene-desodorante-body-spray-150-ml-gel-ducha-250-ml-after-shave-100-ml-mini-desodorante-body-spray-35-ml-neceser",
       "disponible": true
     },
@@ -42368,7 +42352,7 @@
       "pesoAproximado": true,
       "sección": "Aceite, especias y salsas",
       "subcategoria": "Mayonesa",
-      "imagen": "https://prod-mercadona.imgix.net/images/6b9a1437ed7f3785c2319cb081540046.jpg?fit=crop&h=300&w=300",
+      "imagen": "https://prod-mercadona.imgix.net/images/9ea9f060412a868a42083773cc37a2f1.jpg?fit=crop&h=300&w=300",
       "url": "https://tienda.mercadona.es/product/23816/mayonesa-sobres-individuales-pack-12",
       "disponible": true
     },
@@ -42743,8 +42727,8 @@
     {
       "productoId": "64166",
       "nombre": "Medios cocos helados Hacendado",
-      "precio": 2.7,
-      "precioReferencia": 7.715,
+      "precio": 2.8,
+      "precioReferencia": 8,
       "formato": "Caja",
       "unidadesTotales": 2,
       "tamañoUnidad": 0.35,
@@ -43831,8 +43815,8 @@
     {
       "productoId": "64520",
       "nombre": "Mini helado sándwich sabor vainilla y cookie Hacendado",
-      "precio": 3,
-      "precioReferencia": 5.883,
+      "precio": 3.05,
+      "precioReferencia": 5.981,
       "formato": "Caja",
       "unidadesTotales": 6,
       "tamañoUnidad": 0.51,
@@ -45986,22 +45970,6 @@
       "subcategoria": "Cerdo",
       "imagen": "https://prod-mercadona.imgix.net/images/042d2a2165a2b55003d522722867632e.jpg?fit=crop&h=300&w=300",
       "url": "https://tienda.mercadona.es/product/4428/paleta-cerdo-entera-asar-pieza",
-      "disponible": true
-    },
-    {
-      "productoId": "12087",
-      "nombre": "Paleta sombras de ojos Deliplus 07 marrones",
-      "precio": 4,
-      "precioReferencia": 4,
-      "formato": "ud.",
-      "unidadesTotales": 1,
-      "tamañoUnidad": 0.004,
-      "formatoUnidad": "kg",
-      "pesoAproximado": true,
-      "sección": "Maquillaje",
-      "subcategoria": "Sombra de ojos",
-      "imagen": "https://prod-mercadona.imgix.net/images/8dae7888d76ebff152e034c25fb551c3.jpg?fit=crop&h=300&w=300",
-      "url": "https://tienda.mercadona.es/product/12087/paleta-sombras-ojos-deliplus-07-marrones",
       "disponible": true
     },
     {
@@ -48240,7 +48208,7 @@
       "pesoAproximado": true,
       "sección": "Limpieza y hogar",
       "subcategoria": "Papel higiénico",
-      "imagen": "https://prod-mercadona.imgix.net/images/c101fb054823f64dfbece29949dd8e23.jpg?fit=crop&h=300&w=300",
+      "imagen": "https://prod-mercadona.imgix.net/images/6fb04b692ab5d20fe41f82c07d992d99.jpg?fit=crop&h=300&w=300",
       "url": "https://tienda.mercadona.es/product/12912/papel-higienico-suave-bosque-verde-4-capas-paquete",
       "disponible": true
     },
@@ -52823,8 +52791,8 @@
     {
       "productoId": "52455",
       "nombre": "Piruleta de chocolate Navidad Hacendado",
-      "precio": 1.35,
-      "precioReferencia": 3.858,
+      "precio": 1,
+      "precioReferencia": 2.858,
       "formato": "ud.",
       "unidadesTotales": 1,
       "tamañoUnidad": 0.035,
@@ -55495,8 +55463,8 @@
     {
       "productoId": "47554",
       "nombre": "Protegeslip Flexiform Carefree Cotton feel regular + tanga",
-      "precio": 1.55,
-      "precioReferencia": 0.052,
+      "precio": 1.9,
+      "precioReferencia": 0.064,
       "formato": "Caja",
       "unidadesTotales": 30,
       "tamañoUnidad": 1,
@@ -62850,6 +62818,22 @@
       "subcategoria": "Sombra de ojos",
       "imagen": "https://prod-mercadona.imgix.net/images/45abac27a29eca634e256ef219253687.jpg?fit=crop&h=300&w=300",
       "url": "https://tienda.mercadona.es/product/17939/set-ojos-felin-deliplus-caja",
+      "disponible": true
+    },
+    {
+      "productoId": "18496",
+      "nombre": "Set de ojos Smokey Deliplus",
+      "precio": 7,
+      "precioReferencia": 7,
+      "formato": "Caja",
+      "unidadesTotales": 0,
+      "tamañoUnidad": 1,
+      "formatoUnidad": "ud",
+      "pesoAproximado": true,
+      "sección": "Maquillaje",
+      "subcategoria": "Sombra de ojos",
+      "imagen": "https://prod-mercadona.imgix.net/images/2f9ba7fcb396014c23fa4526f3ae354d.jpg?fit=crop&h=300&w=300",
+      "url": "https://tienda.mercadona.es/product/18496/set-ojos-smokey-deliplus-caja",
       "disponible": true
     },
     {
@@ -70274,6 +70258,22 @@
       "subcategoria": "Yogures griegos",
       "imagen": "https://prod-mercadona.imgix.net/images/8e5c6a11713d9cb99dee77a13e49f9b0.jpeg?fit=crop&h=300&w=300",
       "url": "https://tienda.mercadona.es/product/21160/yogur-griego-con-mango-hacendado-pack-4",
+      "disponible": true
+    },
+    {
+      "productoId": "17760",
+      "nombre": "Yogur griego dulce Hacendado con dulce de leche, galleta y plátano",
+      "precio": 1.85,
+      "precioReferencia": 2.467,
+      "formato": "ud.",
+      "unidadesTotales": 6,
+      "tamañoUnidad": 0.75,
+      "formatoUnidad": "kg",
+      "pesoAproximado": true,
+      "sección": "Postres y yogures",
+      "subcategoria": "Yogures griegos",
+      "imagen": "https://prod-mercadona.imgix.net/images/f7aca476e8b0180b27a2d23b53237bbd.jpg?fit=crop&h=300&w=300",
+      "url": "https://tienda.mercadona.es/product/17760/yogur-griego-dulce-hacendado-con-dulce-leche-galleta-platano",
       "disponible": true
     },
     {
