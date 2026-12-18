@@ -1,8 +1,8 @@
 {
-  "actualizado": "2026-12-17T11:41:56.199Z",
+  "actualizado": "2026-12-18T11:20:10.930Z",
   "codigoPostal": "48950",
   "almacen": "4293",
-  "totalProductos": 4448,
+  "totalProductos": 4460,
   "productos": [
     {
       "productoId": "40339",
@@ -608,7 +608,7 @@
       "pesoAproximado": true,
       "sección": "Aceite, especias y salsas",
       "subcategoria": "Aceite de oliva",
-      "imagen": "https://prod-mercadona.imgix.net/images/a5648e373920a10023a7ab6304eb0dc0.jpg?fit=crop&h=300&w=300",
+      "imagen": "https://prod-mercadona.imgix.net/images/e29da3cf3dee4106afc90a874115b8c9.jpg?fit=crop&h=300&w=300",
       "url": "https://tienda.mercadona.es/product/4740/aceite-oliva-virgen-extra-hacendado-botella",
       "disponible": true
     },
@@ -626,6 +626,22 @@
       "subcategoria": "Aceite de oliva",
       "imagen": "https://prod-mercadona.imgix.net/images/efb4b2c1a0e2cb8d9d522a815c295fa0.jpg?fit=crop&h=300&w=300",
       "url": "https://tienda.mercadona.es/product/4718/aceite-oliva-virgen-extra-hacendado-spray",
+      "disponible": true
+    },
+    {
+      "productoId": "14727",
+      "nombre": "Aceite de oliva virgen extra Hacendado",
+      "precio": 17,
+      "precioReferencia": 3.4,
+      "formato": "Garrafa",
+      "unidadesTotales": 0,
+      "tamañoUnidad": 5,
+      "formatoUnidad": "l",
+      "pesoAproximado": true,
+      "sección": "Aceite, especias y salsas",
+      "subcategoria": "Aceite de oliva",
+      "imagen": "https://prod-mercadona.imgix.net/images/d105eae1cdad8c7e60beda10566a5381.jpg?fit=crop&h=300&w=300",
+      "url": "https://tienda.mercadona.es/product/14727/aceite-oliva-virgen-extra-hacendado-garrafa",
       "disponible": true
     },
     {
@@ -2247,8 +2263,8 @@
     {
       "productoId": "69297",
       "nombre": "Ajos morados",
-      "precio": 1.85,
-      "precioReferencia": 7.4,
+      "precio": 1.7,
+      "precioReferencia": 6.8,
       "formato": "Malla",
       "unidadesTotales": 0,
       "tamañoUnidad": 0.25,
@@ -8128,7 +8144,7 @@
       "pesoAproximado": true,
       "sección": "Postres y yogures",
       "subcategoria": "L-Casei",
-      "imagen": "https://prod-mercadona.imgix.net/images/0113b74c6184be9747d39c7b302e28ac.jpg?fit=crop&h=300&w=300",
+      "imagen": "https://prod-mercadona.imgix.net/images/bcf81ccfcae875820c19b45d7bd535d7.jpg?fit=crop&h=300&w=300",
       "url": "https://tienda.mercadona.es/product/21556/bebida-lactea-desnatada-fresa-l-casei-0-mg-0-azucares-anadidos-hacendado",
       "disponible": true
     },
@@ -8320,7 +8336,7 @@
       "pesoAproximado": true,
       "sección": "Postres y yogures",
       "subcategoria": "L-Casei",
-      "imagen": "https://prod-mercadona.imgix.net/images/2ca2263ad4f7fbee8f4997c7dcdabaa6.jpg?fit=crop&h=300&w=300",
+      "imagen": "https://prod-mercadona.imgix.net/images/af00ceadf5dac60695f2f065fdfb1add.jpg?fit=crop&h=300&w=300",
       "url": "https://tienda.mercadona.es/product/21557/bebida-lactea-desnatada-natural-l-casei-0-mg-0-azucares-anadidos-hacendado",
       "disponible": true
     },
@@ -8434,6 +8450,22 @@
       "subcategoria": "Yogures líquidos",
       "imagen": "https://prod-mercadona.imgix.net/images/4a84b1a833d1cefcc9370344faca4d12.jpg?fit=crop&h=300&w=300",
       "url": "https://tienda.mercadona.es/product/12753/bebida-lactea-desnatada-sabor-fresa-platano-proteinas-hacendado-0-mg-174-g-proteinas-botella",
+      "disponible": true
+    },
+    {
+      "productoId": "19985",
+      "nombre": "Bebida láctea sabor stracciatella +Proteínas 20 g 0% azúcares añadidos",
+      "precio": 1.15,
+      "precioReferencia": 4.108,
+      "formato": "Botella",
+      "unidadesTotales": 0,
+      "tamañoUnidad": 0.28,
+      "formatoUnidad": "kg",
+      "pesoAproximado": true,
+      "sección": "Postres y yogures",
+      "subcategoria": "Yogures líquidos",
+      "imagen": "https://prod-mercadona.imgix.net/images/aa9ec0683993f3b23a2fb05ecf487994.jpg?fit=crop&h=300&w=300",
+      "url": "https://tienda.mercadona.es/product/19985/bebida-lactea-desnatada-sabor-stracciatella-proteinas-hacendado-0-azucares-anadidos-20-g-proteinas-botella",
       "disponible": true
     },
     {
@@ -10085,6 +10117,22 @@
       "disponible": true
     },
     {
+      "productoId": "86496",
+      "nombre": "Bombones de chocolate con leche Lindor Lindt",
+      "precio": 6.8,
+      "precioReferencia": 34,
+      "formato": "Caja",
+      "unidadesTotales": 0,
+      "tamañoUnidad": 0.2,
+      "formatoUnidad": "kg",
+      "pesoAproximado": true,
+      "sección": "Azúcar, caramelos y chocolate",
+      "subcategoria": "Bombones",
+      "imagen": "https://prod-mercadona.imgix.net/images/51a498f0950bd79794882a52edcb8e79.jpg?fit=crop&h=300&w=300",
+      "url": "https://tienda.mercadona.es/product/86496/bombones-chocolate-con-leche-lindor-lindt-caja",
+      "disponible": true
+    },
+    {
       "productoId": "86406",
       "nombre": "Bombones de coco Cocolizze Hacendado",
       "precio": 3,
@@ -10183,8 +10231,8 @@
     {
       "productoId": "81661.2",
       "nombre": "Boquerón limpio sin cabeza",
-      "precio": 1.39,
-      "precioReferencia": 6.95,
+      "precio": 1.59,
+      "precioReferencia": 7.95,
       "formato": "Granel",
       "unidadesTotales": 0,
       "tamañoUnidad": 0.2,
@@ -10199,8 +10247,8 @@
     {
       "productoId": "81661.1",
       "nombre": "Boquerón sin limpiar",
-      "precio": 1.39,
-      "precioReferencia": 6.95,
+      "precio": 1.59,
+      "precioReferencia": 7.95,
       "formato": "Granel",
       "unidadesTotales": 0,
       "tamañoUnidad": 0.2,
@@ -13191,8 +13239,8 @@
     {
       "productoId": "2632",
       "nombre": "Carpaccio de vacuno",
-      "precio": 4.1,
-      "precioReferencia": 37.273,
+      "precio": 3.95,
+      "precioReferencia": 35.91,
       "formato": "Bandeja",
       "unidadesTotales": 0,
       "tamañoUnidad": 0.11,
@@ -13575,8 +13623,8 @@
     {
       "productoId": "69079",
       "nombre": "Cebollas",
-      "precio": 3,
-      "precioReferencia": 1.5,
+      "precio": 2.8,
+      "precioReferencia": 1.4,
       "formato": "Malla",
       "unidadesTotales": 0,
       "tamañoUnidad": 2,
@@ -13591,8 +13639,8 @@
     {
       "productoId": "69089",
       "nombre": "Cebollas",
-      "precio": 1.5,
-      "precioReferencia": 1.5,
+      "precio": 1.4,
+      "precioReferencia": 1.4,
       "formato": "Malla",
       "unidadesTotales": 0,
       "tamañoUnidad": 1,
@@ -16752,7 +16800,7 @@
       "pesoAproximado": true,
       "sección": "Azúcar, caramelos y chocolate",
       "subcategoria": "Chocolate negro",
-      "imagen": "https://prod-mercadona.imgix.net/images/fd4ecfe9fd8242a4b509d1b639c4ab44.jpeg?fit=crop&h=300&w=300",
+      "imagen": "https://prod-mercadona.imgix.net/images/4019d63254affaf650f74be09435a374.jpg?fit=crop&h=300&w=300",
       "url": "https://tienda.mercadona.es/product/29062/chocolate-negro-72-cacao-hacendado-con-almendras-enteras-tableta",
       "disponible": true
     },
@@ -16800,7 +16848,7 @@
       "pesoAproximado": true,
       "sección": "Azúcar, caramelos y chocolate",
       "subcategoria": "Chocolate negro",
-      "imagen": "https://prod-mercadona.imgix.net/images/cb7d3bfd6ed5ad578883c843a9945b03.jpg?fit=crop&h=300&w=300",
+      "imagen": "https://prod-mercadona.imgix.net/images/e5feed032fe9d61c49b7e96bbcb74240.jpg?fit=crop&h=300&w=300",
       "url": "https://tienda.mercadona.es/product/60722/chocolate-negro-85-cacao-hacendado-tableta",
       "disponible": true
     },
@@ -17191,8 +17239,8 @@
     {
       "productoId": "60699",
       "nombre": "Chorizo ibérico extra La Hacienda del ibérico lonchas",
-      "precio": 2.3,
-      "precioReferencia": 18.4,
+      "precio": 1.95,
+      "precioReferencia": 15.6,
       "formato": "Pack-4",
       "unidadesTotales": 4,
       "tamañoUnidad": 0.125,
@@ -19152,7 +19200,7 @@
       "pesoAproximado": true,
       "sección": "Cuidado del cabello",
       "subcategoria": "Coloración rubio",
-      "imagen": "https://prod-mercadona.imgix.net/images/bb377d8a14bc0da8bf09664fcf49ecdc.jpg?fit=crop&h=300&w=300",
+      "imagen": "https://prod-mercadona.imgix.net/images/a64ca629943acae4e62f54bcadd902fc.jpg?fit=crop&h=300&w=300",
       "url": "https://tienda.mercadona.es/product/73192/coloracion-permanente-7-121-rubio-medio-ceniza-deliplus-colorcor-caja",
       "disponible": true
     },
@@ -22613,6 +22661,38 @@
       "disponible": true
     },
     {
+      "productoId": "21621",
+      "nombre": "Cuarto lechazo delantero",
+      "precio": 40.6,
+      "precioReferencia": 29,
+      "formato": "Pieza",
+      "unidadesTotales": 0,
+      "tamañoUnidad": 1.4,
+      "formatoUnidad": "kg",
+      "pesoAproximado": true,
+      "sección": "Carne",
+      "subcategoria": "Cordero",
+      "imagen": "https://prod-mercadona.imgix.net/images/0496b0aaf9b2f83870dd73b8d8e6394d.jpg?fit=crop&h=300&w=300",
+      "url": "https://tienda.mercadona.es/product/21621/cuarto-lechazo-delantero-pieza",
+      "disponible": true
+    },
+    {
+      "productoId": "21623",
+      "nombre": "Cuarto lechazo trasero",
+      "precio": 39.2,
+      "precioReferencia": 28,
+      "formato": "Pieza",
+      "unidadesTotales": 0,
+      "tamañoUnidad": 1.4,
+      "formatoUnidad": "kg",
+      "pesoAproximado": true,
+      "sección": "Carne",
+      "subcategoria": "Cordero",
+      "imagen": "https://prod-mercadona.imgix.net/images/5ffd6f41aaae0decfad7b77bd0ca5d12.jpg?fit=crop&h=300&w=300",
+      "url": "https://tienda.mercadona.es/product/21623/cuarto-lechazo-trasero-pieza",
+      "disponible": true
+    },
+    {
       "productoId": "3727",
       "nombre": "Cuartos traseros de pollo",
       "precio": 2.9,
@@ -23031,8 +23111,8 @@
     {
       "productoId": "18293",
       "nombre": "Delicias de queso Hacendado de papaya rellenas de mermelada y de piña rellenas con crema de mango",
-      "precio": 3.75,
-      "precioReferencia": 17.858,
+      "precio": 3.5,
+      "precioReferencia": 16.667,
       "formato": "Bandeja",
       "unidadesTotales": 0,
       "tamañoUnidad": 0.21,
@@ -35968,7 +36048,7 @@
       "pesoAproximado": true,
       "sección": "Marisco y pescado",
       "subcategoria": "Marisco",
-      "imagen": "https://prod-mercadona.imgix.net/images/a75cf34399fe22a08af916da1bbaebf3.jpeg?fit=crop&h=300&w=300",
+      "imagen": "https://prod-mercadona.imgix.net/images/41514b1684f38df8ca8dc95a454b8c07.jpeg?fit=crop&h=300&w=300",
       "url": "https://tienda.mercadona.es/product/87292/langostino-cocido-vannamei-bandeja",
       "disponible": true
     },
@@ -38885,6 +38965,22 @@
       "disponible": true
     },
     {
+      "productoId": "4591",
+      "nombre": "Lomo de cerdo trozo",
+      "precio": 7.88,
+      "precioReferencia": 4.5,
+      "formato": "Pieza",
+      "unidadesTotales": 0,
+      "tamañoUnidad": 1.75,
+      "formatoUnidad": "kg",
+      "pesoAproximado": true,
+      "sección": "Carne",
+      "subcategoria": "Cerdo",
+      "imagen": "https://prod-mercadona.imgix.net/images/20ba570fa6cdcbf994839b3834bcbe49.jpg?fit=crop&h=300&w=300",
+      "url": "https://tienda.mercadona.es/product/4591/lomo-cerdo-trozo-pieza",
+      "disponible": true
+    },
+    {
       "productoId": "12282",
       "nombre": "Lomo de pavo Hacendado lonchas",
       "precio": 3.2,
@@ -39186,22 +39282,6 @@
       "subcategoria": "After shave",
       "imagen": "https://prod-mercadona.imgix.net/images/7c82bef5ca25b90264eb204ff34e4834.jpg?fit=crop&h=300&w=300",
       "url": "https://tienda.mercadona.es/product/18187/lote-corporal-nivea-men",
-      "disponible": true
-    },
-    {
-      "productoId": "17943",
-      "nombre": "Lote Face Beauty Deliplus",
-      "precio": 11,
-      "precioReferencia": 11,
-      "formato": "Envase",
-      "unidadesTotales": 0,
-      "tamañoUnidad": 1,
-      "formatoUnidad": "ud",
-      "pesoAproximado": true,
-      "sección": "Maquillaje",
-      "subcategoria": "Máscara de pestañas",
-      "imagen": "https://prod-mercadona.imgix.net/images/c78ce7eded2552d5a2cbfaa755d8ea6d.jpg?fit=crop&h=300&w=300",
-      "url": "https://tienda.mercadona.es/product/17943/lote-face-beauty-deliplus",
       "disponible": true
     },
     {
@@ -40503,8 +40583,8 @@
     {
       "productoId": "20722",
       "nombre": "Mantequilla con sal Hacendado",
-      "precio": 2.05,
-      "precioReferencia": 8.2,
+      "precio": 1.95,
+      "precioReferencia": 7.8,
       "formato": "Pastilla",
       "unidadesTotales": 0,
       "tamañoUnidad": 0.25,
@@ -40599,8 +40679,8 @@
     {
       "productoId": "20716",
       "nombre": "Mantequilla sin sal añadida Hacendado",
-      "precio": 2.05,
-      "precioReferencia": 8.2,
+      "precio": 1.95,
+      "precioReferencia": 7.8,
       "formato": "Pastilla",
       "unidadesTotales": 0,
       "tamañoUnidad": 0.25,
@@ -42711,8 +42791,8 @@
     {
       "productoId": "87186",
       "nombre": "Medio rodaballo",
-      "precio": 17.28,
-      "precioReferencia": 24,
+      "precio": 15.84,
+      "precioReferencia": 22,
       "formato": "Bandeja",
       "unidadesTotales": 0,
       "tamañoUnidad": 0.72,
@@ -43344,7 +43424,7 @@
       "pesoAproximado": true,
       "sección": "Aperitivos",
       "subcategoria": "Frutos secos",
-      "imagen": "https://prod-mercadona.imgix.net/images/728570b5546ae595419acbd4213c9f57.jpg?fit=crop&h=300&w=300",
+      "imagen": "https://prod-mercadona.imgix.net/images/80a87e7bce4e1f5934028cbf635524e7.jpg?fit=crop&h=300&w=300",
       "url": "https://tienda.mercadona.es/product/34963/mezcla-semillas-hacendado-paquete",
       "disponible": true
     },
@@ -43440,7 +43520,7 @@
       "pesoAproximado": true,
       "sección": "Marisco y pescado",
       "subcategoria": "Pescado congelado",
-      "imagen": "https://prod-mercadona.imgix.net/images/4df996fce1de2f2fd46cb8ef14a1a2a2.jpg?fit=crop&h=300&w=300",
+      "imagen": "https://prod-mercadona.imgix.net/images/a3640be224b1fb94b4b9dfa5a284fe64.jpg?fit=crop&h=300&w=300",
       "url": "https://tienda.mercadona.es/product/24023/migas-bacalao-sin-espinas-sin-piel-maredeus-ultra-congeladas-punto-sal-paquete",
       "disponible": true
     },
@@ -43575,8 +43655,8 @@
     {
       "productoId": "58247",
       "nombre": "Mini chorizo ibérico extra La Hacienda del ibérico",
-      "precio": 2.65,
-      "precioReferencia": 13.25,
+      "precio": 2.2,
+      "precioReferencia": 11,
       "formato": "Pieza",
       "unidadesTotales": 0,
       "tamañoUnidad": 0.2,
@@ -43927,8 +44007,8 @@
     {
       "productoId": "58248",
       "nombre": "Mini salchichón ibérico extra La Hacienda del ibérico",
-      "precio": 2.65,
-      "precioReferencia": 13.25,
+      "precio": 2.2,
+      "precioReferencia": 11,
       "formato": "Pieza",
       "unidadesTotales": 0,
       "tamañoUnidad": 0.2,
@@ -44256,7 +44336,7 @@
       "pesoAproximado": true,
       "sección": "Aceite, especias y salsas",
       "subcategoria": "Pimienta",
-      "imagen": "https://prod-mercadona.imgix.net/images/ff80991c845784c85981a779586661c9.jpg?fit=crop&h=300&w=300",
+      "imagen": "https://prod-mercadona.imgix.net/images/b3a979b52a4df0830b767dbd63fb011b.jpg?fit=crop&h=300&w=300",
       "url": "https://tienda.mercadona.es/product/67693/molinillo-pimienta-negra-hacendado-bote",
       "disponible": true
     },
@@ -44885,6 +44965,22 @@
       "disponible": true
     },
     {
+      "productoId": "19914",
+      "nombre": "Multiusos cocina Bosque Verde",
+      "precio": 1.7,
+      "precioReferencia": 2.267,
+      "formato": "Botella",
+      "unidadesTotales": 0,
+      "tamañoUnidad": 0.75,
+      "formatoUnidad": "l",
+      "pesoAproximado": true,
+      "sección": "Limpieza y hogar",
+      "subcategoria": "Limpieza cocina",
+      "imagen": "https://prod-mercadona.imgix.net/images/701fd31002cbccb6da98047bb26c5ef6.jpeg?fit=crop&h=300&w=300",
+      "url": "https://tienda.mercadona.es/product/19914/multiusos-cocina-bosque-verde-botella",
+      "disponible": true
+    },
+    {
       "productoId": "44019",
       "nombre": "Multiusos Desinfectante antibacterias Bosque Verde",
       "precio": 1.95,
@@ -45376,7 +45472,7 @@
       "pesoAproximado": true,
       "sección": "Postres y yogures",
       "subcategoria": "Natillas",
-      "imagen": "https://prod-mercadona.imgix.net/images/a5dc2eea8ad210c93cc2a831464d72ea.jpg?fit=crop&h=300&w=300",
+      "imagen": "https://prod-mercadona.imgix.net/images/a5dc2eea8ad210c93cc2a831464d72ea.jpeg?fit=crop&h=300&w=300",
       "url": "https://tienda.mercadona.es/product/68138/natillas-chocolate-con-leche-hacendado-pack-4",
       "disponible": true
     },
@@ -45968,7 +46064,7 @@
       "pesoAproximado": true,
       "sección": "Carne",
       "subcategoria": "Cerdo",
-      "imagen": "https://prod-mercadona.imgix.net/images/042d2a2165a2b55003d522722867632e.jpg?fit=crop&h=300&w=300",
+      "imagen": "https://prod-mercadona.imgix.net/images/500e4dc1b6cd2543d7c45981dc8018c5.jpg?fit=crop&h=300&w=300",
       "url": "https://tienda.mercadona.es/product/4428/paleta-cerdo-entera-asar-pieza",
       "disponible": true
     },
@@ -46546,22 +46642,6 @@
       "subcategoria": "Crakers y tartaletas",
       "imagen": "https://prod-mercadona.imgix.net/images/a3392f9e5392dfbc6be285a4864bb40a.jpg?fit=crop&h=300&w=300",
       "url": "https://tienda.mercadona.es/product/82655/pan-fibra-sesamo-hacendado-paquete",
-      "disponible": true
-    },
-    {
-      "productoId": "11547",
-      "nombre": "Pan de higo con almendras Villacruz",
-      "precio": 2.35,
-      "precioReferencia": 11.75,
-      "formato": "Envase",
-      "unidadesTotales": 0,
-      "tamañoUnidad": 0.2,
-      "formatoUnidad": "kg",
-      "pesoAproximado": true,
-      "sección": "Aperitivos",
-      "subcategoria": "Fruta desecada",
-      "imagen": "https://prod-mercadona.imgix.net/images/2b06bffa943a443f2132f9963177f726.jpg?fit=crop&h=300&w=300",
-      "url": "https://tienda.mercadona.es/product/11547/pan-higo-con-almendras-villacruz",
       "disponible": true
     },
     {
@@ -49525,6 +49605,22 @@
       "disponible": true
     },
     {
+      "productoId": "69386",
+      "nombre": "Patatas guarnición",
+      "precio": 2.55,
+      "precioReferencia": 2.55,
+      "formato": "Malla",
+      "unidadesTotales": 0,
+      "tamañoUnidad": 1,
+      "formatoUnidad": "kg",
+      "pesoAproximado": true,
+      "sección": "Fruta y verdura",
+      "subcategoria": "Patata",
+      "imagen": "https://prod-mercadona.imgix.net/images/ccdf8694c92da3dc1299528d438c9887.jpg?fit=crop&h=300&w=300",
+      "url": "https://tienda.mercadona.es/product/69386/patatas-guarnicion-malla",
+      "disponible": true
+    },
+    {
       "productoId": "15810",
       "nombre": "Patatas light Hacendado",
       "precio": 1.35,
@@ -50114,6 +50210,22 @@
       "subcategoria": "Paté",
       "imagen": "https://prod-mercadona.imgix.net/images/95ecf7f2a707ca0f8ff64eb529291235.jpeg?fit=crop&h=300&w=300",
       "url": "https://tienda.mercadona.es/product/22975/pate-vino-oporto-hacendado-paquete",
+      "disponible": true
+    },
+    {
+      "productoId": "3674",
+      "nombre": "Pavita marinada",
+      "precio": 26.46,
+      "precioReferencia": 7.15,
+      "formato": "Pieza",
+      "unidadesTotales": 0,
+      "tamañoUnidad": 3.7,
+      "formatoUnidad": "kg",
+      "pesoAproximado": true,
+      "sección": "Carne",
+      "subcategoria": "Pavo y otras aves",
+      "imagen": "https://prod-mercadona.imgix.net/images/eb5a8347a009596e4168ad2317d2e3ed.jpg?fit=crop&h=300&w=300",
+      "url": "https://tienda.mercadona.es/product/3674/pavita-marinada-pieza",
       "disponible": true
     },
     {
@@ -51408,7 +51520,7 @@
       "pesoAproximado": true,
       "sección": "Panadería y pastelería",
       "subcategoria": "Picatostes",
-      "imagen": "https://prod-mercadona.imgix.net/images/a3a3c3c2ad9b19c15d1f827b4cdc3d31.jpg?fit=crop&h=300&w=300",
+      "imagen": "https://prod-mercadona.imgix.net/images/451e91f84611f5c707f22c34b62a4a83.jpg?fit=crop&h=300&w=300",
       "url": "https://tienda.mercadona.es/product/82787/picatostes-fritos-con-ajo-hacendado-paquete",
       "disponible": true
     },
@@ -51541,6 +51653,22 @@
       "disponible": true
     },
     {
+      "productoId": "3665",
+      "nombre": "Pierna de pavo",
+      "precio": 5.72,
+      "precioReferencia": 6.35,
+      "formato": "Paquete",
+      "unidadesTotales": 0,
+      "tamañoUnidad": 0.9,
+      "formatoUnidad": "kg",
+      "pesoAproximado": true,
+      "sección": "Carne",
+      "subcategoria": "Pavo y otras aves",
+      "imagen": "https://prod-mercadona.imgix.net/images/c99c331342b4073ba4d2f2436c22e8b5.jpg?fit=crop&h=300&w=300",
+      "url": "https://tienda.mercadona.es/product/3665/pierna-pavo-paquete",
+      "disponible": true
+    },
+    {
       "productoId": "3554",
       "nombre": "Pieza cabeza lomo de cerdo",
       "precio": 5.15,
@@ -51554,6 +51682,22 @@
       "subcategoria": "Cerdo",
       "imagen": "https://prod-mercadona.imgix.net/images/c39c00367e195a300e334f9de7cff9b3.jpg?fit=crop&h=300&w=300",
       "url": "https://tienda.mercadona.es/product/3554/pieza-magro-cabeza-cerdo-pieza",
+      "disponible": true
+    },
+    {
+      "productoId": "4313",
+      "nombre": "Pieza de vacuno añojo para asar horno",
+      "precio": 23.84,
+      "precioReferencia": 19,
+      "formato": "Pieza",
+      "unidadesTotales": 0,
+      "tamañoUnidad": 1.255,
+      "formatoUnidad": "kg",
+      "pesoAproximado": true,
+      "sección": "Carne",
+      "subcategoria": "Vacuno",
+      "imagen": "https://prod-mercadona.imgix.net/images/de268af8c7d36da931926fe72e81d7b3.jpg?fit=crop&h=300&w=300",
+      "url": "https://tienda.mercadona.es/product/4313/pieza-vacuno-anojo-asar-horno-pieza",
       "disponible": true
     },
     {
@@ -52535,8 +52679,8 @@
     {
       "productoId": "3076",
       "nombre": "Piña",
-      "precio": 3.75,
-      "precioReferencia": 1.9,
+      "precio": 3.16,
+      "precioReferencia": 1.6,
       "formato": "Pieza",
       "unidadesTotales": 0,
       "tamañoUnidad": 1.974,
@@ -53495,8 +53639,8 @@
     {
       "productoId": "22634",
       "nombre": "Plato decoración poinsettia Navidad Bosque Verde",
-      "precio": 2.9,
-      "precioReferencia": 0.29,
+      "precio": 2.8,
+      "precioReferencia": 0.28,
       "formato": "Paquete",
       "unidadesTotales": 0,
       "tamañoUnidad": 10,
@@ -53559,8 +53703,8 @@
     {
       "productoId": "22633",
       "nombre": "Plato rojo Navidad Bosque Verde",
-      "precio": 2.9,
-      "precioReferencia": 0.29,
+      "precio": 2.8,
+      "precioReferencia": 0.28,
       "formato": "Paquete",
       "unidadesTotales": 0,
       "tamañoUnidad": 10,
@@ -54112,7 +54256,7 @@
       "pesoAproximado": true,
       "sección": "Azúcar, caramelos y chocolate",
       "subcategoria": "Chocolate negro",
-      "imagen": "https://prod-mercadona.imgix.net/images/1d4f148525fed54e7c49bbcf42b48f01.jpg?fit=crop&h=300&w=300",
+      "imagen": "https://prod-mercadona.imgix.net/images/606896468048bb200b4fdf14d8c0fa72.jpg?fit=crop&h=300&w=300",
       "url": "https://tienda.mercadona.es/product/12495/porciones-chocolate-negro-72-cacao-extrafino-hacendado-paquete",
       "disponible": true
     },
@@ -58407,8 +58551,8 @@
     {
       "productoId": "26997",
       "nombre": "Refresco Coca-Cola zero azúcar zero cafeína",
-      "precio": 10.8,
-      "precioReferencia": 2.728,
+      "precio": 11.64,
+      "precioReferencia": 2.94,
       "formato": "latas",
       "unidadesTotales": 12,
       "tamañoUnidad": 3.96,
@@ -59618,6 +59762,38 @@
       "subcategoria": "Picos",
       "imagen": "https://prod-mercadona.imgix.net/images/25b45637d60017a6943cceb6ca780eb8.jpg?fit=crop&h=300&w=300",
       "url": "https://tienda.mercadona.es/product/82365/regana-hacendado-paquete",
+      "disponible": true
+    },
+    {
+      "productoId": "4348",
+      "nombre": "Rellenito de cerdo con huevo, queso y bacon",
+      "precio": 9.27,
+      "precioReferencia": 10.3,
+      "formato": "Pieza",
+      "unidadesTotales": 0,
+      "tamañoUnidad": 0.9,
+      "formatoUnidad": "kg",
+      "pesoAproximado": true,
+      "sección": "Carne",
+      "subcategoria": "Cerdo",
+      "imagen": "https://prod-mercadona.imgix.net/images/22a266a5a7c0673f274f3ca8b8f127cb.jpg?fit=crop&h=300&w=300",
+      "url": "https://tienda.mercadona.es/product/4348/rellenito-cerdo-con-huevo-queso-bacon-pieza",
+      "disponible": true
+    },
+    {
+      "productoId": "3555",
+      "nombre": "Rellenito de vacuno con pasas y piñones",
+      "precio": 10.06,
+      "precioReferencia": 12.9,
+      "formato": "Paquete",
+      "unidadesTotales": 0,
+      "tamañoUnidad": 0.78,
+      "formatoUnidad": "kg",
+      "pesoAproximado": true,
+      "sección": "Carne",
+      "subcategoria": "Vacuno",
+      "imagen": "https://prod-mercadona.imgix.net/images/2bc6879dede124a626db9dbd25addcd4.jpeg?fit=crop&h=300&w=300",
+      "url": "https://tienda.mercadona.es/product/3555/rellenito-vacuno-con-pasas-pinones-paquete",
       "disponible": true
     },
     {
@@ -61047,8 +61223,8 @@
     {
       "productoId": "60698",
       "nombre": "Salchichón ibérico extra La Hacienda del ibérico lonchas",
-      "precio": 2.3,
-      "precioReferencia": 18.4,
+      "precio": 1.95,
+      "precioReferencia": 15.6,
       "formato": "Pack-4",
       "unidadesTotales": 4,
       "tamañoUnidad": 0.125,
@@ -62384,7 +62560,7 @@
       "pesoAproximado": true,
       "sección": "Aperitivos",
       "subcategoria": "Frutos secos",
-      "imagen": "https://prod-mercadona.imgix.net/images/b2d40e1f73346582e77d712cd0daba3a.jpg?fit=crop&h=300&w=300",
+      "imagen": "https://prod-mercadona.imgix.net/images/e22196a79b2f8b4b25dc6e3bde2c8b9b.jpg?fit=crop&h=300&w=300",
       "url": "https://tienda.mercadona.es/product/34962/semillas-lino-dorado-hacendado-paquete",
       "disponible": true
     },
@@ -62400,7 +62576,7 @@
       "pesoAproximado": true,
       "sección": "Aperitivos",
       "subcategoria": "Frutos secos",
-      "imagen": "https://prod-mercadona.imgix.net/images/fb777e1d4a1c4070fec4002886f4d339.jpg?fit=crop&h=300&w=300",
+      "imagen": "https://prod-mercadona.imgix.net/images/786bf68fb7643b1d54b7b524ebf8b55e.jpg?fit=crop&h=300&w=300",
       "url": "https://tienda.mercadona.es/product/34964/semillas-sesamo-tostado-hacendado-paquete",
       "disponible": true
     },
@@ -62455,8 +62631,8 @@
     {
       "productoId": "81704",
       "nombre": "Sepia limpia",
-      "precio": 10.18,
-      "precioReferencia": 14.95,
+      "precio": 9.5,
+      "precioReferencia": 13.95,
       "formato": "Pieza",
       "unidadesTotales": 0,
       "tamañoUnidad": 0.681,
@@ -62727,8 +62903,8 @@
     {
       "productoId": "18132",
       "nombre": "Servilleta papel color rojo Bosque Verde",
-      "precio": 2,
-      "precioReferencia": 0.08,
+      "precio": 1.85,
+      "precioReferencia": 0.074,
       "formato": "Paquete",
       "unidadesTotales": 0,
       "tamañoUnidad": 25,
@@ -62743,8 +62919,8 @@
     {
       "productoId": "18133",
       "nombre": "Servilleta papel decoración Navidad Bosque Verde",
-      "precio": 2,
-      "precioReferencia": 0.08,
+      "precio": 1.85,
+      "precioReferencia": 0.074,
       "formato": "Paquete",
       "unidadesTotales": 0,
       "tamañoUnidad": 25,
@@ -62912,7 +63088,7 @@
       "pesoAproximado": true,
       "sección": "Zumos",
       "subcategoria": "Smoothie",
-      "imagen": "https://prod-mercadona.imgix.net/images/9910af27cb33c00ba5680842f678666e.jpg?fit=crop&h=300&w=300",
+      "imagen": "https://prod-mercadona.imgix.net/images/9910af27cb33c00ba5680842f678666e.jpeg?fit=crop&h=300&w=300",
       "url": "https://tienda.mercadona.es/product/21775/shot-jengibre-manzana-limon-hacendado-botella",
       "disponible": true
     },
@@ -63088,7 +63264,7 @@
       "pesoAproximado": true,
       "sección": "Zumos",
       "subcategoria": "Smoothie",
-      "imagen": "https://prod-mercadona.imgix.net/images/500800906ef3039094c3ff2bf3a41401.jpg?fit=crop&h=300&w=300",
+      "imagen": "https://prod-mercadona.imgix.net/images/500800906ef3039094c3ff2bf3a41401.jpeg?fit=crop&h=300&w=300",
       "url": "https://tienda.mercadona.es/product/21774/smoothie-mango-coco-hacendado-botella",
       "disponible": true
     },
@@ -63538,6 +63714,22 @@
       "subcategoria": "Cerdo",
       "imagen": "https://prod-mercadona.imgix.net/images/e531289849ae0fb77680f3eb54e087ba.jpg?fit=crop&h=300&w=300",
       "url": "https://tienda.mercadona.es/product/67599/solomillo-cerdo-iberico-paquete",
+      "disponible": true
+    },
+    {
+      "productoId": "4351",
+      "nombre": "Solomillo de cerdo marinado con romero",
+      "precio": 7.41,
+      "precioReferencia": 9.5,
+      "formato": "Pieza",
+      "unidadesTotales": 0,
+      "tamañoUnidad": 0.78,
+      "formatoUnidad": "kg",
+      "pesoAproximado": true,
+      "sección": "Carne",
+      "subcategoria": "Cerdo",
+      "imagen": "https://prod-mercadona.imgix.net/images/262e52a288c695f79759cd48e10f087d.jpg?fit=crop&h=300&w=300",
+      "url": "https://tienda.mercadona.es/product/4351/solomillo-cerdo-marinado-con-romero-pieza",
       "disponible": true
     },
     {
@@ -64453,22 +64645,6 @@
       "disponible": true
     },
     {
-      "productoId": "22838",
-      "nombre": "Surtido bombones Senzza de chocolate con leche 0% azúcares añadidos",
-      "precio": 3.2,
-      "precioReferencia": 25.6,
-      "formato": "Paquete",
-      "unidadesTotales": 12,
-      "tamañoUnidad": 0.125,
-      "formatoUnidad": "kg",
-      "pesoAproximado": true,
-      "sección": "Azúcar, caramelos y chocolate",
-      "subcategoria": "Bombones",
-      "imagen": "https://prod-mercadona.imgix.net/images/5a44edcd080ce4635ede98e2202fdd24.jpg?fit=crop&h=300&w=300",
-      "url": "https://tienda.mercadona.es/product/22838/surtido-bombones-senzza-0-azucares-anadidos-paquete",
-      "disponible": true
-    },
-    {
       "productoId": "14221",
       "nombre": "Surtido bombones Senzza de chocolate negro 70%",
       "precio": 2.75,
@@ -64535,8 +64711,8 @@
     {
       "productoId": "58230",
       "nombre": "Surtido de ibéricos La Hacienda del ibérico lonchas",
-      "precio": 6.75,
-      "precioReferencia": 33.75,
+      "precio": 5.95,
+      "precioReferencia": 29.75,
       "formato": "Paquete",
       "unidadesTotales": 0,
       "tamañoUnidad": 0.2,
@@ -68279,8 +68455,8 @@
     {
       "productoId": "86351",
       "nombre": "Vasos decoración Navidad Bosque Verde reutilizables",
-      "precio": 2.4,
-      "precioReferencia": 0.24,
+      "precio": 2.25,
+      "precioReferencia": 0.225,
       "formato": "Paquete",
       "unidadesTotales": 0,
       "tamañoUnidad": 10,
@@ -69541,6 +69717,22 @@
       "disponible": true
     },
     {
+      "productoId": "19076",
+      "nombre": "Vino tinto crianza Pata Negra DO Valdepeñas",
+      "precio": 1.95,
+      "precioReferencia": 2.6,
+      "formato": "Botella",
+      "unidadesTotales": 0,
+      "tamañoUnidad": 0.75,
+      "formatoUnidad": "l",
+      "pesoAproximado": true,
+      "sección": "Bodega",
+      "subcategoria": "Castilla la Mancha",
+      "imagen": "https://prod-mercadona.imgix.net/images/34234a6eaf65bc91a179f3a75c36954b.jpg?fit=crop&h=300&w=300",
+      "url": "https://tienda.mercadona.es/product/19076/vino-tinto-crianza-pata-negra-do-valdepenas-botella",
+      "disponible": true
+    },
+    {
       "productoId": "19849",
       "nombre": "Vino tinto crianza Pieza Rey DO Rioja",
       "precio": 4.85,
@@ -70496,7 +70688,7 @@
       "pesoAproximado": true,
       "sección": "Postres y yogures",
       "subcategoria": "Yogures naturales",
-      "imagen": "https://prod-mercadona.imgix.net/images/15e4a48ea24daf3e951ab2284bfe66f2.jpg?fit=crop&h=300&w=300",
+      "imagen": "https://prod-mercadona.imgix.net/images/8ff5257e4c2690f61958523cc0ca86bc.jpg?fit=crop&h=300&w=300",
       "url": "https://tienda.mercadona.es/product/20260/yogur-natural-danone-pack-8",
       "disponible": true
     },
@@ -71104,7 +71296,7 @@
       "pesoAproximado": true,
       "sección": "Zumos",
       "subcategoria": "Smoothie",
-      "imagen": "https://prod-mercadona.imgix.net/images/a2a591a0b1f504dc9a7fd9cfacf5a147.jpg?fit=crop&h=300&w=300",
+      "imagen": "https://prod-mercadona.imgix.net/images/a2a591a0b1f504dc9a7fd9cfacf5a147.jpeg?fit=crop&h=300&w=300",
       "url": "https://tienda.mercadona.es/product/21784/zumo-maracuya-chia-hacendado-botella",
       "disponible": true
     },

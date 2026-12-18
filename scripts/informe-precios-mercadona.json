@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-17T11:43:21.416Z",
+  "actualizado": "2026-12-18T11:21:29.444Z",
   "codigoPostal": "48950",
   "almacen": "4293",
   "totalObjetivos": 61,
@@ -87,7 +87,7 @@
       "ingrediente": "Cebolla",
       "productoId": "69089",
       "nombreComercial": "Cebollas",
-      "precio": 1.5,
+      "precio": 1.4,
       "puntuacion": 10000
     },
     {
@@ -129,7 +129,7 @@
       "ingrediente": "Ajo",
       "productoId": "69297",
       "nombreComercial": "Ajos morados",
-      "precio": 1.85,
+      "precio": 1.7,
       "puntuacion": 10000
     },
     {
