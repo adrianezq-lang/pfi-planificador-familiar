@@ -1,8 +1,8 @@
 {
-  "actualizado": "2026-12-18T11:20:10.930Z",
+  "actualizado": "2026-12-19T10:47:24.849Z",
   "codigoPostal": "48950",
   "almacen": "4293",
-  "totalProductos": 4460,
+  "totalProductos": 4458,
   "productos": [
     {
       "productoId": "40339",
@@ -2631,8 +2631,8 @@
     {
       "productoId": "85716",
       "nombre": "Alfajor de almendra La Muralla",
-      "precio": 0.19,
-      "precioReferencia": 5.5,
+      "precio": 0.17,
+      "precioReferencia": 4.9,
       "formato": "Envase",
       "unidadesTotales": 0,
       "tamañoUnidad": 0.034,
@@ -5141,6 +5141,22 @@
       "disponible": true
     },
     {
+      "productoId": "18911",
+      "nombre": "Bálsamo facial limpiador Facial Clean desmaquilla y limpia poros",
+      "precio": 4.5,
+      "precioReferencia": 9,
+      "formato": "Bote",
+      "unidadesTotales": 0,
+      "tamañoUnidad": 0.05,
+      "formatoUnidad": "kg",
+      "pesoAproximado": true,
+      "sección": "Cuidado facial y corporal",
+      "subcategoria": "Limpieza de cara",
+      "imagen": "https://prod-mercadona.imgix.net/images/e46ab1422026b15d5d77a2758d07435c.jpg?fit=crop&h=300&w=300",
+      "url": "https://tienda.mercadona.es/product/18911/balsamo-facial-limpiador-facial-clean-desmaquilla-limpia-poros-deliplus-bote",
+      "disponible": true
+    },
+    {
       "productoId": "17979",
       "nombre": "Bálsamo labial Color Balm Deliplus 301 perlado",
       "precio": 4.5,
@@ -5344,7 +5360,7 @@
       "pesoAproximado": true,
       "sección": "Cuidado facial y corporal",
       "subcategoria": "Bandas, cera y crema",
-      "imagen": "https://prod-mercadona.imgix.net/images/845e311ab63d77441c68b676e5fa8b55.jpg?fit=crop&h=300&w=300",
+      "imagen": "https://prod-mercadona.imgix.net/images/d3348a04963503d7e4e1be3c976804a2.jpg?fit=crop&h=300&w=300",
       "url": "https://tienda.mercadona.es/product/74079/bandas-cera-facial-deliplus-piel-sensible-paquete",
       "disponible": true
     },
@@ -8421,22 +8437,6 @@
       "disponible": true
     },
     {
-      "productoId": "21333",
-      "nombre": "Bebida láctea sabor fresa +Proteínas 20 g 0% MG",
-      "precio": 1.15,
-      "precioReferencia": 4.108,
-      "formato": "Botella",
-      "unidadesTotales": 0,
-      "tamañoUnidad": 0.28,
-      "formatoUnidad": "kg",
-      "pesoAproximado": true,
-      "sección": "Postres y yogures",
-      "subcategoria": "Yogures líquidos",
-      "imagen": "https://prod-mercadona.imgix.net/images/01f55b13a295194d7f5a18210fece2ec.jpg?fit=crop&h=300&w=300",
-      "url": "https://tienda.mercadona.es/product/21333/bebida-lactea-desnatada-sabor-fresa-proteinas-hacendado-0-mg-20-g-proteinas-botella",
-      "disponible": true
-    },
-    {
       "productoId": "12753",
       "nombre": "Bebida láctea sabor fresa y plátano +Proteínas 17,4 g 0% MG 0% azúcares añadidos",
       "precio": 2.5,
@@ -10231,8 +10231,8 @@
     {
       "productoId": "81661.2",
       "nombre": "Boquerón limpio sin cabeza",
-      "precio": 1.59,
-      "precioReferencia": 7.95,
+      "precio": 1.39,
+      "precioReferencia": 6.95,
       "formato": "Granel",
       "unidadesTotales": 0,
       "tamañoUnidad": 0.2,
@@ -10247,8 +10247,8 @@
     {
       "productoId": "81661.1",
       "nombre": "Boquerón sin limpiar",
-      "precio": 1.59,
-      "precioReferencia": 7.95,
+      "precio": 1.39,
+      "precioReferencia": 6.95,
       "formato": "Granel",
       "unidadesTotales": 0,
       "tamañoUnidad": 0.2,
@@ -10311,8 +10311,8 @@
     {
       "productoId": "71314",
       "nombre": "Borrador mágico Bosque Verde",
-      "precio": 1.45,
-      "precioReferencia": 0.484,
+      "precio": 1.4,
+      "precioReferencia": 0.467,
       "formato": "Paquete",
       "unidadesTotales": 3,
       "tamañoUnidad": 1,
@@ -11047,8 +11047,8 @@
     {
       "productoId": "11609",
       "nombre": "Cacao en polvo a la taza Hacendado",
-      "precio": 1.85,
-      "precioReferencia": 4.625,
+      "precio": 1.65,
+      "precioReferencia": 4.125,
       "formato": "Paquete",
       "unidadesTotales": 0,
       "tamañoUnidad": 0.4,
@@ -16695,8 +16695,8 @@
     {
       "productoId": "10005",
       "nombre": "Chocolate líquido a la taza Hacendado",
-      "precio": 2.25,
-      "precioReferencia": 2.25,
+      "precio": 1.95,
+      "precioReferencia": 1.95,
       "formato": "Brik",
       "unidadesTotales": 0,
       "tamañoUnidad": 1,
@@ -21175,8 +21175,8 @@
     {
       "productoId": "85745",
       "nombre": "Cortadillo de cabello de Ángel La Muralla",
-      "precio": 0.31,
-      "precioReferencia": 5.5,
+      "precio": 0.28,
+      "precioReferencia": 4.9,
       "formato": "Envase",
       "unidadesTotales": 0,
       "tamañoUnidad": 0.057,
@@ -29621,22 +29621,6 @@
       "disponible": true
     },
     {
-      "productoId": "21972",
-      "nombre": "Frizzante sabor sandía Piccolo Giovanni",
-      "precio": 2,
-      "precioReferencia": 2.667,
-      "formato": "Botella",
-      "unidadesTotales": 0,
-      "tamañoUnidad": 0.75,
-      "formatoUnidad": "l",
-      "pesoAproximado": true,
-      "sección": "Bodega",
-      "subcategoria": "Vino lambrusco y espumoso",
-      "imagen": "https://prod-mercadona.imgix.net/images/b8a02ebcbb62148dd4988c305a283d5e.jpg?fit=crop&h=300&w=300",
-      "url": "https://tienda.mercadona.es/product/21972/vino-rosado-frizzante-sabor-sandia-piccolo-giovanni-botella",
-      "disponible": true
-    },
-    {
       "productoId": "10106",
       "nombre": "Fruta + leche caribe Don Simón sin azúcares añadidos y zero materia grasa",
       "precio": 1.5,
@@ -31975,8 +31959,8 @@
     {
       "productoId": "28775",
       "nombre": "Ginebra London Dry Gin Tanqueray",
-      "precio": 13.5,
-      "precioReferencia": 19.286,
+      "precio": 12.95,
+      "precioReferencia": 18.5,
       "formato": "Botella",
       "unidadesTotales": 0,
       "tamañoUnidad": 0.7,
@@ -33687,8 +33671,8 @@
     {
       "productoId": "85715",
       "nombre": "Hojaldrada al chocolate La Muralla",
-      "precio": 0.33,
-      "precioReferencia": 5.5,
+      "precio": 0.29,
+      "precioReferencia": 4.9,
       "formato": "Envase",
       "unidadesTotales": 0,
       "tamañoUnidad": 0.06,
@@ -33703,8 +33687,8 @@
     {
       "productoId": "18752",
       "nombre": "Hojaldrada de crema La Muralla",
-      "precio": 0.25,
-      "precioReferencia": 5.5,
+      "precio": 0.22,
+      "precioReferencia": 4.9,
       "formato": "Envase",
       "unidadesTotales": 0,
       "tamañoUnidad": 0.045,
@@ -33719,8 +33703,8 @@
     {
       "productoId": "85713",
       "nombre": "Hojaldrada La Muralla",
-      "precio": 0.18,
-      "precioReferencia": 5.5,
+      "precio": 0.16,
+      "precioReferencia": 4.9,
       "formato": "Envase",
       "unidadesTotales": 0,
       "tamañoUnidad": 0.032,
@@ -35296,7 +35280,7 @@
       "pesoAproximado": true,
       "sección": "Aceite, especias y salsas",
       "subcategoria": "Otras especias",
-      "imagen": "https://prod-mercadona.imgix.net/images/660b9d830317ff63daa0a5a5cfe4cdb2.jpg?fit=crop&h=300&w=300",
+      "imagen": "https://prod-mercadona.imgix.net/images/9fad08be109db764825e555fcaa29556.jpg?fit=crop&h=300&w=300",
       "url": "https://tienda.mercadona.es/product/34149/jengibre-molido-hacendado-bote",
       "disponible": true
     },
@@ -38208,7 +38192,7 @@
       "pesoAproximado": true,
       "sección": "Limpieza y hogar",
       "subcategoria": "Limpieza baño y WC",
-      "imagen": "https://prod-mercadona.imgix.net/images/ecfacf82afdc8dfaadfccdce8af2ca06.jpg?fit=crop&h=300&w=300",
+      "imagen": "https://prod-mercadona.imgix.net/images/591a8979961787dac45188a1c97ee845.jpg?fit=crop&h=300&w=300",
       "url": "https://tienda.mercadona.es/product/43496/limpiador-banos-bosque-verde-gel-botella",
       "disponible": true
     },
@@ -40352,7 +40336,7 @@
       "pesoAproximado": true,
       "sección": "Cuidado facial y corporal",
       "subcategoria": "Crema corporal",
-      "imagen": "https://prod-mercadona.imgix.net/images/ad394ca12901bd688d73e114b90c7153.jpg?fit=crop&h=300&w=300",
+      "imagen": "https://prod-mercadona.imgix.net/images/08d5129ff0ae2d098886058543519689.jpg?fit=crop&h=300&w=300",
       "url": "https://tienda.mercadona.es/product/13971/manteca-corporal-murumuru-deliplus-tarro",
       "disponible": true
     },
@@ -40391,8 +40375,8 @@
     {
       "productoId": "85701",
       "nombre": "Mantecado casero La Muralla",
-      "precio": 0.3,
-      "precioReferencia": 5.5,
+      "precio": 0.27,
+      "precioReferencia": 4.9,
       "formato": "Envase",
       "unidadesTotales": 0,
       "tamañoUnidad": 0.055,
@@ -40407,8 +40391,8 @@
     {
       "productoId": "85702",
       "nombre": "Mantecado de aceite de oliva La Muralla",
-      "precio": 0.24,
-      "precioReferencia": 5.5,
+      "precio": 0.21,
+      "precioReferencia": 4.9,
       "formato": "Envase",
       "unidadesTotales": 0,
       "tamañoUnidad": 0.043,
@@ -40423,8 +40407,8 @@
     {
       "productoId": "85709",
       "nombre": "Mantecado de cacao La Muralla",
-      "precio": 0.25,
-      "precioReferencia": 5.5,
+      "precio": 0.22,
+      "precioReferencia": 4.9,
       "formato": "Envase",
       "unidadesTotales": 0,
       "tamañoUnidad": 0.045,
@@ -40439,8 +40423,8 @@
     {
       "productoId": "85845",
       "nombre": "Mantecado de cacao sin gluten La Muralla",
-      "precio": 0.22,
-      "precioReferencia": 5.5,
+      "precio": 0.2,
+      "precioReferencia": 4.9,
       "formato": "Envase",
       "unidadesTotales": 0,
       "tamañoUnidad": 0.04,
@@ -40455,8 +40439,8 @@
     {
       "productoId": "85733",
       "nombre": "Mantecado de canela La Muralla",
-      "precio": 0.22,
-      "precioReferencia": 5.5,
+      "precio": 0.2,
+      "precioReferencia": 4.9,
       "formato": "Envase",
       "unidadesTotales": 0,
       "tamañoUnidad": 0.04,
@@ -40471,8 +40455,8 @@
     {
       "productoId": "85705",
       "nombre": "Mantecado de coco La Muralla",
-      "precio": 0.25,
-      "precioReferencia": 5.5,
+      "precio": 0.22,
+      "precioReferencia": 4.9,
       "formato": "Envase",
       "unidadesTotales": 0,
       "tamañoUnidad": 0.045,
@@ -40487,8 +40471,8 @@
     {
       "productoId": "85725",
       "nombre": "Mantecado de limón La Muralla",
-      "precio": 0.25,
-      "precioReferencia": 5.5,
+      "precio": 0.22,
+      "precioReferencia": 4.9,
       "formato": "Envase",
       "unidadesTotales": 0,
       "tamañoUnidad": 0.045,
@@ -40503,8 +40487,8 @@
     {
       "productoId": "85780",
       "nombre": "Mantecado de limón sin azúcar añadido La Muralla",
-      "precio": 0.25,
-      "precioReferencia": 5.5,
+      "precio": 0.22,
+      "precioReferencia": 4.9,
       "formato": "Envase",
       "unidadesTotales": 0,
       "tamañoUnidad": 0.045,
@@ -44837,6 +44821,22 @@
       "disponible": true
     },
     {
+      "productoId": "35892",
+      "nombre": "Muesli Crunchy Hacendado 0% azúcares añadidos",
+      "precio": 1.9,
+      "precioReferencia": 3.8,
+      "formato": "Paquete",
+      "unidadesTotales": 0,
+      "tamañoUnidad": 0.5,
+      "formatoUnidad": "kg",
+      "pesoAproximado": true,
+      "sección": "Cereales y galletas",
+      "subcategoria": "Cereales integrales y muesli",
+      "imagen": "https://prod-mercadona.imgix.net/images/d3627a1eebb71068382afc102707b4a5.jpeg?fit=crop&h=300&w=300",
+      "url": "https://tienda.mercadona.es/product/35892/muesli-crunchy-hacendado-0-azucares-anadidos-0-edulcorantes-paquete",
+      "disponible": true
+    },
+    {
       "productoId": "9355",
       "nombre": "Muesli Crunchy Hacendado con chocolate",
       "precio": 2.35,
@@ -44898,22 +44898,6 @@
       "subcategoria": "Cereales integrales y muesli",
       "imagen": "https://prod-mercadona.imgix.net/images/5b1898618dab16dce87e9a35cdaa44d8.jpg?fit=crop&h=300&w=300",
       "url": "https://tienda.mercadona.es/product/9357/muesli-crunchy-hacendado-con-frutos-secos-paquete",
-      "disponible": true
-    },
-    {
-      "productoId": "35892",
-      "nombre": "Muesli Crunchy Hacendado sin azúcares añadidos",
-      "precio": 1.9,
-      "precioReferencia": 3.8,
-      "formato": "Paquete",
-      "unidadesTotales": 0,
-      "tamañoUnidad": 0.5,
-      "formatoUnidad": "kg",
-      "pesoAproximado": true,
-      "sección": "Cereales y galletas",
-      "subcategoria": "Cereales integrales y muesli",
-      "imagen": "https://prod-mercadona.imgix.net/images/bcc77b4ef78fee77250af49238c1d0e3.jpg?fit=crop&h=300&w=300",
-      "url": "https://tienda.mercadona.es/product/35892/muesli-crunchy-hacendado-0-azucares-anadidos-0-edulcorantes-paquete",
       "disponible": true
     },
     {
@@ -45989,22 +45973,6 @@
       "disponible": true
     },
     {
-      "productoId": "11525",
-      "nombre": "Paleta de cebo ibérica 50% La Hacienda del Ibérico",
-      "precio": 65,
-      "precioReferencia": 16.25,
-      "formato": "Pieza",
-      "unidadesTotales": 0,
-      "tamañoUnidad": 4.5,
-      "formatoUnidad": "kg",
-      "pesoAproximado": true,
-      "sección": "Charcutería y quesos",
-      "subcategoria": "Jamón serrano",
-      "imagen": "https://prod-mercadona.imgix.net/images/1281f86118252c96352cbe65484bf706.jpg?fit=crop&h=300&w=300",
-      "url": "https://tienda.mercadona.es/product/11525/paleta-cebo-iberica-50-hacienda-iberico-pieza",
-      "disponible": true
-    },
-    {
       "productoId": "58154",
       "nombre": "Paleta de cebo ibérica 50% La Hacienda del Ibérico",
       "precio": 75,
@@ -46642,6 +46610,22 @@
       "subcategoria": "Crakers y tartaletas",
       "imagen": "https://prod-mercadona.imgix.net/images/a3392f9e5392dfbc6be285a4864bb40a.jpg?fit=crop&h=300&w=300",
       "url": "https://tienda.mercadona.es/product/82655/pan-fibra-sesamo-hacendado-paquete",
+      "disponible": true
+    },
+    {
+      "productoId": "11547",
+      "nombre": "Pan de higo con almendras Villacruz",
+      "precio": 2.35,
+      "precioReferencia": 11.75,
+      "formato": "Envase",
+      "unidadesTotales": 0,
+      "tamañoUnidad": 0.2,
+      "formatoUnidad": "kg",
+      "pesoAproximado": true,
+      "sección": "Aperitivos",
+      "subcategoria": "Fruta desecada",
+      "imagen": "https://prod-mercadona.imgix.net/images/2b06bffa943a443f2132f9963177f726.jpg?fit=crop&h=300&w=300",
+      "url": "https://tienda.mercadona.es/product/11547/pan-higo-con-almendras-villacruz",
       "disponible": true
     },
     {
@@ -51061,22 +51045,6 @@
       "disponible": true
     },
     {
-      "productoId": "18492",
-      "nombre": "Perfilador de ojos Eyeliner Multicromático Long Lasting Deliplus 03 rojo",
-      "precio": 4,
-      "precioReferencia": 4,
-      "formato": "Envase",
-      "unidadesTotales": 0,
-      "tamañoUnidad": 1,
-      "formatoUnidad": "ud",
-      "pesoAproximado": true,
-      "sección": "Maquillaje",
-      "subcategoria": "Perfilador de ojos",
-      "imagen": "https://prod-mercadona.imgix.net/images/d99ec74a26999d413e5ec119b0ebfa01.jpg?fit=crop&h=300&w=300",
-      "url": "https://tienda.mercadona.es/product/18492/perfilador-ojos-eyeliner-multicromatico-long-lasting-deliplus-03-rojo",
-      "disponible": true
-    },
-    {
       "productoId": "18493",
       "nombre": "Perfilador de ojos Eyeliner Multicromático Long Lasting Deliplus 04 azul",
       "precio": 4,
@@ -54103,8 +54071,8 @@
     {
       "productoId": "85708",
       "nombre": "Polvorón de almendra La Muralla",
-      "precio": 0.25,
-      "precioReferencia": 5.5,
+      "precio": 0.22,
+      "precioReferencia": 4.9,
       "formato": "Envase",
       "unidadesTotales": 0,
       "tamañoUnidad": 0.045,
@@ -60279,8 +60247,8 @@
     {
       "productoId": "85717",
       "nombre": "Rosco de vino y almendra La Muralla",
-      "precio": 0.19,
-      "precioReferencia": 5.5,
+      "precio": 0.17,
+      "precioReferencia": 4.9,
       "formato": "Envase",
       "unidadesTotales": 0,
       "tamañoUnidad": 0.035,
@@ -62853,22 +62821,6 @@
       "disponible": true
     },
     {
-      "productoId": "50199",
-      "nombre": "Sérum reductor instantáneo de bolsas y ojeras Deliplus Sisbela Reafirm",
-      "precio": 5,
-      "precioReferencia": 50,
-      "formato": "Caja",
-      "unidadesTotales": 5,
-      "tamañoUnidad": 0.01,
-      "formatoUnidad": "l",
-      "pesoAproximado": true,
-      "sección": "Cuidado facial y corporal",
-      "subcategoria": "Contorno de ojos",
-      "imagen": "https://prod-mercadona.imgix.net/images/b0846a229d1c15e25dc3974975f84f86.jpg?fit=crop&h=300&w=300",
-      "url": "https://tienda.mercadona.es/product/50199/serum-reductor-instantaneo-bolsas-ojeras-deliplus-sisbela-reafirm-evitar-piel-sensible-caja",
-      "disponible": true
-    },
-    {
       "productoId": "49544",
       "nombre": "Servilleta papel Bosque Verde",
       "precio": 1.2,
@@ -63159,8 +63111,8 @@
     {
       "productoId": "28801",
       "nombre": "Sidra extra El Gaitero",
-      "precio": 3.6,
-      "precioReferencia": 4.8,
+      "precio": 3.55,
+      "precioReferencia": 4.734,
       "formato": "Botella",
       "unidadesTotales": 0,
       "tamañoUnidad": 0.75,
@@ -64642,6 +64594,22 @@
       "subcategoria": "Bombones",
       "imagen": "https://prod-mercadona.imgix.net/images/00ac097a7a4ad37a2165856b69e7bdd1.jpg?fit=crop&h=300&w=300",
       "url": "https://tienda.mercadona.es/product/14484/surtido-bombones-senzza-chocolate-con-avellana-fondant-praline-almendra-paquete",
+      "disponible": true
+    },
+    {
+      "productoId": "22838",
+      "nombre": "Surtido bombones Senzza de chocolate con leche 0% azúcares añadidos",
+      "precio": 3.2,
+      "precioReferencia": 25.6,
+      "formato": "Paquete",
+      "unidadesTotales": 12,
+      "tamañoUnidad": 0.125,
+      "formatoUnidad": "kg",
+      "pesoAproximado": true,
+      "sección": "Azúcar, caramelos y chocolate",
+      "subcategoria": "Bombones",
+      "imagen": "https://prod-mercadona.imgix.net/images/5a44edcd080ce4635ede98e2202fdd24.jpg?fit=crop&h=300&w=300",
+      "url": "https://tienda.mercadona.es/product/22838/surtido-bombones-senzza-0-azucares-anadidos-paquete",
       "disponible": true
     },
     {
@@ -67991,8 +67959,8 @@
     {
       "productoId": "36014",
       "nombre": "Turrón blando de almendras Hacendado",
-      "precio": 2.7,
-      "precioReferencia": 10.8,
+      "precio": 2.4,
+      "precioReferencia": 9.6,
       "formato": "Tableta",
       "unidadesTotales": 0,
       "tamañoUnidad": 0.25,
@@ -68263,8 +68231,8 @@
     {
       "productoId": "36017",
       "nombre": "Turrón duro de almendras Hacendado",
-      "precio": 2.75,
-      "precioReferencia": 11,
+      "precio": 2.4,
+      "precioReferencia": 9.6,
       "formato": "Tableta",
       "unidadesTotales": 2,
       "tamañoUnidad": 0.25,
