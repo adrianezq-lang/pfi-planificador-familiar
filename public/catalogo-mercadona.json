@@ -1,8 +1,8 @@
 {
-  "actualizado": "2026-12-19T10:47:24.849Z",
+  "actualizado": "2026-12-20T10:51:23.610Z",
   "codigoPostal": "48950",
   "almacen": "4293",
-  "totalProductos": 4458,
+  "totalProductos": 4451,
   "productos": [
     {
       "productoId": "40339",
@@ -12386,22 +12386,6 @@
       "subcategoria": "Caldo en pastillas",
       "imagen": "https://prod-mercadona.imgix.net/images/9d46de5a77fb718d693fe36586b2ae4c.jpg?fit=crop&h=300&w=300",
       "url": "https://tienda.mercadona.es/product/22860/caldo-carne-hacendado-pastillas-caja",
-      "disponible": true
-    },
-    {
-      "productoId": "52768",
-      "nombre": "Caldo de cocido Hacendado",
-      "precio": 0.9,
-      "precioReferencia": 0.9,
-      "formato": "Brik",
-      "unidadesTotales": 0,
-      "tamañoUnidad": 1,
-      "formatoUnidad": "l",
-      "pesoAproximado": true,
-      "sección": "Conservas, caldos y cremas",
-      "subcategoria": "Caldo líquido",
-      "imagen": "https://prod-mercadona.imgix.net/images/762a051f468a2dced13c644370dd5978.jpg?fit=crop&h=300&w=300",
-      "url": "https://tienda.mercadona.es/product/52768/caldo-cocido-hacendado-brick",
       "disponible": true
     },
     {
@@ -32085,22 +32069,6 @@
       "disponible": true
     },
     {
-      "productoId": "23528",
-      "nombre": "Golosinas Dentaduras Hacendado",
-      "precio": 1,
-      "precioReferencia": 10,
-      "formato": "Paquete",
-      "unidadesTotales": 0,
-      "tamañoUnidad": 0.1,
-      "formatoUnidad": "kg",
-      "pesoAproximado": true,
-      "sección": "Azúcar, caramelos y chocolate",
-      "subcategoria": "Golosinas",
-      "imagen": "https://prod-mercadona.imgix.net/images/4eddb36a89478c422b01388686becdb1.jpg?fit=crop&h=300&w=300",
-      "url": "https://tienda.mercadona.es/product/23528/golosinas-dentaduras-hacendado-paquete",
-      "disponible": true
-    },
-    {
       "productoId": "67736",
       "nombre": "Golosinas Fresi Pink Mix Hacendado",
       "precio": 1.6,
@@ -35842,22 +35810,6 @@
       "subcategoria": "Laca de uñas",
       "imagen": "https://prod-mercadona.imgix.net/images/6b26f7d5833ced0f1aeb6b802395a556.jpg?fit=crop&h=300&w=300",
       "url": "https://tienda.mercadona.es/product/18390/laca-unas-color-queratina-deliplus-159-lavanda",
-      "disponible": true
-    },
-    {
-      "productoId": "18391",
-      "nombre": "Laca de uñas Felin Deliplus 160 burdeos",
-      "precio": 3.5,
-      "precioReferencia": 3.5,
-      "formato": "ud.",
-      "unidadesTotales": 1,
-      "tamañoUnidad": 0.011,
-      "formatoUnidad": "l",
-      "pesoAproximado": true,
-      "sección": "Cuidado facial y corporal",
-      "subcategoria": "Laca de uñas",
-      "imagen": "https://prod-mercadona.imgix.net/images/e4bef77ca0538c0911394538b5635034.jpg?fit=crop&h=300&w=300",
-      "url": "https://tienda.mercadona.es/product/18391/laca-unas-felin-deliplus-160-burdeos",
       "disponible": true
     },
     {
@@ -45429,22 +45381,6 @@
       "disponible": true
     },
     {
-      "productoId": "21061",
-      "nombre": "Natillas con chocolate +Proteínas 10 g 1,3 g MG",
-      "precio": 1.75,
-      "precioReferencia": 3.646,
-      "formato": "ud.",
-      "unidadesTotales": 4,
-      "tamañoUnidad": 0.48,
-      "formatoUnidad": "kg",
-      "pesoAproximado": true,
-      "sección": "Postres y yogures",
-      "subcategoria": "Otros postres",
-      "imagen": "https://prod-mercadona.imgix.net/images/a771655436d3ee8093d88e5e68b8a851.jpg?fit=crop&h=300&w=300",
-      "url": "https://tienda.mercadona.es/product/21061/natillas-con-chocolate-proteinas-hacendado-13-g-mg-10-g-proteinas-pack-4",
-      "disponible": true
-    },
-    {
       "productoId": "68138",
       "nombre": "Natillas de chocolate con leche Hacendado",
       "precio": 1.05,
@@ -51045,22 +50981,6 @@
       "disponible": true
     },
     {
-      "productoId": "18493",
-      "nombre": "Perfilador de ojos Eyeliner Multicromático Long Lasting Deliplus 04 azul",
-      "precio": 4,
-      "precioReferencia": 4,
-      "formato": "Envase",
-      "unidadesTotales": 0,
-      "tamañoUnidad": 1,
-      "formatoUnidad": "ud",
-      "pesoAproximado": true,
-      "sección": "Maquillaje",
-      "subcategoria": "Perfilador de ojos",
-      "imagen": "https://prod-mercadona.imgix.net/images/f170081618df6ee4b38a64793adcaf86.jpg?fit=crop&h=300&w=300",
-      "url": "https://tienda.mercadona.es/product/18493/perfilador-ojos-eyeliner-multicromatico-long-lasting-deliplus-04-azul",
-      "disponible": true
-    },
-    {
       "productoId": "23199",
       "nombre": "Perfilador de ojos Waterproof Deliplus 01 negro",
       "precio": 2.5,
@@ -52946,22 +52866,6 @@
       "subcategoria": "Frutos secos",
       "imagen": "https://prod-mercadona.imgix.net/images/7fa63ca1c65fe558cc9636e274fecf0d.jpg?fit=crop&h=300&w=300",
       "url": "https://tienda.mercadona.es/product/86202/pistacho-tostado-hacendado-con-sal-paquete",
-      "disponible": true
-    },
-    {
-      "productoId": "20891",
-      "nombre": "Pistachos bañados de chocolate con leche Hacendado",
-      "precio": 2.4,
-      "precioReferencia": 24,
-      "formato": "Paquete",
-      "unidadesTotales": 0,
-      "tamañoUnidad": 0.1,
-      "formatoUnidad": "kg",
-      "pesoAproximado": true,
-      "sección": "Azúcar, caramelos y chocolate",
-      "subcategoria": "Chocolatinas",
-      "imagen": "https://prod-mercadona.imgix.net/images/c5a626bbc99c90ebbc0a2996b94da099.jpg?fit=crop&h=300&w=300",
-      "url": "https://tienda.mercadona.es/product/20891/pistachos-caramelizados-con-sal-hacendado-banados-chocolate-con-leche-paquete",
       "disponible": true
     },
     {
@@ -70914,22 +70818,6 @@
       "subcategoria": "Patata",
       "imagen": "https://prod-mercadona.imgix.net/images/3c82a0206ba8e480e6b24eba31eae9d8.jpg?fit=crop&h=300&w=300",
       "url": "https://tienda.mercadona.es/product/69173/yuca-pieza",
-      "disponible": true
-    },
-    {
-      "productoId": "23531",
-      "nombre": "Zamburiñas en salsa de vieira Hacendado",
-      "precio": 2.05,
-      "precioReferencia": 32.54,
-      "formato": "Lata",
-      "unidadesTotales": 0,
-      "tamañoUnidad": 0.111,
-      "formatoUnidad": "kg",
-      "pesoAproximado": true,
-      "sección": "Conservas, caldos y cremas",
-      "subcategoria": "Berberechos y almejas",
-      "imagen": "https://prod-mercadona.imgix.net/images/939f11d8b80bec4fc623f7137a4b0f3b.jpg?fit=crop&h=300&w=300",
-      "url": "https://tienda.mercadona.es/product/23531/zamburinas-salsa-vieira-hacendado-lata",
       "disponible": true
     },
     {
