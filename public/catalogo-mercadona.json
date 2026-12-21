@@ -1,8 +1,8 @@
 {
-  "actualizado": "2026-12-20T10:51:23.610Z",
+  "actualizado": "2026-12-21T12:59:50.194Z",
   "codigoPostal": "48950",
   "almacen": "4293",
-  "totalProductos": 4451,
+  "totalProductos": 4447,
   "productos": [
     {
       "productoId": "40339",
@@ -704,7 +704,7 @@
       "pesoAproximado": true,
       "sección": "Aceite, especias y salsas",
       "subcategoria": "Aceite de oliva",
-      "imagen": "https://prod-mercadona.imgix.net/images/a6b5607809fdd257ffd5e778791bdc6a.jpg?fit=crop&h=300&w=300",
+      "imagen": "https://prod-mercadona.imgix.net/images/4a689abb3def50755ed6c3699ca5179e.jpg?fit=crop&h=300&w=300",
       "url": "https://tienda.mercadona.es/product/4749/aceite-oliva-virgen-hacendado-botella",
       "disponible": true
     },
@@ -5303,8 +5303,8 @@
     {
       "productoId": "3824",
       "nombre": "Banana",
-      "precio": 0.2,
-      "precioReferencia": 1.1,
+      "precio": 0.29,
+      "precioReferencia": 1.55,
       "formato": "Pieza",
       "unidadesTotales": 0,
       "tamañoUnidad": 0.184,
@@ -6384,7 +6384,7 @@
       "pesoAproximado": true,
       "sección": "Huevos, leche y mantequilla",
       "subcategoria": "Batidos",
-      "imagen": "https://prod-mercadona.imgix.net/images/118b04b2870df73a19605a8987545455.jpg?fit=crop&h=300&w=300",
+      "imagen": "https://prod-mercadona.imgix.net/images/118b04b2870df73a19605a8987545455.jpeg?fit=crop&h=300&w=300",
       "url": "https://tienda.mercadona.es/product/10043/batido-chocolate-90-leche-puleva-pack-6",
       "disponible": true
     },
@@ -7495,8 +7495,8 @@
     {
       "productoId": "24547",
       "nombre": "Bebida energética Red Bull",
-      "precio": 10.64,
-      "precioReferencia": 5.32,
+      "precio": 8,
+      "precioReferencia": 4,
       "formato": "latas",
       "unidadesTotales": 8,
       "tamañoUnidad": 2,
@@ -11111,8 +11111,8 @@
     {
       "productoId": "19846",
       "nombre": "Cacao soluble ColaCao original",
-      "precio": 14.95,
-      "precioReferencia": 6.796,
+      "precio": 17,
+      "precioReferencia": 7.728,
       "formato": "Caja",
       "unidadesTotales": 2,
       "tamañoUnidad": 2.2,
@@ -11239,8 +11239,8 @@
     {
       "productoId": "21985",
       "nombre": "Cacao soluble instantáneo Nesquik",
-      "precio": 12.95,
-      "precioReferencia": 5.18,
+      "precio": 16.15,
+      "precioReferencia": 6.46,
       "formato": "Caja",
       "unidadesTotales": 2,
       "tamañoUnidad": 2.5,
@@ -11255,8 +11255,8 @@
     {
       "productoId": "18235",
       "nombre": "Cacao soluble instantáneo Nesquik",
-      "precio": 6.75,
-      "precioReferencia": 7.5,
+      "precio": 5.75,
+      "precioReferencia": 6.389,
       "formato": "Paquete",
       "unidadesTotales": 0,
       "tamañoUnidad": 0.9,
@@ -11831,8 +11831,8 @@
     {
       "productoId": "11715",
       "nombre": "Café molido Colombia Hacendado",
-      "precio": 3.6,
-      "precioReferencia": 14.4,
+      "precio": 3.5,
+      "precioReferencia": 14,
       "formato": "Paquete",
       "unidadesTotales": 0,
       "tamañoUnidad": 0.25,
@@ -12151,8 +12151,8 @@
     {
       "productoId": "11101",
       "nombre": "Café soluble descafeinado Nescafé classic",
-      "precio": 6.95,
-      "precioReferencia": 34.75,
+      "precio": 7.95,
+      "precioReferencia": 39.75,
       "formato": "Tarro",
       "unidadesTotales": 0,
       "tamañoUnidad": 0.2,
@@ -12199,8 +12199,8 @@
     {
       "productoId": "11136",
       "nombre": "Café soluble natural Nescafé classic",
-      "precio": 6.95,
-      "precioReferencia": 34.75,
+      "precio": 7.95,
+      "precioReferencia": 39.75,
       "formato": "Tarro",
       "unidadesTotales": 0,
       "tamañoUnidad": 0.2,
@@ -13671,8 +13671,8 @@
     {
       "productoId": "69139",
       "nombre": "Cebollas tiernas",
-      "precio": 1.7,
-      "precioReferencia": 0.567,
+      "precio": 1.5,
+      "precioReferencia": 0.5,
       "formato": "Manojo",
       "unidadesTotales": 3,
       "tamañoUnidad": 1,
@@ -16704,7 +16704,7 @@
       "pesoAproximado": true,
       "sección": "Azúcar, caramelos y chocolate",
       "subcategoria": "Chocolate negro",
-      "imagen": "https://prod-mercadona.imgix.net/images/821eb40162ef5fa7ea8f7be8e414c205.jpg?fit=crop&h=300&w=300",
+      "imagen": "https://prod-mercadona.imgix.net/images/0a35e0b0eee91190297ddc995afa116a.jpg?fit=crop&h=300&w=300",
       "url": "https://tienda.mercadona.es/product/70652/chocolate-negro-55-cacao-hacendado-tableta",
       "disponible": true
     },
@@ -18023,8 +18023,8 @@
     {
       "productoId": "69581",
       "nombre": "Cogollos de lechuga",
-      "precio": 1.05,
-      "precioReferencia": 0.35,
+      "precio": 1,
+      "precioReferencia": 0.334,
       "formato": "Envase",
       "unidadesTotales": 0,
       "tamañoUnidad": 3,
@@ -20886,7 +20886,7 @@
     },
     {
       "productoId": "20292",
-      "nombre": "Copos de avena integral con chocolate Hacendado",
+      "nombre": "Copos de avena integral con chocolate negro 72% Hacendado",
       "precio": 1.85,
       "precioReferencia": 4.625,
       "formato": "Paquete",
@@ -24455,8 +24455,8 @@
     {
       "productoId": "18793",
       "nombre": "Detergente ropa Frescura Bosque Verde líquido",
-      "precio": 3.5,
-      "precioReferencia": 0.059,
+      "precio": 3.6,
+      "precioReferencia": 0.06,
       "formato": "Botella",
       "unidadesTotales": 60,
       "tamañoUnidad": 3,
@@ -25095,8 +25095,8 @@
     {
       "productoId": "18257",
       "nombre": "Eau de parfum hombre Noite My Soul",
-      "precio": 13,
-      "precioReferencia": 13,
+      "precio": 9,
+      "precioReferencia": 9,
       "formato": "Frasco",
       "unidadesTotales": 0,
       "tamañoUnidad": 0.1,
@@ -25223,8 +25223,8 @@
     {
       "productoId": "24062",
       "nombre": "Eau de parfum hombre Virent My Soul",
-      "precio": 13,
-      "precioReferencia": 13,
+      "precio": 9,
+      "precioReferencia": 9,
       "formato": "Frasco",
       "unidadesTotales": 0,
       "tamañoUnidad": 0.1,
@@ -25543,8 +25543,8 @@
     {
       "productoId": "9938",
       "nombre": "Eau de parfum mujer Rouge My Soul",
-      "precio": 9.5,
-      "precioReferencia": 9.5,
+      "precio": 10,
+      "precioReferencia": 10,
       "formato": "Frasco",
       "unidadesTotales": 0,
       "tamañoUnidad": 0.1,
@@ -25559,8 +25559,8 @@
     {
       "productoId": "24063",
       "nombre": "Eau de parfum mujer Rubis My Soul",
-      "precio": 13,
-      "precioReferencia": 13,
+      "precio": 9,
+      "precioReferencia": 9,
       "formato": "Frasco",
       "unidadesTotales": 0,
       "tamañoUnidad": 0.1,
@@ -27063,8 +27063,8 @@
     {
       "productoId": "68233",
       "nombre": "Escarola rizada",
-      "precio": 2,
-      "precioReferencia": 2,
+      "precio": 1.6,
+      "precioReferencia": 1.6,
       "formato": "Paquete",
       "unidadesTotales": 0,
       "tamañoUnidad": 1,
@@ -27079,8 +27079,8 @@
     {
       "productoId": "69720",
       "nombre": "Escarola rizada cortada y lavada",
-      "precio": 1.25,
-      "precioReferencia": 8.334,
+      "precio": 1,
+      "precioReferencia": 6.667,
       "formato": "Paquete",
       "unidadesTotales": 0,
       "tamañoUnidad": 0.15,
@@ -29575,8 +29575,8 @@
     {
       "productoId": "66332",
       "nombre": "Frizzante blanco verdejo DulZ.Ze",
-      "precio": 2.7,
-      "precioReferencia": 3.6,
+      "precio": 2.5,
+      "precioReferencia": 3.334,
       "formato": "Botella",
       "unidadesTotales": 0,
       "tamañoUnidad": 0.75,
@@ -32069,6 +32069,22 @@
       "disponible": true
     },
     {
+      "productoId": "18244",
+      "nombre": "Golosinas Foam Mix Hacendado",
+      "precio": 1.6,
+      "precioReferencia": 6.4,
+      "formato": "Paquete",
+      "unidadesTotales": 0,
+      "tamañoUnidad": 0.25,
+      "formatoUnidad": "kg",
+      "pesoAproximado": true,
+      "sección": "Azúcar, caramelos y chocolate",
+      "subcategoria": "Golosinas",
+      "imagen": "https://prod-mercadona.imgix.net/images/843b47a8a71cc530c61784ceeaa8be12.jpg?fit=crop&h=300&w=300",
+      "url": "https://tienda.mercadona.es/product/18244/golosinas-foam-mix-hacendado-paquete",
+      "disponible": true
+    },
+    {
       "productoId": "67736",
       "nombre": "Golosinas Fresi Pink Mix Hacendado",
       "precio": 1.6,
@@ -32375,8 +32391,8 @@
     {
       "productoId": "3915",
       "nombre": "Granada",
-      "precio": 0.89,
-      "precioReferencia": 3,
+      "precio": 0.6,
+      "precioReferencia": 2,
       "formato": "Pieza",
       "unidadesTotales": 0,
       "tamañoUnidad": 0.298,
@@ -33666,22 +33682,6 @@
       "subcategoria": "Polvorones y mazapanes",
       "imagen": "https://prod-mercadona.imgix.net/images/fceabcdd4105a5fa44c573125304e7e6.jpg?fit=crop&h=300&w=300",
       "url": "https://tienda.mercadona.es/product/18752/hojaldrada-crema-muralla",
-      "disponible": true
-    },
-    {
-      "productoId": "85713",
-      "nombre": "Hojaldrada La Muralla",
-      "precio": 0.16,
-      "precioReferencia": 4.9,
-      "formato": "Envase",
-      "unidadesTotales": 0,
-      "tamañoUnidad": 0.032,
-      "formatoUnidad": "kg",
-      "pesoAproximado": true,
-      "sección": "Panadería y pastelería",
-      "subcategoria": "Polvorones y mazapanes",
-      "imagen": "https://prod-mercadona.imgix.net/images/b56b84af7979e1fcbfa21fb6b2ac6609.jpg?fit=crop&h=300&w=300",
-      "url": "https://tienda.mercadona.es/product/85713/hojaldrada-muralla",
       "disponible": true
     },
     {
@@ -36293,22 +36293,6 @@
       "disponible": true
     },
     {
-      "productoId": "12076",
-      "nombre": "Lavavajillas Todo en 1 Fairy en cápsulas",
-      "precio": 5.75,
-      "precioReferencia": 0.165,
-      "formato": "Paquete",
-      "unidadesTotales": 35,
-      "tamañoUnidad": 0.473,
-      "formatoUnidad": "kg",
-      "pesoAproximado": true,
-      "sección": "Limpieza y hogar",
-      "subcategoria": "Limpiavajilla a máquina",
-      "imagen": "https://prod-mercadona.imgix.net/images/6b3845ba8d85e258c837c5179df9f7f9.jpg?fit=crop&h=300&w=300",
-      "url": "https://tienda.mercadona.es/product/12076/lavavajillas-1-fairy-pastillas-lavado-maquina-paquete",
-      "disponible": true
-    },
-    {
       "productoId": "86379",
       "nombre": "Lavavajillas Total Somat en gel 5 en 1",
       "precio": 4.55,
@@ -36567,8 +36551,8 @@
     {
       "productoId": "10516",
       "nombre": "Leche desnatada Asturiana",
-      "precio": 9.72,
-      "precioReferencia": 1.08,
+      "precio": 10.38,
+      "precioReferencia": 1.154,
       "formato": "Pack-6",
       "unidadesTotales": 6,
       "tamañoUnidad": 9,
@@ -36583,8 +36567,8 @@
     {
       "productoId": "10599",
       "nombre": "Leche desnatada Asturiana",
-      "precio": 1.62,
-      "precioReferencia": 1.08,
+      "precio": 1.73,
+      "precioReferencia": 1.154,
       "formato": "Botella",
       "unidadesTotales": 0,
       "tamañoUnidad": 1.5,
@@ -36775,8 +36759,8 @@
     {
       "productoId": "10504",
       "nombre": "Leche entera Asturiana",
-      "precio": 11.34,
-      "precioReferencia": 1.26,
+      "precio": 11.82,
+      "precioReferencia": 1.314,
       "formato": "Pack-6",
       "unidadesTotales": 6,
       "tamañoUnidad": 9,
@@ -36791,8 +36775,8 @@
     {
       "productoId": "10506",
       "nombre": "Leche entera Asturiana",
-      "precio": 1.89,
-      "precioReferencia": 1.26,
+      "precio": 1.97,
+      "precioReferencia": 1.314,
       "formato": "Botella",
       "unidadesTotales": 0,
       "tamañoUnidad": 1.5,
@@ -37031,8 +37015,8 @@
     {
       "productoId": "10505",
       "nombre": "Leche semidesnatada Asturiana",
-      "precio": 10.02,
-      "precioReferencia": 1.114,
+      "precio": 10.74,
+      "precioReferencia": 1.194,
       "formato": "Pack-6",
       "unidadesTotales": 6,
       "tamañoUnidad": 9,
@@ -37047,8 +37031,8 @@
     {
       "productoId": "10502",
       "nombre": "Leche semidesnatada Asturiana",
-      "precio": 1.67,
-      "precioReferencia": 1.114,
+      "precio": 1.79,
+      "precioReferencia": 1.194,
       "formato": "Botella",
       "unidadesTotales": 0,
       "tamañoUnidad": 1.5,
@@ -37671,8 +37655,8 @@
     {
       "productoId": "87811",
       "nombre": "Levadura fresca Levital",
-      "precio": 0.5,
-      "precioReferencia": 10,
+      "precio": 0.4,
+      "precioReferencia": 8,
       "formato": "Paquete",
       "unidadesTotales": 0,
       "tamañoUnidad": 0.05,
@@ -39335,8 +39319,8 @@
     {
       "productoId": "18183",
       "nombre": "Lote hombre Faris Aqua Royale",
-      "precio": 8,
-      "precioReferencia": 8,
+      "precio": 6,
+      "precioReferencia": 6,
       "formato": "Caja",
       "unidadesTotales": 0,
       "tamañoUnidad": 1,
@@ -40373,22 +40357,6 @@
       "disponible": true
     },
     {
-      "productoId": "85845",
-      "nombre": "Mantecado de cacao sin gluten La Muralla",
-      "precio": 0.2,
-      "precioReferencia": 4.9,
-      "formato": "Envase",
-      "unidadesTotales": 0,
-      "tamañoUnidad": 0.04,
-      "formatoUnidad": "kg",
-      "pesoAproximado": true,
-      "sección": "Panadería y pastelería",
-      "subcategoria": "Polvorones y mazapanes",
-      "imagen": "https://prod-mercadona.imgix.net/images/ba2b8c7f775d87bbfa96a8085ba743db.jpg?fit=crop&h=300&w=300",
-      "url": "https://tienda.mercadona.es/product/85845/mantecado-cacao-sin-gluten-muralla",
-      "disponible": true
-    },
-    {
       "productoId": "85733",
       "nombre": "Mantecado de canela La Muralla",
       "precio": 0.2,
@@ -40695,8 +40663,8 @@
     {
       "productoId": "8177",
       "nombre": "Manzana roja dulce",
-      "precio": 0.4,
-      "precioReferencia": 2,
+      "precio": 0.5,
+      "precioReferencia": 2.5,
       "formato": "Pieza",
       "unidadesTotales": 0,
       "tamañoUnidad": 0.2,
@@ -40743,8 +40711,8 @@
     {
       "productoId": "8280",
       "nombre": "Manzanas rojas dulces",
-      "precio": 2.9,
-      "precioReferencia": 1.8,
+      "precio": 3.54,
+      "precioReferencia": 2.2,
       "formato": "Envase",
       "unidadesTotales": 0,
       "tamañoUnidad": 1.61,
@@ -40752,7 +40720,7 @@
       "pesoAproximado": true,
       "sección": "Fruta y verdura",
       "subcategoria": "Manzana y pera",
-      "imagen": "https://prod-mercadona.imgix.net/images/87f801433e34719ba9bdc226616e7511.jpeg?fit=crop&h=300&w=300",
+      "imagen": "https://prod-mercadona.imgix.net/images/87f801433e34719ba9bdc226616e7511.jpg?fit=crop&h=300&w=300",
       "url": "https://tienda.mercadona.es/product/8280/manzanas-rojas-dulces-bolsa",
       "disponible": true
     },
@@ -41687,8 +41655,8 @@
     {
       "productoId": "63440",
       "nombre": "Masa para empanadillas y postres Buitoni",
-      "precio": 1.25,
-      "precioReferencia": 7.813,
+      "precio": 1.05,
+      "precioReferencia": 6.563,
       "formato": "Paquete",
       "unidadesTotales": 16,
       "tamañoUnidad": 0.16,
@@ -45157,22 +45125,6 @@
       "disponible": true
     },
     {
-      "productoId": "52447",
-      "nombre": "Naranja confitada Choco Orange bañada con chocolate negro Hacendado",
-      "precio": 2.6,
-      "precioReferencia": 17.334,
-      "formato": "Caja",
-      "unidadesTotales": 6,
-      "tamañoUnidad": 0.15,
-      "formatoUnidad": "kg",
-      "pesoAproximado": true,
-      "sección": "Azúcar, caramelos y chocolate",
-      "subcategoria": "Chocolatinas",
-      "imagen": "https://prod-mercadona.imgix.net/images/f4bf953b5df2612c7dacb6ea785df50b.jpg?fit=crop&h=300&w=300",
-      "url": "https://tienda.mercadona.es/product/52447/naranja-confitada-banada-con-chocolate-negro-hacendado-choco-orange-caja",
-      "disponible": true
-    },
-    {
       "productoId": "3235",
       "nombre": "Naranja de mesa",
       "precio": 0.56,
@@ -47456,7 +47408,7 @@
       "pesoAproximado": true,
       "sección": "Panadería y pastelería",
       "subcategoria": "Pan tostado",
-      "imagen": "https://prod-mercadona.imgix.net/images/c7cd2bf703694db07e30ff7941cb35b5.jpg?fit=crop&h=300&w=300",
+      "imagen": "https://prod-mercadona.imgix.net/images/c7cd2bf703694db07e30ff7941cb35b5.jpeg?fit=crop&h=300&w=300",
       "url": "https://tienda.mercadona.es/product/82417/panecillos-tostados-cereales-semillas-hacendado-paquete",
       "disponible": true
     },
@@ -51239,8 +51191,8 @@
     {
       "productoId": "16263",
       "nombre": "Perlas Sol Deliplus",
-      "precio": 3.9,
-      "precioReferencia": 0.13,
+      "precio": 4,
+      "precioReferencia": 0.134,
       "formato": "Caja",
       "unidadesTotales": 30,
       "tamañoUnidad": 0.0183,
@@ -52434,6 +52386,22 @@
       "subcategoria": "Pintalabios mate",
       "imagen": "https://prod-mercadona.imgix.net/images/878ee50f0fc9080d17d28b4f3d058288.jpg?fit=crop&h=300&w=300",
       "url": "https://tienda.mercadona.es/product/18266/pintalabios-mate-deliplus-102-rosa-petalo",
+      "disponible": true
+    },
+    {
+      "productoId": "18267",
+      "nombre": "Pintalabios Mate Deliplus 103 caramelo",
+      "precio": 4.5,
+      "precioReferencia": 4.5,
+      "formato": "Envase",
+      "unidadesTotales": 0,
+      "tamañoUnidad": 1,
+      "formatoUnidad": "ud",
+      "pesoAproximado": true,
+      "sección": "Maquillaje",
+      "subcategoria": "Pintalabios mate",
+      "imagen": "https://prod-mercadona.imgix.net/images/8d39d81e52f6e315621661b82a3b010b.jpg?fit=crop&h=300&w=300",
+      "url": "https://tienda.mercadona.es/product/18267/pintalabios-mate-deliplus-103-caramelo",
       "disponible": true
     },
     {
@@ -57095,8 +57063,8 @@
     {
       "productoId": "51079",
       "nombre": "Queso untar light Philadelphia",
-      "precio": 2.9,
-      "precioReferencia": 10.741,
+      "precio": 1.95,
+      "precioReferencia": 7.223,
       "formato": "Tarrina",
       "unidadesTotales": 0,
       "tamañoUnidad": 0.27,
@@ -57111,8 +57079,8 @@
     {
       "productoId": "51073",
       "nombre": "Queso untar original Philadelphia",
-      "precio": 2.9,
-      "precioReferencia": 10.741,
+      "precio": 1.95,
+      "precioReferencia": 7.223,
       "formato": "Tarrina",
       "unidadesTotales": 0,
       "tamañoUnidad": 0.27,
@@ -64501,22 +64469,6 @@
       "disponible": true
     },
     {
-      "productoId": "22838",
-      "nombre": "Surtido bombones Senzza de chocolate con leche 0% azúcares añadidos",
-      "precio": 3.2,
-      "precioReferencia": 25.6,
-      "formato": "Paquete",
-      "unidadesTotales": 12,
-      "tamañoUnidad": 0.125,
-      "formatoUnidad": "kg",
-      "pesoAproximado": true,
-      "sección": "Azúcar, caramelos y chocolate",
-      "subcategoria": "Bombones",
-      "imagen": "https://prod-mercadona.imgix.net/images/5a44edcd080ce4635ede98e2202fdd24.jpg?fit=crop&h=300&w=300",
-      "url": "https://tienda.mercadona.es/product/22838/surtido-bombones-senzza-0-azucares-anadidos-paquete",
-      "disponible": true
-    },
-    {
       "productoId": "14221",
       "nombre": "Surtido bombones Senzza de chocolate negro 70%",
       "precio": 2.75,
@@ -66727,8 +66679,8 @@
     {
       "productoId": "69976",
       "nombre": "Tomates negros",
-      "precio": 2.6,
-      "precioReferencia": 2.6,
+      "precio": 2.2,
+      "precioReferencia": 2.2,
       "formato": "Envase",
       "unidadesTotales": 0,
       "tamañoUnidad": 1,
@@ -66871,8 +66823,8 @@
     {
       "productoId": "16461",
       "nombre": "Tónica original Schweppes",
-      "precio": 1.6,
-      "precioReferencia": 1.6,
+      "precio": 1.99,
+      "precioReferencia": 1.99,
       "formato": "Botella",
       "unidadesTotales": 0,
       "tamañoUnidad": 1,
@@ -67664,7 +67616,7 @@
       "pesoAproximado": true,
       "sección": "Carne",
       "subcategoria": "Arreglos",
-      "imagen": "https://prod-mercadona.imgix.net/images/bf9788dfae690f81cb7b78582ac97665.jpeg?fit=crop&h=300&w=300",
+      "imagen": "https://prod-mercadona.imgix.net/images/70d6920428722c535230140a510041a2.jpg?fit=crop&h=300&w=300",
       "url": "https://tienda.mercadona.es/product/2692/trozo-vacuno-cocido-bandeja",
       "disponible": true
     },
@@ -68866,22 +68818,6 @@
       "subcategoria": "Vermouth y aperitivos",
       "imagen": "https://prod-mercadona.imgix.net/images/886fc2bcc4b5d8c7068ec4196c0a8a2d.jpg?fit=crop&h=300&w=300",
       "url": "https://tienda.mercadona.es/product/28401/vermouth-rosso-martini-botella",
-      "disponible": true
-    },
-    {
-      "productoId": "62306",
-      "nombre": "Vieira Hacendado ultracongelada",
-      "precio": 2.35,
-      "precioReferencia": 19.584,
-      "formato": "Pieza",
-      "unidadesTotales": 0,
-      "tamañoUnidad": 0.12,
-      "formatoUnidad": "kg",
-      "pesoAproximado": true,
-      "sección": "Marisco y pescado",
-      "subcategoria": "Marisco de concha",
-      "imagen": "https://prod-mercadona.imgix.net/images/856e2a64babd0aa370286f3e8d4c22c5.jpg?fit=crop&h=300&w=300",
-      "url": "https://tienda.mercadona.es/product/62306/vieira-hacendado-ultracongelada-pieza",
       "disponible": true
     },
     {
