@@ -1,8 +1,8 @@
 {
-  "actualizado": "2026-12-21T12:59:50.194Z",
+  "actualizado": "2026-12-22T12:43:03.542Z",
   "codigoPostal": "48950",
   "almacen": "4293",
-  "totalProductos": 4447,
+  "totalProductos": 4435,
   "productos": [
     {
       "productoId": "40339",
@@ -1026,22 +1026,6 @@
       "subcategoria": "Aceitunas verdes",
       "imagen": "https://prod-mercadona.imgix.net/images/f4ec0b556e835d1137c7e3fa224d7453.jpg?fit=crop&h=300&w=300",
       "url": "https://tienda.mercadona.es/product/33178/aceitunas-rellenas-jalapeno-hacendado-bote",
-      "disponible": true
-    },
-    {
-      "productoId": "13914",
-      "nombre": "Aceitunas verdes rellenas de pimiento asado Hacendado",
-      "precio": 1.75,
-      "precioReferencia": 8.75,
-      "formato": "Bote",
-      "unidadesTotales": 0,
-      "tamañoUnidad": 0.35,
-      "formatoUnidad": "kg",
-      "pesoAproximado": true,
-      "sección": "Aperitivos",
-      "subcategoria": "Aceitunas verdes",
-      "imagen": "https://prod-mercadona.imgix.net/images/836fc86674c08e1f034fdc19a1228d00.jpg?fit=crop&h=300&w=300",
-      "url": "https://tienda.mercadona.es/product/13914/aceitunas-verdes-rellenas-pimiento-asado-hacendado-bote",
       "disponible": true
     },
     {
@@ -8437,6 +8421,22 @@
       "disponible": true
     },
     {
+      "productoId": "21333",
+      "nombre": "Bebida láctea sabor fresa +Proteínas 20 g 0% MG",
+      "precio": 1.15,
+      "precioReferencia": 4.108,
+      "formato": "Botella",
+      "unidadesTotales": 0,
+      "tamañoUnidad": 0.28,
+      "formatoUnidad": "kg",
+      "pesoAproximado": true,
+      "sección": "Postres y yogures",
+      "subcategoria": "Yogures líquidos",
+      "imagen": "https://prod-mercadona.imgix.net/images/01f55b13a295194d7f5a18210fece2ec.jpg?fit=crop&h=300&w=300",
+      "url": "https://tienda.mercadona.es/product/21333/bebida-lactea-desnatada-sabor-fresa-proteinas-hacendado-0-mg-20-g-proteinas-botella",
+      "disponible": true
+    },
+    {
       "productoId": "12753",
       "nombre": "Bebida láctea sabor fresa y plátano +Proteínas 17,4 g 0% MG 0% azúcares añadidos",
       "precio": 2.5,
@@ -12950,7 +12950,7 @@
     },
     {
       "productoId": "19909",
-      "nombre": "Caramelos Fruits & Flowers Hacendado 0% azúcares",
+      "nombre": "Caramelos Fruits Hacendado 0% azúcares",
       "precio": 1.35,
       "precioReferencia": 15,
       "formato": "Paquete",
@@ -14768,7 +14768,7 @@
       "pesoAproximado": true,
       "sección": "Bodega",
       "subcategoria": "Cerveza lata",
-      "imagen": "https://prod-mercadona.imgix.net/images/fd1f82630fbd1bf4f10b8d9fcb0f2bd5.jpg?fit=crop&h=300&w=300",
+      "imagen": "https://prod-mercadona.imgix.net/images/fd1f82630fbd1bf4f10b8d9fcb0f2bd5.jpeg?fit=crop&h=300&w=300",
       "url": "https://tienda.mercadona.es/product/21740/cerveza-doble-malta-1897",
       "disponible": true
     },
@@ -14784,15 +14784,15 @@
       "pesoAproximado": true,
       "sección": "Bodega",
       "subcategoria": "Cerveza lata",
-      "imagen": "https://prod-mercadona.imgix.net/images/a47a7c338be2a8f9b7d6c1c3326872b0.jpg?fit=crop&h=300&w=300",
+      "imagen": "https://prod-mercadona.imgix.net/images/a47a7c338be2a8f9b7d6c1c3326872b0.jpeg?fit=crop&h=300&w=300",
       "url": "https://tienda.mercadona.es/product/21741/cerveza-doble-malta-1897-lata",
       "disponible": true
     },
     {
       "productoId": "28057",
       "nombre": "Cerveza doble malta Voll-Damm",
-      "precio": 6.24,
-      "precioReferencia": 3.152,
+      "precio": 5.1,
+      "precioReferencia": 2.576,
       "formato": "Pack-6",
       "unidadesTotales": 6,
       "tamañoUnidad": 1.98,
@@ -14807,8 +14807,8 @@
     {
       "productoId": "27137",
       "nombre": "Cerveza doble malta Voll-Damm",
-      "precio": 1.04,
-      "precioReferencia": 3.152,
+      "precio": 0.89,
+      "precioReferencia": 2.697,
       "formato": "Lata",
       "unidadesTotales": 0,
       "tamañoUnidad": 0.33,
@@ -14855,8 +14855,8 @@
     {
       "productoId": "66586",
       "nombre": "Cerveza especial Estrella Galicia",
-      "precio": 9.2,
-      "precioReferencia": 2.788,
+      "precio": 7.9,
+      "precioReferencia": 2.394,
       "formato": "Pack-10",
       "unidadesTotales": 10,
       "tamañoUnidad": 3.3,
@@ -21157,22 +21157,6 @@
       "disponible": true
     },
     {
-      "productoId": "85745",
-      "nombre": "Cortadillo de cabello de Ángel La Muralla",
-      "precio": 0.28,
-      "precioReferencia": 4.9,
-      "formato": "Envase",
-      "unidadesTotales": 0,
-      "tamañoUnidad": 0.057,
-      "formatoUnidad": "kg",
-      "pesoAproximado": true,
-      "sección": "Panadería y pastelería",
-      "subcategoria": "Polvorones y mazapanes",
-      "imagen": "https://prod-mercadona.imgix.net/images/b4ed66f8d574694983fdfeeccb906fd1.jpg?fit=crop&h=300&w=300",
-      "url": "https://tienda.mercadona.es/product/85745/cortadillo-cabello-angel-muralla",
-      "disponible": true
-    },
-    {
       "productoId": "23404",
       "nombre": "Cortado en cápsula descafeinado Hacendado",
       "precio": 3.35,
@@ -22610,22 +22594,6 @@
       "subcategoria": "Carne rebozada",
       "imagen": "https://prod-mercadona.imgix.net/images/e705ee4d0e086e89a92b9478feea74a6.jpeg?fit=crop&h=300&w=300",
       "url": "https://tienda.mercadona.es/product/63400/croquetas-jamon-hacendado-ultracongeladas-paquete",
-      "disponible": true
-    },
-    {
-      "productoId": "60954",
-      "nombre": "Croquetas de merluza Hacendado ultracongelados",
-      "precio": 2.3,
-      "precioReferencia": 6.572,
-      "formato": "Paquete",
-      "unidadesTotales": 0,
-      "tamañoUnidad": 0.35,
-      "formatoUnidad": "kg",
-      "pesoAproximado": true,
-      "sección": "Marisco y pescado",
-      "subcategoria": "Pescado rebozado congelado",
-      "imagen": "https://prod-mercadona.imgix.net/images/56dee60d51ff1446c840d33ef4f2075c.jpeg?fit=crop&h=300&w=300",
-      "url": "https://tienda.mercadona.es/product/60954/croquetas-merluza-hacendado-ultracongelados-paquete",
       "disponible": true
     },
     {
@@ -24423,8 +24391,8 @@
     {
       "productoId": "18794",
       "nombre": "Detergente ropa Colonia Hipoalergénico Bosque Verde líquido",
-      "precio": 3.5,
-      "precioReferencia": 0.059,
+      "precio": 3.6,
+      "precioReferencia": 0.06,
       "formato": "Botella",
       "unidadesTotales": 60,
       "tamañoUnidad": 3,
@@ -24487,8 +24455,8 @@
     {
       "productoId": "18795",
       "nombre": "Detergente ropa jabón natural de Marsella Bosque Verde líquido",
-      "precio": 3.5,
-      "precioReferencia": 0.059,
+      "precio": 3.6,
+      "precioReferencia": 0.06,
       "formato": "Botella",
       "unidadesTotales": 60,
       "tamañoUnidad": 3,
@@ -26999,8 +26967,8 @@
     {
       "productoId": "8932",
       "nombre": "Entrecot de vacuno añojo",
-      "precio": 6.78,
-      "precioReferencia": 27.1,
+      "precio": 6.53,
+      "precioReferencia": 26.1,
       "formato": "Paquete",
       "unidadesTotales": 0,
       "tamañoUnidad": 0.25,
@@ -31063,8 +31031,8 @@
     {
       "productoId": "76178",
       "nombre": "Gel corporal aloe vera puro Atlantia",
-      "precio": 5.5,
-      "precioReferencia": 2.75,
+      "precio": 5.75,
+      "precioReferencia": 2.875,
       "formato": "Bote",
       "unidadesTotales": 0,
       "tamañoUnidad": 0.2,
@@ -39223,8 +39191,8 @@
     {
       "productoId": "16257",
       "nombre": "Lote Flection Sports Edition 6 hojas Deliplus",
-      "precio": 14,
-      "precioReferencia": 14,
+      "precio": 13,
+      "precioReferencia": 13,
       "formato": "Caja",
       "unidadesTotales": 0,
       "tamañoUnidad": 1,
@@ -40341,38 +40309,6 @@
       "disponible": true
     },
     {
-      "productoId": "85709",
-      "nombre": "Mantecado de cacao La Muralla",
-      "precio": 0.22,
-      "precioReferencia": 4.9,
-      "formato": "Envase",
-      "unidadesTotales": 0,
-      "tamañoUnidad": 0.045,
-      "formatoUnidad": "kg",
-      "pesoAproximado": true,
-      "sección": "Panadería y pastelería",
-      "subcategoria": "Polvorones y mazapanes",
-      "imagen": "https://prod-mercadona.imgix.net/images/a4b5f82672876fc27f70494b55455885.jpg?fit=crop&h=300&w=300",
-      "url": "https://tienda.mercadona.es/product/85709/mantecado-cacao-muralla",
-      "disponible": true
-    },
-    {
-      "productoId": "85733",
-      "nombre": "Mantecado de canela La Muralla",
-      "precio": 0.2,
-      "precioReferencia": 4.9,
-      "formato": "Envase",
-      "unidadesTotales": 0,
-      "tamañoUnidad": 0.04,
-      "formatoUnidad": "kg",
-      "pesoAproximado": true,
-      "sección": "Panadería y pastelería",
-      "subcategoria": "Polvorones y mazapanes",
-      "imagen": "https://prod-mercadona.imgix.net/images/0b37786811fe5d0fb127ae8fb730d5d9.jpg?fit=crop&h=300&w=300",
-      "url": "https://tienda.mercadona.es/product/85733/mantecado-canela-muralla",
-      "disponible": true
-    },
-    {
       "productoId": "85705",
       "nombre": "Mantecado de coco La Muralla",
       "precio": 0.22,
@@ -40402,22 +40338,6 @@
       "subcategoria": "Polvorones y mazapanes",
       "imagen": "https://prod-mercadona.imgix.net/images/4d0d32b502951758c0da1a255db1e7e4.jpg?fit=crop&h=300&w=300",
       "url": "https://tienda.mercadona.es/product/85725/mantecado-limon-muralla",
-      "disponible": true
-    },
-    {
-      "productoId": "85780",
-      "nombre": "Mantecado de limón sin azúcar añadido La Muralla",
-      "precio": 0.22,
-      "precioReferencia": 4.9,
-      "formato": "Envase",
-      "unidadesTotales": 0,
-      "tamañoUnidad": 0.045,
-      "formatoUnidad": "kg",
-      "pesoAproximado": true,
-      "sección": "Panadería y pastelería",
-      "subcategoria": "Polvorones y mazapanes",
-      "imagen": "https://prod-mercadona.imgix.net/images/925d0bd86ade30a98278d3593af1f44b.jpg?fit=crop&h=300&w=300",
-      "url": "https://tienda.mercadona.es/product/85780/mantecado-limon-sin-azucar-anadido-muralla",
       "disponible": true
     },
     {
@@ -44551,8 +44471,8 @@
     {
       "productoId": "11517",
       "nombre": "Mousse de pato con pimienta verde Hacendado",
-      "precio": 1.75,
-      "precioReferencia": 17.5,
+      "precio": 1.5,
+      "precioReferencia": 15,
       "formato": "Paquete",
       "unidadesTotales": 0,
       "tamañoUnidad": 0.1,
@@ -45957,22 +45877,6 @@
       "disponible": true
     },
     {
-      "productoId": "5270",
-      "nombre": "Paletilla de cochinillo congelada",
-      "precio": 15.58,
-      "precioReferencia": 8.9,
-      "formato": "Pieza",
-      "unidadesTotales": 0,
-      "tamañoUnidad": 1.75,
-      "formatoUnidad": "kg",
-      "pesoAproximado": true,
-      "sección": "Congelados",
-      "subcategoria": "Carne",
-      "imagen": "https://prod-mercadona.imgix.net/images/0437410731d0a8246224851601cb7e3e.jpg?fit=crop&h=300&w=300",
-      "url": "https://tienda.mercadona.es/product/5270/paletilla-cochinillo-congelada-pieza",
-      "disponible": true
-    },
-    {
       "productoId": "4022",
       "nombre": "Paletilla de cordero entera congelada",
       "precio": 20.28,
@@ -46498,22 +46402,6 @@
       "subcategoria": "Crakers y tartaletas",
       "imagen": "https://prod-mercadona.imgix.net/images/a3392f9e5392dfbc6be285a4864bb40a.jpg?fit=crop&h=300&w=300",
       "url": "https://tienda.mercadona.es/product/82655/pan-fibra-sesamo-hacendado-paquete",
-      "disponible": true
-    },
-    {
-      "productoId": "11547",
-      "nombre": "Pan de higo con almendras Villacruz",
-      "precio": 2.35,
-      "precioReferencia": 11.75,
-      "formato": "Envase",
-      "unidadesTotales": 0,
-      "tamañoUnidad": 0.2,
-      "formatoUnidad": "kg",
-      "pesoAproximado": true,
-      "sección": "Aperitivos",
-      "subcategoria": "Fruta desecada",
-      "imagen": "https://prod-mercadona.imgix.net/images/2b06bffa943a443f2132f9963177f726.jpg?fit=crop&h=300&w=300",
-      "url": "https://tienda.mercadona.es/product/11547/pan-higo-con-almendras-villacruz",
       "disponible": true
     },
     {
@@ -49445,6 +49333,22 @@
       "disponible": true
     },
     {
+      "productoId": "18906",
+      "nombre": "Patatas fritas onduladas sabor setas y trufa Hacendado",
+      "precio": 1.25,
+      "precioReferencia": 8.334,
+      "formato": "Paquete",
+      "unidadesTotales": 0,
+      "tamañoUnidad": 0.15,
+      "formatoUnidad": "kg",
+      "pesoAproximado": true,
+      "sección": "Aperitivos",
+      "subcategoria": "Patatas fritas",
+      "imagen": "https://prod-mercadona.imgix.net/images/6f1c8d6c1c5e77e45f1b941db60276c7.jpg?fit=crop&h=300&w=300",
+      "url": "https://tienda.mercadona.es/product/18906/patatas-fritas-onduladas-sabor-setas-trufa-hacendado-paquete",
+      "disponible": true
+    },
+    {
       "productoId": "24040",
       "nombre": "Patatas fritas paja Hacendado",
       "precio": 1.35,
@@ -50354,22 +50258,6 @@
       "subcategoria": "Pavo y otros",
       "imagen": "https://prod-mercadona.imgix.net/images/1e13c330e4bce89f5a37d8e709c976a0.jpg?fit=crop&h=300&w=300",
       "url": "https://tienda.mercadona.es/product/22332/pechuguita-pollo-asada-carlotena-lonchas-paquete",
-      "disponible": true
-    },
-    {
-      "productoId": "36434",
-      "nombre": "Peladillas Hacendado",
-      "precio": 1.85,
-      "precioReferencia": 12.334,
-      "formato": "Paquete",
-      "unidadesTotales": 0,
-      "tamañoUnidad": 0.15,
-      "formatoUnidad": "kg",
-      "pesoAproximado": true,
-      "sección": "Aperitivos",
-      "subcategoria": "Frutos secos",
-      "imagen": "https://prod-mercadona.imgix.net/images/b5748277458de16de0286a157632e6e4.jpg?fit=crop&h=300&w=300",
-      "url": "https://tienda.mercadona.es/product/36434/peladillas-hacendado-paquete",
       "disponible": true
     },
     {
@@ -53447,8 +53335,8 @@
     {
       "productoId": "3819",
       "nombre": "Plátano de Canarias IGP",
-      "precio": 0.42,
-      "precioReferencia": 2.75,
+      "precio": 0.38,
+      "precioReferencia": 2.45,
       "formato": "Pieza",
       "unidadesTotales": 0,
       "tamañoUnidad": 0.154,
@@ -61840,7 +61728,7 @@
       "pesoAproximado": true,
       "sección": "Congelados",
       "subcategoria": "Verdura",
-      "imagen": "https://prod-mercadona.imgix.net/images/d3d0bf103b0cf118ba56abc98148db48.jpg?fit=crop&h=300&w=300",
+      "imagen": "https://prod-mercadona.imgix.net/images/d3d0bf103b0cf118ba56abc98148db48.jpeg?fit=crop&h=300&w=300",
       "url": "https://tienda.mercadona.es/product/21538/salteado-patata-salchicha-frankfurt-hacendado-ultracongelado-paquete",
       "disponible": true
     },
@@ -62471,8 +62359,8 @@
     {
       "productoId": "81704",
       "nombre": "Sepia limpia",
-      "precio": 9.5,
-      "precioReferencia": 13.95,
+      "precio": 8.82,
+      "precioReferencia": 12.95,
       "formato": "Pieza",
       "unidadesTotales": 0,
       "tamañoUnidad": 0.681,
@@ -62834,22 +62722,6 @@
       "subcategoria": "Sombra de ojos",
       "imagen": "https://prod-mercadona.imgix.net/images/2f9ba7fcb396014c23fa4526f3ae354d.jpg?fit=crop&h=300&w=300",
       "url": "https://tienda.mercadona.es/product/18496/set-ojos-smokey-deliplus-caja",
-      "disponible": true
-    },
-    {
-      "productoId": "17938",
-      "nombre": "Set de rostro Felin Deliplus",
-      "precio": 7.5,
-      "precioReferencia": 7.5,
-      "formato": "Caja",
-      "unidadesTotales": 0,
-      "tamañoUnidad": 1,
-      "formatoUnidad": "ud",
-      "pesoAproximado": true,
-      "sección": "Maquillaje",
-      "subcategoria": "Colorete",
-      "imagen": "https://prod-mercadona.imgix.net/images/c8d0980e3a224eadc76b1c308fe2d696.jpg?fit=crop&h=300&w=300",
-      "url": "https://tienda.mercadona.es/product/17938/set-rostro-felin-deliplus-caja",
       "disponible": true
     },
     {
@@ -63511,8 +63383,8 @@
     {
       "productoId": "4570",
       "nombre": "Solomillo de cerdo",
-      "precio": 3.9,
-      "precioReferencia": 7.8,
+      "precio": 3.75,
+      "precioReferencia": 7.5,
       "formato": "Paquete",
       "unidadesTotales": 0,
       "tamañoUnidad": 0.5,
@@ -64597,22 +64469,6 @@
       "disponible": true
     },
     {
-      "productoId": "65721",
-      "nombre": "Surtido figuras de chocolate Navidad Hacendado",
-      "precio": 2.8,
-      "precioReferencia": 18.667,
-      "formato": "Paquete",
-      "unidadesTotales": 0,
-      "tamañoUnidad": 0.15,
-      "formatoUnidad": "kg",
-      "pesoAproximado": true,
-      "sección": "Azúcar, caramelos y chocolate",
-      "subcategoria": "Chocolatinas",
-      "imagen": "https://prod-mercadona.imgix.net/images/02618b90c6896c968bfd78cbc7ff1be2.jpg?fit=crop&h=300&w=300",
-      "url": "https://tienda.mercadona.es/product/65721/surtido-figuras-chocolate-hacendado-paquete",
-      "disponible": true
-    },
-    {
       "productoId": "59913",
       "nombre": "Surtido paté de pato Hacendado",
       "precio": 4.85,
@@ -64832,7 +64688,7 @@
       "pesoAproximado": true,
       "sección": "Arroz, legumbres y pasta",
       "subcategoria": "Spaghetti y tallarines",
-      "imagen": "https://prod-mercadona.imgix.net/images/7b60c169e6f22118d5d9ea21c4d8fe59.jpg?fit=crop&h=300&w=300",
+      "imagen": "https://prod-mercadona.imgix.net/images/cba75a032a8baffa063c3d5e2f7f4be8.jpg?fit=crop&h=300&w=300",
       "url": "https://tienda.mercadona.es/product/6246/tallarines-hacendado-paquete",
       "disponible": true
     },
@@ -66917,22 +66773,6 @@
       "disponible": true
     },
     {
-      "productoId": "63373",
-      "nombre": "Torpedos de langostino Hacendado ultracongelados",
-      "precio": 3.95,
-      "precioReferencia": 21.945,
-      "formato": "Paquete",
-      "unidadesTotales": 0,
-      "tamañoUnidad": 0.18,
-      "formatoUnidad": "kg",
-      "pesoAproximado": true,
-      "sección": "Marisco y pescado",
-      "subcategoria": "Pescado rebozado congelado",
-      "imagen": "https://prod-mercadona.imgix.net/images/c54c418e7db59ccbbcb36fe594bc8060.jpg?fit=crop&h=300&w=300",
-      "url": "https://tienda.mercadona.es/product/63373/torpedos-langostino-hacendado-ultracongelados-paquete",
-      "disponible": true
-    },
-    {
       "productoId": "21927",
       "nombre": "Torreznillos Hacendado cortezas de cerdo fritas ahumadas",
       "precio": 1.4,
@@ -68037,22 +67877,6 @@
       "disponible": true
     },
     {
-      "productoId": "36029",
-      "nombre": "Turrón de guirlache Hacendado",
-      "precio": 2.5,
-      "precioReferencia": 16.667,
-      "formato": "Tableta",
-      "unidadesTotales": 0,
-      "tamañoUnidad": 0.15,
-      "formatoUnidad": "kg",
-      "pesoAproximado": true,
-      "sección": "Azúcar, caramelos y chocolate",
-      "subcategoria": "Turrones",
-      "imagen": "https://prod-mercadona.imgix.net/images/22582cea1d9c81e60d8bf12c0a180e35.jpg?fit=crop&h=300&w=300",
-      "url": "https://tienda.mercadona.es/product/36029/turron-guirlache-hacendado-tableta",
-      "disponible": true
-    },
-    {
       "productoId": "36143",
       "nombre": "Turrón de pistacho Hacendado",
       "precio": 2.75,
@@ -68594,22 +68418,6 @@
       "subcategoria": "Ambientador decorativo y otros",
       "imagen": "https://prod-mercadona.imgix.net/images/89d358bd08e0aefe15e090322639ae1a.jpg?fit=crop&h=300&w=300",
       "url": "https://tienda.mercadona.es/product/12984/vela-perfumada-peonia-bosque-verde-caja",
-      "disponible": true
-    },
-    {
-      "productoId": "18455",
-      "nombre": "Vela perfumada Red Elixir Bosque Verde",
-      "precio": 1.9,
-      "precioReferencia": 1.9,
-      "formato": "Caja",
-      "unidadesTotales": 0,
-      "tamañoUnidad": 1,
-      "formatoUnidad": "ud",
-      "pesoAproximado": true,
-      "sección": "Limpieza y hogar",
-      "subcategoria": "Ambientador decorativo y otros",
-      "imagen": "https://prod-mercadona.imgix.net/images/6217b13a8a8680de2d42440787d9b6bc.jpg?fit=crop&h=300&w=300",
-      "url": "https://tienda.mercadona.es/product/18455/vela-perfumada-red-elixir-bosque-verde-caja",
       "disponible": true
     },
     {
@@ -69959,8 +69767,8 @@
     {
       "productoId": "82901",
       "nombre": "Volovanes Confiletas",
-      "precio": 2,
-      "precioReferencia": 13.334,
+      "precio": 1.65,
+      "precioReferencia": 11,
       "formato": "Paquete",
       "unidadesTotales": 6,
       "tamañoUnidad": 0.15,
