@@ -1,8 +1,8 @@
 {
-  "actualizado": "2026-12-22T12:43:03.542Z",
+  "actualizado": "2026-12-23T12:19:58.319Z",
   "codigoPostal": "48950",
   "almacen": "4293",
-  "totalProductos": 4435,
+  "totalProductos": 4437,
   "productos": [
     {
       "productoId": "40339",
@@ -1029,6 +1029,38 @@
       "disponible": true
     },
     {
+      "productoId": "18231",
+      "nombre": "Aceitunas verdes rellenas de pimiento asado Hacendado",
+      "precio": 3,
+      "precioReferencia": 10,
+      "formato": "botes",
+      "unidadesTotales": 3,
+      "tamañoUnidad": 0.69,
+      "formatoUnidad": "kg",
+      "pesoAproximado": true,
+      "sección": "Aperitivos",
+      "subcategoria": "Aceitunas verdes",
+      "imagen": "https://prod-mercadona.imgix.net/images/f03a2dc73b2ed2ec2bb503ee4e2da7ee.jpg?fit=crop&h=300&w=300",
+      "url": "https://tienda.mercadona.es/product/18231/aceitunas-verdes-rellenas-pimiento-asado-hacendado",
+      "disponible": true
+    },
+    {
+      "productoId": "18233",
+      "nombre": "Aceitunas verdes rellenas de pimiento asado Hacendado",
+      "precio": 1,
+      "precioReferencia": 10,
+      "formato": "Bote",
+      "unidadesTotales": 0,
+      "tamañoUnidad": 0.23,
+      "formatoUnidad": "kg",
+      "pesoAproximado": true,
+      "sección": "Aperitivos",
+      "subcategoria": "Aceitunas verdes",
+      "imagen": "https://prod-mercadona.imgix.net/images/f4b01bb5abc848e8a4db4c9e637231ee.jpg?fit=crop&h=300&w=300",
+      "url": "https://tienda.mercadona.es/product/18233/aceitunas-verdes-rellenas-pimiento-asado-hacendado-bote",
+      "disponible": true
+    },
+    {
       "productoId": "33121",
       "nombre": "Aceitunas verdes sin hueso aliñadas Hacendado",
       "precio": 1.9,
@@ -1175,8 +1207,8 @@
     {
       "productoId": "18782",
       "nombre": "Acondicionador Liso Brillante TRESemmé cabello apagado o sin brillo",
-      "precio": 3.25,
-      "precioReferencia": 0.929,
+      "precio": 2.95,
+      "precioReferencia": 0.843,
       "formato": "Bote",
       "unidadesTotales": 0,
       "tamañoUnidad": 0.35,
@@ -5264,7 +5296,7 @@
       "pesoAproximado": true,
       "sección": "Maquillaje",
       "subcategoria": "Cuidado",
-      "imagen": "https://prod-mercadona.imgix.net/images/7817091b123d312c4687290f0d54a08e.jpg?fit=crop&h=300&w=300",
+      "imagen": "https://prod-mercadona.imgix.net/images/7817091b123d312c4687290f0d54a08e.jpeg?fit=crop&h=300&w=300",
       "url": "https://tienda.mercadona.es/product/22804/balsamo-reparador-labios-deliplus-con-aloe-vera-vitamina",
       "disponible": true
     },
@@ -8418,22 +8450,6 @@
       "subcategoria": "Yogures líquidos",
       "imagen": "https://prod-mercadona.imgix.net/images/4bd29ee23f79f130f0726341cbbba952.jpg?fit=crop&h=300&w=300",
       "url": "https://tienda.mercadona.es/product/35847/bebida-lactea-desnatada-proteinas-sabor-acai-platano-hacendado-0-mg-20-g-proteinas-botella",
-      "disponible": true
-    },
-    {
-      "productoId": "21333",
-      "nombre": "Bebida láctea sabor fresa +Proteínas 20 g 0% MG",
-      "precio": 1.15,
-      "precioReferencia": 4.108,
-      "formato": "Botella",
-      "unidadesTotales": 0,
-      "tamañoUnidad": 0.28,
-      "formatoUnidad": "kg",
-      "pesoAproximado": true,
-      "sección": "Postres y yogures",
-      "subcategoria": "Yogures líquidos",
-      "imagen": "https://prod-mercadona.imgix.net/images/01f55b13a295194d7f5a18210fece2ec.jpg?fit=crop&h=300&w=300",
-      "url": "https://tienda.mercadona.es/product/21333/bebida-lactea-desnatada-sabor-fresa-proteinas-hacendado-0-mg-20-g-proteinas-botella",
       "disponible": true
     },
     {
@@ -12405,22 +12421,6 @@
       "disponible": true
     },
     {
-      "productoId": "7325",
-      "nombre": "Caldo de pescado Hacendado",
-      "precio": 0.95,
-      "precioReferencia": 0.95,
-      "formato": "Brik",
-      "unidadesTotales": 0,
-      "tamañoUnidad": 1,
-      "formatoUnidad": "l",
-      "pesoAproximado": true,
-      "sección": "Conservas, caldos y cremas",
-      "subcategoria": "Caldo líquido",
-      "imagen": "https://prod-mercadona.imgix.net/images/449bcde120352282518671422bce0c82.jpg?fit=crop&h=300&w=300",
-      "url": "https://tienda.mercadona.es/product/7325/caldo-pescado-hacendado-brick",
-      "disponible": true
-    },
-    {
       "productoId": "7305",
       "nombre": "Caldo de pescado Hacendado en pastillas",
       "precio": 0.85,
@@ -12512,7 +12512,7 @@
       "pesoAproximado": true,
       "sección": "Conservas, caldos y cremas",
       "subcategoria": "Caldo en pastillas",
-      "imagen": "https://prod-mercadona.imgix.net/images/7655d0341839cc875249fc04810d7e4a.jpg?fit=crop&h=300&w=300",
+      "imagen": "https://prod-mercadona.imgix.net/images/ecc4878c9ea12ffab274d0a40edd3b90.jpg?fit=crop&h=300&w=300",
       "url": "https://tienda.mercadona.es/product/7867/caldo-pollo-hacendado-pastillas-caja",
       "disponible": true
     },
@@ -13351,8 +13351,8 @@
     {
       "productoId": "28921",
       "nombre": "Cava brut Cabré & Sabaté",
-      "precio": 3.15,
-      "precioReferencia": 4.2,
+      "precio": 2.8,
+      "precioReferencia": 3.734,
       "formato": "Botella",
       "unidadesTotales": 0,
       "tamañoUnidad": 0.75,
@@ -13415,8 +13415,8 @@
     {
       "productoId": "28949",
       "nombre": "Cava brut Señorío De Requena",
-      "precio": 3.7,
-      "precioReferencia": 4.934,
+      "precio": 3.4,
+      "precioReferencia": 4.534,
       "formato": "Botella",
       "unidadesTotales": 0,
       "tamañoUnidad": 0.75,
@@ -13431,8 +13431,8 @@
     {
       "productoId": "28939",
       "nombre": "Cava semi seco Cabré & Sabaté",
-      "precio": 2.8,
-      "precioReferencia": 3.734,
+      "precio": 2.65,
+      "precioReferencia": 3.534,
       "formato": "Botella",
       "unidadesTotales": 0,
       "tamañoUnidad": 0.75,
@@ -15895,8 +15895,8 @@
     {
       "productoId": "18781",
       "nombre": "Champú Liso Brillante TRESemmé cabello apagado o sin brillo",
-      "precio": 3.25,
-      "precioReferencia": 0.929,
+      "precio": 2.95,
+      "precioReferencia": 0.843,
       "formato": "Bote",
       "unidadesTotales": 0,
       "tamañoUnidad": 0.35,
@@ -29253,6 +29253,22 @@
       "disponible": true
     },
     {
+      "productoId": "19062",
+      "nombre": "Fragancia Mist Dolce Latto Deliplus",
+      "precio": 3.9,
+      "precioReferencia": 1.56,
+      "formato": "Frasco",
+      "unidadesTotales": 0,
+      "tamañoUnidad": 0.25,
+      "formatoUnidad": "l",
+      "pesoAproximado": true,
+      "sección": "Cuidado facial y corporal",
+      "subcategoria": "Perfume y colonia mujer",
+      "imagen": "https://prod-mercadona.imgix.net/images/28fbb990dad8018fd31aa83307da6b82.jpg?fit=crop&h=300&w=300",
+      "url": "https://tienda.mercadona.es/product/19062/fragancia-mist-dolce-latto-deliplus-pelo-cuerpo-frasco",
+      "disponible": true
+    },
+    {
       "productoId": "23994",
       "nombre": "Fragancia Mist Peach Bloom Deliplus",
       "precio": 3.9,
@@ -35879,8 +35895,8 @@
     {
       "productoId": "52533",
       "nombre": "Lambrusco rosado dell'Emilia Piccolo Giovanni",
-      "precio": 2.15,
-      "precioReferencia": 2.867,
+      "precio": 1.9,
+      "precioReferencia": 2.534,
       "formato": "Botella",
       "unidadesTotales": 0,
       "tamañoUnidad": 0.75,
@@ -39397,22 +39413,6 @@
       "disponible": true
     },
     {
-      "productoId": "18190",
-      "nombre": "Lote infantil Lush Light",
-      "precio": 11,
-      "precioReferencia": 11,
-      "formato": "Caja",
-      "unidadesTotales": 0,
-      "tamañoUnidad": 1,
-      "formatoUnidad": "ud",
-      "pesoAproximado": true,
-      "sección": "Cuidado facial y corporal",
-      "subcategoria": "Colonia infantil",
-      "imagen": "https://prod-mercadona.imgix.net/images/f16709a566979653313f0cedec3498f1.jpg?fit=crop&h=300&w=300",
-      "url": "https://tienda.mercadona.es/product/18190/lote-infantil-lush-light-caja",
-      "disponible": true
-    },
-    {
       "productoId": "18192",
       "nombre": "Lote infantil maquillaje Color Up! Magic Makeup",
       "precio": 12,
@@ -42823,8 +42823,8 @@
     {
       "productoId": "60918",
       "nombre": "Melocotón en almíbar Hacendado",
-      "precio": 1.85,
-      "precioReferencia": 3.855,
+      "precio": 1.75,
+      "precioReferencia": 3.646,
       "formato": "Bote",
       "unidadesTotales": 0,
       "tamañoUnidad": 0.84,
@@ -43879,8 +43879,8 @@
     {
       "productoId": "82907",
       "nombre": "Mini tartaletas Confiletas",
-      "precio": 1.75,
-      "precioReferencia": 15.625,
+      "precio": 1.55,
+      "precioReferencia": 13.84,
       "formato": "Paquete",
       "unidadesTotales": 16,
       "tamañoUnidad": 0.112,
@@ -43927,8 +43927,8 @@
     {
       "productoId": "82902",
       "nombre": "Mini volovanes Confiletas",
-      "precio": 1.75,
-      "precioReferencia": 29.167,
+      "precio": 1.55,
+      "precioReferencia": 25.834,
       "formato": "Paquete",
       "unidadesTotales": 12,
       "tamañoUnidad": 0.06,
@@ -45250,6 +45250,22 @@
       "subcategoria": "Nata",
       "imagen": "https://prod-mercadona.imgix.net/images/26fcf650a59ea910185beb6bfb2f6a09.jpg?fit=crop&h=300&w=300",
       "url": "https://tienda.mercadona.es/product/10275/nata-montar-hacendado-pack-3",
+      "disponible": true
+    },
+    {
+      "productoId": "21061",
+      "nombre": "Natillas con chocolate +Proteínas 10 g 1,3 g MG",
+      "precio": 1.75,
+      "precioReferencia": 3.646,
+      "formato": "ud.",
+      "unidadesTotales": 4,
+      "tamañoUnidad": 0.48,
+      "formatoUnidad": "kg",
+      "pesoAproximado": true,
+      "sección": "Postres y yogures",
+      "subcategoria": "Otros postres",
+      "imagen": "https://prod-mercadona.imgix.net/images/a771655436d3ee8093d88e5e68b8a851.jpg?fit=crop&h=300&w=300",
+      "url": "https://tienda.mercadona.es/product/21061/natillas-con-chocolate-proteinas-hacendado-13-g-mg-10-g-proteinas-pack-4",
       "disponible": true
     },
     {
@@ -47175,8 +47191,8 @@
     {
       "productoId": "22961",
       "nombre": "Pandoro Balocco",
-      "precio": 5.95,
-      "precioReferencia": 7.934,
+      "precio": 5.6,
+      "precioReferencia": 7.467,
       "formato": "Caja",
       "unidadesTotales": 0,
       "tamañoUnidad": 0.75,
@@ -48389,6 +48405,22 @@
       "disponible": true
     },
     {
+      "productoId": "19058",
+      "nombre": "Parches hidrogel para ojos Nutritivos Deliplus con própolis, miel y ceramidas",
+      "precio": 1.75,
+      "precioReferencia": 0.875,
+      "formato": "Paquete",
+      "unidadesTotales": 0,
+      "tamañoUnidad": 2,
+      "formatoUnidad": "ud",
+      "pesoAproximado": true,
+      "sección": "Cuidado facial y corporal",
+      "subcategoria": "Contorno de ojos",
+      "imagen": "https://prod-mercadona.imgix.net/images/85c007a44a33251b90ee1cfd92d47046.jpg?fit=crop&h=300&w=300",
+      "url": "https://tienda.mercadona.es/product/19058/parches-hidrogel-ojos-nutritivos-deliplus-con-propolis-miel-ceramidas-paquete",
+      "disponible": true
+    },
+    {
       "productoId": "61034",
       "nombre": "Parrillada de verduras Hacendado ultracongeladas",
       "precio": 1.65,
@@ -49088,7 +49120,7 @@
       "pesoAproximado": true,
       "sección": "Fruta y verdura",
       "subcategoria": "Patata",
-      "imagen": "https://prod-mercadona.imgix.net/images/a66b8d4177a91f7f219903267291e071.jpg?fit=crop&h=300&w=300",
+      "imagen": "https://prod-mercadona.imgix.net/images/d0ad1247ea991093f2278b65a95dec72.jpg?fit=crop&h=300&w=300",
       "url": "https://tienda.mercadona.es/product/69099/patatas-malla",
       "disponible": true
     },
@@ -50032,7 +50064,7 @@
       "pesoAproximado": true,
       "sección": "Charcutería y quesos",
       "subcategoria": "Pavo y otros",
-      "imagen": "https://prod-mercadona.imgix.net/images/4d0aeb86816023033231a708eeb0f7cb.jpg?fit=crop&h=300&w=300",
+      "imagen": "https://prod-mercadona.imgix.net/images/9fdf5ac5fc6cdb5b3824c3fb34492954.jpg?fit=crop&h=300&w=300",
       "url": "https://tienda.mercadona.es/product/53140/pechuga-pavo-horno-lena-campofrio-lonchas-pavofrio-paquete",
       "disponible": true
     },
@@ -52471,8 +52503,8 @@
     {
       "productoId": "15220",
       "nombre": "Piña en su jugo Hacendado rodajas",
-      "precio": 1.9,
-      "precioReferencia": 3.878,
+      "precio": 1.7,
+      "precioReferencia": 3.47,
       "formato": "Bote",
       "unidadesTotales": 0,
       "tamañoUnidad": 0.822,
@@ -53858,22 +53890,6 @@
       "subcategoria": "Accesorios",
       "imagen": "https://prod-mercadona.imgix.net/images/8410157369192170b4be294ecce5a787.jpg?fit=crop&h=300&w=300",
       "url": "https://tienda.mercadona.es/product/18600/polvos-corporales-deliplus-bote",
-      "disponible": true
-    },
-    {
-      "productoId": "35595",
-      "nombre": "Polvos de talco Deliplus",
-      "precio": 1.8,
-      "precioReferencia": 9,
-      "formato": "Bote",
-      "unidadesTotales": 0,
-      "tamañoUnidad": 0.2,
-      "formatoUnidad": "kg",
-      "pesoAproximado": true,
-      "sección": "Bebé",
-      "subcategoria": "Accesorios",
-      "imagen": "https://prod-mercadona.imgix.net/images/77210a9523fbe8ffc08745e67be67f36.jpg?fit=crop&h=300&w=300",
-      "url": "https://tienda.mercadona.es/product/35595/polvos-talco-deliplus-bote",
       "disponible": true
     },
     {
@@ -57872,7 +57888,7 @@
       "pesoAproximado": true,
       "sección": "Limpieza y hogar",
       "subcategoria": "Herméticos y moldes",
-      "imagen": "https://prod-mercadona.imgix.net/images/54eee0e2b516a290624de97124511227.jpeg?fit=crop&h=300&w=300",
+      "imagen": "https://prod-mercadona.imgix.net/images/8936aa0ad3e36c3da91e3d352c959622.jpg?fit=crop&h=300&w=300",
       "url": "https://tienda.mercadona.es/product/14388/recipiente-plastico-rectangular-11l-bosque-verde-paquete",
       "disponible": true
     },
@@ -57936,7 +57952,7 @@
       "pesoAproximado": true,
       "sección": "Limpieza y hogar",
       "subcategoria": "Herméticos y moldes",
-      "imagen": "https://prod-mercadona.imgix.net/images/1524ba01bd1fce632f1e823fb4f3b2dc.jpg?fit=crop&h=300&w=300",
+      "imagen": "https://prod-mercadona.imgix.net/images/978bf8e49738fac5d7ebe0cf8af43c45.jpg?fit=crop&h=300&w=300",
       "url": "https://tienda.mercadona.es/product/35894/recipiente-hermetico-plastico-rectangular-1l-bosque-verde-paquete",
       "disponible": true
     },
@@ -64295,8 +64311,8 @@
     {
       "productoId": "14468",
       "nombre": "Surtido bombones de chocolate Belga Hacendado",
-      "precio": 4.6,
-      "precioReferencia": 21.905,
+      "precio": 4.35,
+      "precioReferencia": 20.715,
       "formato": "Caja",
       "unidadesTotales": 20,
       "tamañoUnidad": 0.21,
@@ -66679,8 +66695,8 @@
     {
       "productoId": "16461",
       "nombre": "Tónica original Schweppes",
-      "precio": 1.99,
-      "precioReferencia": 1.99,
+      "precio": 1.5,
+      "precioReferencia": 1.5,
       "formato": "Botella",
       "unidadesTotales": 0,
       "tamañoUnidad": 1,
@@ -67282,22 +67298,6 @@
       "subcategoria": "Retoca raíces y otros",
       "imagen": "https://prod-mercadona.imgix.net/images/0829cc8b74c9c63cdf53d9380144011d.jpg?fit=crop&h=300&w=300",
       "url": "https://tienda.mercadona.es/product/12879/tratamiento-matizador-antiamarillos-deliplus-0-amoniaco-acido-hialuronico-caja",
-      "disponible": true
-    },
-    {
-      "productoId": "18392",
-      "nombre": "Tratamiento para uñas aceite Felin Deliplus 161",
-      "precio": 3.5,
-      "precioReferencia": 3.5,
-      "formato": "ud.",
-      "unidadesTotales": 1,
-      "tamañoUnidad": 0.011,
-      "formatoUnidad": "l",
-      "pesoAproximado": true,
-      "sección": "Cuidado facial y corporal",
-      "subcategoria": "Laca de uñas",
-      "imagen": "https://prod-mercadona.imgix.net/images/4e04bae6d0c11f3fc33f0c932b4c9f7c.jpg?fit=crop&h=300&w=300",
-      "url": "https://tienda.mercadona.es/product/18392/tratamiento-unas-aceite-felin-deliplus-161",
       "disponible": true
     },
     {
@@ -68007,8 +68007,8 @@
     {
       "productoId": "23425",
       "nombre": "Uva en almibar pelada y sin semillas Hacendado",
-      "precio": 2.2,
-      "precioReferencia": 22,
+      "precio": 1.8,
+      "precioReferencia": 18,
       "formato": "Pack-2",
       "unidadesTotales": 2,
       "tamañoUnidad": 0.2,
@@ -68629,6 +68629,22 @@
       "disponible": true
     },
     {
+      "productoId": "62306",
+      "nombre": "Vieira Hacendado ultracongelada",
+      "precio": 2.35,
+      "precioReferencia": 19.584,
+      "formato": "Pieza",
+      "unidadesTotales": 0,
+      "tamañoUnidad": 0.12,
+      "formatoUnidad": "kg",
+      "pesoAproximado": true,
+      "sección": "Marisco y pescado",
+      "subcategoria": "Marisco de concha",
+      "imagen": "https://prod-mercadona.imgix.net/images/856e2a64babd0aa370286f3e8d4c22c5.jpg?fit=crop&h=300&w=300",
+      "url": "https://tienda.mercadona.es/product/62306/vieira-hacendado-ultracongelada-pieza",
+      "disponible": true
+    },
+    {
       "productoId": "26496",
       "nombre": "Vinagre balsámico de Módena Hacendado",
       "precio": 2.3,
@@ -68690,6 +68706,22 @@
       "subcategoria": "Vinagre y otros aderezos",
       "imagen": "https://prod-mercadona.imgix.net/images/6803f40bdcd3d9b3be574bcee41399f4.jpg?fit=crop&h=300&w=300",
       "url": "https://tienda.mercadona.es/product/4957/vinagre-manzana-hacendado-botella",
+      "disponible": true
+    },
+    {
+      "productoId": "16486",
+      "nombre": "Vinagre de manzana Hacendado sin filtrar",
+      "precio": 2.5,
+      "precioReferencia": 5,
+      "formato": "Botella",
+      "unidadesTotales": 0,
+      "tamañoUnidad": 0.5,
+      "formatoUnidad": "l",
+      "pesoAproximado": true,
+      "sección": "Aceite, especias y salsas",
+      "subcategoria": "Vinagre y otros aderezos",
+      "imagen": "https://prod-mercadona.imgix.net/images/5b5c4268a227dfb3e21fd42d912df4db.jpg?fit=crop&h=300&w=300",
+      "url": "https://tienda.mercadona.es/product/16486/vinagre-manzana-hacendado-sin-filtrar-botella",
       "disponible": true
     },
     {
