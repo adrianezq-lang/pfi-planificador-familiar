@@ -1,8 +1,8 @@
 {
-  "actualizado": "2026-12-23T12:19:58.319Z",
+  "actualizado": "2026-12-24T12:29:12.659Z",
   "codigoPostal": "48950",
   "almacen": "4293",
-  "totalProductos": 4437,
+  "totalProductos": 4419,
   "productos": [
     {
       "productoId": "40339",
@@ -2994,6 +2994,22 @@
       "subcategoria": "Frutos secos",
       "imagen": "https://prod-mercadona.imgix.net/images/b0be61b365cd2b6090deafd0a6ad9e41.jpg?fit=crop&h=300&w=300",
       "url": "https://tienda.mercadona.es/product/34865/almendra-natural-hacendado-paquete",
+      "disponible": true
+    },
+    {
+      "productoId": "23575",
+      "nombre": "Almendra natural Hacendado sin piel",
+      "precio": 2.9,
+      "precioReferencia": 14.5,
+      "formato": "Paquete",
+      "unidadesTotales": 0,
+      "tamañoUnidad": 0.2,
+      "formatoUnidad": "kg",
+      "pesoAproximado": true,
+      "sección": "Aperitivos",
+      "subcategoria": "Frutos secos",
+      "imagen": "https://prod-mercadona.imgix.net/images/004f0afb11c32dc0bbbfca6407db1557.jpg?fit=crop&h=300&w=300",
+      "url": "https://tienda.mercadona.es/product/23575/almendra-natural-hacendado-sin-piel-paquete",
       "disponible": true
     },
     {
@@ -8789,22 +8805,6 @@
       "disponible": true
     },
     {
-      "productoId": "18744",
-      "nombre": "Berlina rellena de crema de turrón con cobertura glaseada y trozos de almendra",
-      "precio": 1,
-      "precioReferencia": 10.527,
-      "formato": "Pieza",
-      "unidadesTotales": 0,
-      "tamañoUnidad": 0.095,
-      "formatoUnidad": "kg",
-      "pesoAproximado": true,
-      "sección": "Panadería y pastelería",
-      "subcategoria": "Bollería dulce",
-      "imagen": "https://prod-mercadona.imgix.net/images/df72657e309700c8aab89cf8917424ab.jpg?fit=crop&h=300&w=300",
-      "url": "https://tienda.mercadona.es/product/18744/berlina-con-cobertura-glaseada-trozos-almendra-rellena-crema-turron-pieza",
-      "disponible": true
-    },
-    {
       "productoId": "18593",
       "nombre": "Biberón 150 ml tetina silicona flujo lento anticólicos Deliplus +0 meses",
       "precio": 3.8,
@@ -10149,22 +10149,6 @@
       "disponible": true
     },
     {
-      "productoId": "86406",
-      "nombre": "Bombones de coco Cocolizze Hacendado",
-      "precio": 3,
-      "precioReferencia": 22.728,
-      "formato": "Caja",
-      "unidadesTotales": 12,
-      "tamañoUnidad": 0.132,
-      "formatoUnidad": "kg",
-      "pesoAproximado": true,
-      "sección": "Azúcar, caramelos y chocolate",
-      "subcategoria": "Bombones",
-      "imagen": "https://prod-mercadona.imgix.net/images/1fb1299df0f6878a0eb78225805a7520.jpg?fit=crop&h=300&w=300",
-      "url": "https://tienda.mercadona.es/product/86406/bombones-coco-cocolizze-hacendado-caja",
-      "disponible": true
-    },
-    {
       "productoId": "17947",
       "nombre": "Bombones de pistacho Hacendado",
       "precio": 4.2,
@@ -10242,38 +10226,6 @@
       "subcategoria": "Bonito",
       "imagen": "https://prod-mercadona.imgix.net/images/10b3b536abf3bacd07e04a6b3ddd9724.jpg?fit=crop&h=300&w=300",
       "url": "https://tienda.mercadona.es/product/18108/bonito-norte-escabeche-hacendado-lata",
-      "disponible": true
-    },
-    {
-      "productoId": "81661.2",
-      "nombre": "Boquerón limpio sin cabeza",
-      "precio": 1.39,
-      "precioReferencia": 6.95,
-      "formato": "Granel",
-      "unidadesTotales": 0,
-      "tamañoUnidad": 0.2,
-      "formatoUnidad": "kg",
-      "pesoAproximado": true,
-      "sección": "Marisco y pescado",
-      "subcategoria": "Boquerón",
-      "imagen": "https://prod-mercadona.imgix.net/images/b55f89c3aefe2502e390182d9f47657a.jpg?fit=crop&h=300&w=300",
-      "url": "https://tienda.mercadona.es/product/81661.2/boqueron-limpio-sin-cabeza-sin-tripa-granel",
-      "disponible": true
-    },
-    {
-      "productoId": "81661.1",
-      "nombre": "Boquerón sin limpiar",
-      "precio": 1.39,
-      "precioReferencia": 6.95,
-      "formato": "Granel",
-      "unidadesTotales": 0,
-      "tamañoUnidad": 0.2,
-      "formatoUnidad": "kg",
-      "pesoAproximado": true,
-      "sección": "Marisco y pescado",
-      "subcategoria": "Boquerón",
-      "imagen": "https://prod-mercadona.imgix.net/images/1d2cb161f810c273ec84e45691b07e6d.jpg?fit=crop&h=300&w=300",
-      "url": "https://tienda.mercadona.es/product/81661.1/boqueron-sin-limpiar-granel",
       "disponible": true
     },
     {
@@ -12405,6 +12357,22 @@
       "disponible": true
     },
     {
+      "productoId": "52768",
+      "nombre": "Caldo de cocido Hacendado",
+      "precio": 0.9,
+      "precioReferencia": 0.9,
+      "formato": "Brik",
+      "unidadesTotales": 0,
+      "tamañoUnidad": 1,
+      "formatoUnidad": "l",
+      "pesoAproximado": true,
+      "sección": "Conservas, caldos y cremas",
+      "subcategoria": "Caldo líquido",
+      "imagen": "https://prod-mercadona.imgix.net/images/762a051f468a2dced13c644370dd5978.jpg?fit=crop&h=300&w=300",
+      "url": "https://tienda.mercadona.es/product/52768/caldo-cocido-hacendado-brick",
+      "disponible": true
+    },
+    {
       "productoId": "18499",
       "nombre": "Caldo de pescado con bogavante Gourmet Gallina blanca",
       "precio": 1.95,
@@ -12418,6 +12386,22 @@
       "subcategoria": "Caldo líquido",
       "imagen": "https://prod-mercadona.imgix.net/images/7a0fc40cc47d1ea679eaf3e37136fed7.jpg?fit=crop&h=300&w=300",
       "url": "https://tienda.mercadona.es/product/18499/caldo-pescado-con-bogavante-gourmet-gallina-blanca-brik",
+      "disponible": true
+    },
+    {
+      "productoId": "7325",
+      "nombre": "Caldo de pescado Hacendado",
+      "precio": 0.95,
+      "precioReferencia": 0.95,
+      "formato": "Brik",
+      "unidadesTotales": 0,
+      "tamañoUnidad": 1,
+      "formatoUnidad": "l",
+      "pesoAproximado": true,
+      "sección": "Conservas, caldos y cremas",
+      "subcategoria": "Caldo líquido",
+      "imagen": "https://prod-mercadona.imgix.net/images/449bcde120352282518671422bce0c82.jpg?fit=crop&h=300&w=300",
+      "url": "https://tienda.mercadona.es/product/7325/caldo-pescado-hacendado-brick",
       "disponible": true
     },
     {
@@ -13010,22 +12994,6 @@
       "subcategoria": "Caramelos",
       "imagen": "https://prod-mercadona.imgix.net/images/f254cebca9e75e726e259e6c333cdd71.jpg?fit=crop&h=300&w=300",
       "url": "https://tienda.mercadona.es/product/65302/caramelos-nata-hacendado-0-azucares-paquete",
-      "disponible": true
-    },
-    {
-      "productoId": "65327",
-      "nombre": "Caramelos regaliz mentol Respiral Halls",
-      "precio": 1.95,
-      "precioReferencia": 13,
-      "formato": "Paquete",
-      "unidadesTotales": 0,
-      "tamañoUnidad": 0.15,
-      "formatoUnidad": "kg",
-      "pesoAproximado": true,
-      "sección": "Azúcar, caramelos y chocolate",
-      "subcategoria": "Caramelos",
-      "imagen": "https://prod-mercadona.imgix.net/images/c574db59bf527230b58d84817689ba94.jpg?fit=crop&h=300&w=300",
-      "url": "https://tienda.mercadona.es/product/65327/caramelos-regaliz-mentol-respiral-halls-paquete",
       "disponible": true
     },
     {
@@ -18215,8 +18183,8 @@
     {
       "productoId": "35926",
       "nombre": "Colgador WC Power Activ Pino Bref",
-      "precio": 2.45,
-      "precioReferencia": 24.5,
+      "precio": 2.95,
+      "precioReferencia": 29.5,
       "formato": "Paquete",
       "unidadesTotales": 2,
       "tamañoUnidad": 0.1,
@@ -20501,22 +20469,6 @@
       "disponible": true
     },
     {
-      "productoId": "86352",
-      "nombre": "Compresa normal Evax Cottonlike con alas",
-      "precio": 3.85,
-      "precioReferencia": 0.121,
-      "formato": "Paquete",
-      "unidadesTotales": 32,
-      "tamañoUnidad": 1,
-      "formatoUnidad": "ud",
-      "pesoAproximado": true,
-      "sección": "Cuidado facial y corporal",
-      "subcategoria": "Compresas",
-      "imagen": "https://prod-mercadona.imgix.net/images/5a80404bcaef11fa213fcc367f6cef84.jpg?fit=crop&h=300&w=300",
-      "url": "https://tienda.mercadona.es/product/86352/compresa-con-alas-normal-evax-cotton-like-fresh-paquete",
-      "disponible": true
-    },
-    {
       "productoId": "16293",
       "nombre": "Compresa normal Evax Cottonlike sin alas",
       "precio": 3.9,
@@ -21762,22 +21714,6 @@
       "subcategoria": "Cremas y puré",
       "imagen": "https://prod-mercadona.imgix.net/images/2518e0e73630e79f2af039da7d3dc822.jpg?fit=crop&h=300&w=300",
       "url": "https://tienda.mercadona.es/product/86587/crema-esparragos-hacendado-bol",
-      "disponible": true
-    },
-    {
-      "productoId": "18787",
-      "nombre": "Crema de galleta caramelizada Lotus Biscoff",
-      "precio": 2.5,
-      "precioReferencia": 6.25,
-      "formato": "Tarro",
-      "unidadesTotales": 0,
-      "tamañoUnidad": 0.4,
-      "formatoUnidad": "kg",
-      "pesoAproximado": true,
-      "sección": "Azúcar, caramelos y chocolate",
-      "subcategoria": "Cremas de untar",
-      "imagen": "https://prod-mercadona.imgix.net/images/55420c90e459fca270328179f39508b3.jpg?fit=crop&h=300&w=300",
-      "url": "https://tienda.mercadona.es/product/18787/crema-galleta-caramelizada-lotus-biscoff-tarro",
       "disponible": true
     },
     {
@@ -23655,8 +23591,8 @@
     {
       "productoId": "44399",
       "nombre": "Desodorante cobalt dry Rexona Men antitranspirante",
-      "precio": 2.25,
-      "precioReferencia": 1.125,
+      "precio": 2.9,
+      "precioReferencia": 1.45,
       "formato": "Spray",
       "unidadesTotales": 0,
       "tamañoUnidad": 0.2,
@@ -23799,8 +23735,8 @@
     {
       "productoId": "44398",
       "nombre": "Desodorante invisible black + white Rexona antimanchas",
-      "precio": 2.25,
-      "precioReferencia": 1.125,
+      "precio": 2.9,
+      "precioReferencia": 1.45,
       "formato": "Spray",
       "unidadesTotales": 0,
       "tamañoUnidad": 0.2,
@@ -23831,8 +23767,8 @@
     {
       "productoId": "44400",
       "nombre": "Desodorante invisible ice fresh Rexona Men antitranspirante y antimanchas",
-      "precio": 2.25,
-      "precioReferencia": 1.125,
+      "precio": 2.9,
+      "precioReferencia": 1.45,
       "formato": "Spray",
       "unidadesTotales": 0,
       "tamañoUnidad": 0.2,
@@ -23879,8 +23815,8 @@
     {
       "productoId": "35964",
       "nombre": "Desodorante original Dove antitranspirante",
-      "precio": 3.4,
-      "precioReferencia": 1.7,
+      "precio": 3.75,
+      "precioReferencia": 1.875,
       "formato": "Spray",
       "unidadesTotales": 0,
       "tamañoUnidad": 0.2,
@@ -24151,8 +24087,8 @@
     {
       "productoId": "35965",
       "nombre": "Desodorante roll-on original Dove antitranspirante",
-      "precio": 2.15,
-      "precioReferencia": 4.3,
+      "precio": 2.65,
+      "precioReferencia": 5.3,
       "formato": "Envase",
       "unidadesTotales": 0,
       "tamañoUnidad": 0.05,
@@ -33653,22 +33589,6 @@
       "disponible": true
     },
     {
-      "productoId": "18752",
-      "nombre": "Hojaldrada de crema La Muralla",
-      "precio": 0.22,
-      "precioReferencia": 4.9,
-      "formato": "Envase",
-      "unidadesTotales": 0,
-      "tamañoUnidad": 0.045,
-      "formatoUnidad": "kg",
-      "pesoAproximado": true,
-      "sección": "Panadería y pastelería",
-      "subcategoria": "Polvorones y mazapanes",
-      "imagen": "https://prod-mercadona.imgix.net/images/fceabcdd4105a5fa44c573125304e7e6.jpg?fit=crop&h=300&w=300",
-      "url": "https://tienda.mercadona.es/product/18752/hojaldrada-crema-muralla",
-      "disponible": true
-    },
-    {
       "productoId": "85795",
       "nombre": "Hojaldre cabello de Ángel Hacendado",
       "precio": 0.58,
@@ -33794,22 +33714,6 @@
       "subcategoria": "Aseo y cuidado",
       "imagen": "https://prod-mercadona.imgix.net/images/f29862bc2c2f87459f3d760d0abfa29c.jpeg?fit=crop&h=300&w=300",
       "url": "https://tienda.mercadona.es/product/13494/huesos-cuero-con-pollo-zanahoria-compy-perro-adulto-razas-medianas-grandes-paquete",
-      "disponible": true
-    },
-    {
-      "productoId": "36403",
-      "nombre": "Huesos de santo Hacendado",
-      "precio": 2.95,
-      "precioReferencia": 14.75,
-      "formato": "Paquete",
-      "unidadesTotales": 0,
-      "tamañoUnidad": 0.2,
-      "formatoUnidad": "kg",
-      "pesoAproximado": true,
-      "sección": "Panadería y pastelería",
-      "subcategoria": "Polvorones y mazapanes",
-      "imagen": "https://prod-mercadona.imgix.net/images/5c0b3a1a08f1028d4246f9719d72793c.jpg?fit=crop&h=300&w=300",
-      "url": "https://tienda.mercadona.es/product/36403/huesos-santo-hacendado-paquete",
       "disponible": true
     },
     {
@@ -35778,22 +35682,6 @@
       "subcategoria": "Laca de uñas",
       "imagen": "https://prod-mercadona.imgix.net/images/beccd559ee17da74978c5808c870409d.jpg?fit=crop&h=300&w=300",
       "url": "https://tienda.mercadona.es/product/35538/tratamiento-unas-base-brillo-deliplus-67",
-      "disponible": true
-    },
-    {
-      "productoId": "18390",
-      "nombre": "Laca de uñas color & queratina Deliplus 159 lavanda",
-      "precio": 2.5,
-      "precioReferencia": 2.5,
-      "formato": "ud.",
-      "unidadesTotales": 1,
-      "tamañoUnidad": 0.011,
-      "formatoUnidad": "l",
-      "pesoAproximado": true,
-      "sección": "Cuidado facial y corporal",
-      "subcategoria": "Laca de uñas",
-      "imagen": "https://prod-mercadona.imgix.net/images/6b26f7d5833ced0f1aeb6b802395a556.jpg?fit=crop&h=300&w=300",
-      "url": "https://tienda.mercadona.es/product/18390/laca-unas-color-queratina-deliplus-159-lavanda",
       "disponible": true
     },
     {
@@ -42311,8 +42199,8 @@
     {
       "productoId": "35840",
       "nombre": "Mayonesa Hellmann's",
-      "precio": 2.65,
-      "precioReferencia": 5.889,
+      "precio": 2.95,
+      "precioReferencia": 6.556,
       "formato": "Tarro",
       "unidadesTotales": 0,
       "tamañoUnidad": 0.45,
@@ -43538,22 +43426,6 @@
       "subcategoria": "Perfume y colonia mujer",
       "imagen": "https://prod-mercadona.imgix.net/images/f479cdf90d15c882f7f4bc46236fe7b5.jpg?fit=crop&h=300&w=300",
       "url": "https://tienda.mercadona.es/product/14948/mini-eau-parfum-mujer-flor-mayo-diamond-frasco",
-      "disponible": true
-    },
-    {
-      "productoId": "18197",
-      "nombre": "Mini eau de parfum mujer Red Velvet Flor de Mayo",
-      "precio": 3.3,
-      "precioReferencia": 7.334,
-      "formato": "Frasco",
-      "unidadesTotales": 0,
-      "tamañoUnidad": 0.045,
-      "formatoUnidad": "l",
-      "pesoAproximado": true,
-      "sección": "Cuidado facial y corporal",
-      "subcategoria": "Perfume y colonia mujer",
-      "imagen": "https://prod-mercadona.imgix.net/images/2debe9b57917bcd2fd0ce1f23fe8f4a8.jpg?fit=crop&h=300&w=300",
-      "url": "https://tienda.mercadona.es/product/18197/mini-eau-parfum-mujer-red-velvet-flor-mayo-frasco",
       "disponible": true
     },
     {
@@ -45890,22 +45762,6 @@
       "subcategoria": "Sombra de ojos",
       "imagen": "https://prod-mercadona.imgix.net/images/b3920f75333c79ee681615830d9577d8.jpg?fit=crop&h=300&w=300",
       "url": "https://tienda.mercadona.es/product/12196/paleta-sombras-ojos-deliplus-12-grises",
-      "disponible": true
-    },
-    {
-      "productoId": "4022",
-      "nombre": "Paletilla de cordero entera congelada",
-      "precio": 20.28,
-      "precioReferencia": 16.9,
-      "formato": "Pieza",
-      "unidadesTotales": 0,
-      "tamañoUnidad": 1.2,
-      "formatoUnidad": "kg",
-      "pesoAproximado": true,
-      "sección": "Congelados",
-      "subcategoria": "Carne",
-      "imagen": "https://prod-mercadona.imgix.net/images/213dc3db2d030741171e58b46f0fd2cb.jpg?fit=crop&h=300&w=300",
-      "url": "https://tienda.mercadona.es/product/4022/paletilla-cordero-entera-congelada-pieza",
       "disponible": true
     },
     {
@@ -50485,22 +50341,6 @@
       "disponible": true
     },
     {
-      "productoId": "3172",
-      "nombre": "Pera Limonera",
-      "precio": 0.61,
-      "precioReferencia": 2.8,
-      "formato": "Pieza",
-      "unidadesTotales": 0,
-      "tamañoUnidad": 0.217,
-      "formatoUnidad": "kg",
-      "pesoAproximado": true,
-      "sección": "Fruta y verdura",
-      "subcategoria": "Manzana y pera",
-      "imagen": "https://prod-mercadona.imgix.net/images/dfb3b85109390b0bb0aab4f838c5ba89.jpg?fit=crop&h=300&w=300",
-      "url": "https://tienda.mercadona.es/product/3172/pera-limonera-pieza",
-      "disponible": true
-    },
-    {
       "productoId": "14470",
       "nombre": "Peras Conferencia",
       "precio": 2.24,
@@ -53858,22 +53698,6 @@
       "subcategoria": "Polvos",
       "imagen": "https://prod-mercadona.imgix.net/images/4414d3b170a3989903e4bb5a59373d00.jpg?fit=crop&h=300&w=300",
       "url": "https://tienda.mercadona.es/product/21638/polvo-suelto-translucido-deliplus-con-acido-hialuronico-contiene-esponja",
-      "disponible": true
-    },
-    {
-      "productoId": "85708",
-      "nombre": "Polvorón de almendra La Muralla",
-      "precio": 0.22,
-      "precioReferencia": 4.9,
-      "formato": "Envase",
-      "unidadesTotales": 0,
-      "tamañoUnidad": 0.045,
-      "formatoUnidad": "kg",
-      "pesoAproximado": true,
-      "sección": "Panadería y pastelería",
-      "subcategoria": "Polvorones y mazapanes",
-      "imagen": "https://prod-mercadona.imgix.net/images/00958814b61cb861ce6291f5be119108.jpg?fit=crop&h=300&w=300",
-      "url": "https://tienda.mercadona.es/product/85708/polvoron-almendra-muralla",
       "disponible": true
     },
     {
@@ -60144,7 +59968,7 @@
       "pesoAproximado": true,
       "sección": "Panadería y pastelería",
       "subcategoria": "Bollería envasada",
-      "imagen": "https://prod-mercadona.imgix.net/images/8b0cc78315d96d2300bac835e17ad8ad.jpg?fit=crop&h=300&w=300",
+      "imagen": "https://prod-mercadona.imgix.net/images/8b0cc78315d96d2300bac835e17ad8ad.jpeg?fit=crop&h=300&w=300",
       "url": "https://tienda.mercadona.es/product/82900/rosegones-pasta-almendras-hacendado-paquete",
       "disponible": true
     },
@@ -61575,8 +61399,8 @@
     {
       "productoId": "35839",
       "nombre": "Salsa Original Ligeresa",
-      "precio": 2.15,
-      "precioReferencia": 5.059,
+      "precio": 2.5,
+      "precioReferencia": 5.883,
       "formato": "Tarro",
       "unidadesTotales": 0,
       "tamañoUnidad": 0.425,
@@ -61970,38 +61794,6 @@
       "subcategoria": "Insecticida eléctrico y otros",
       "imagen": "https://prod-mercadona.imgix.net/images/ff94badd7959f672946c3c482eba8e9b.jpg?fit=crop&h=300&w=300",
       "url": "https://tienda.mercadona.es/product/52468/bolsitas-antipolillas-ropa-limpia-bosque-verde-paquete",
-      "disponible": true
-    },
-    {
-      "productoId": "81100.2",
-      "nombre": "Sardina limpia sin cabeza",
-      "precio": 1.19,
-      "precioReferencia": 5.95,
-      "formato": "Granel",
-      "unidadesTotales": 0,
-      "tamañoUnidad": 0.2,
-      "formatoUnidad": "kg",
-      "pesoAproximado": true,
-      "sección": "Marisco y pescado",
-      "subcategoria": "Sardina",
-      "imagen": "https://prod-mercadona.imgix.net/images/2b65dea09c00f7ea0a265455ce20ff1a.jpg?fit=crop&h=300&w=300",
-      "url": "https://tienda.mercadona.es/product/81100.2/sardina-limpia-sin-cabeza-sin-tripa-granel",
-      "disponible": true
-    },
-    {
-      "productoId": "81100.1",
-      "nombre": "Sardina sin limpiar",
-      "precio": 1.19,
-      "precioReferencia": 5.95,
-      "formato": "Granel",
-      "unidadesTotales": 0,
-      "tamañoUnidad": 0.2,
-      "formatoUnidad": "kg",
-      "pesoAproximado": true,
-      "sección": "Marisco y pescado",
-      "subcategoria": "Sardina",
-      "imagen": "https://prod-mercadona.imgix.net/images/5b92b803a7932c1cd2ece3e80d11a853.jpg?fit=crop&h=300&w=300",
-      "url": "https://tienda.mercadona.es/product/81100.1/sardina-sin-limpiar-granel",
       "disponible": true
     },
     {
@@ -64546,22 +64338,6 @@
       "subcategoria": "Platos fríos",
       "imagen": "https://prod-mercadona.imgix.net/images/5b3d69558d76a35d8edf3243f7c60d5d.jpeg?fit=crop&h=300&w=300",
       "url": "https://tienda.mercadona.es/product/13233/surtido-sushi-bento-pequeno-contiene-2-nigiris-4-makis-2-uramakis-salsa-soja-salsa-wasabi-bandeja",
-      "disponible": true
-    },
-    {
-      "productoId": "15139",
-      "nombre": "Tabla de quesos franceses Hacendado",
-      "precio": 7.9,
-      "precioReferencia": 27.72,
-      "formato": "Bandeja",
-      "unidadesTotales": 0,
-      "tamañoUnidad": 0.285,
-      "formatoUnidad": "kg",
-      "pesoAproximado": true,
-      "sección": "Charcutería y quesos",
-      "subcategoria": "Queso curado",
-      "imagen": "https://prod-mercadona.imgix.net/images/7c570885220b533556be641b8ffdffe5.jpg?fit=crop&h=300&w=300",
-      "url": "https://tienda.mercadona.es/product/15139/tabla-quesos-franceses-hacendado-bandeja",
       "disponible": true
     },
     {
@@ -67429,22 +67205,6 @@
       "disponible": true
     },
     {
-      "productoId": "87700",
-      "nombre": "Tronco de Navidad de trufa congelado",
-      "precio": 7,
-      "precioReferencia": 13.462,
-      "formato": "raciones",
-      "unidadesTotales": 8,
-      "tamañoUnidad": 0.52,
-      "formatoUnidad": "kg",
-      "pesoAproximado": true,
-      "sección": "Panadería y pastelería",
-      "subcategoria": "Pastelería",
-      "imagen": "https://prod-mercadona.imgix.net/images/a6035effa9036aaa87f07c04e4a8d18d.jpg?fit=crop&h=300&w=300",
-      "url": "https://tienda.mercadona.es/product/87700/tronco-navidad-trufa-congelado",
-      "disponible": true
-    },
-    {
       "productoId": "2692",
       "nombre": "Trozo de vacuno para cocido",
       "precio": 4.53,
@@ -67749,22 +67509,6 @@
       "disponible": true
     },
     {
-      "productoId": "36127",
-      "nombre": "Turrón de chocolate blanco crujiente Hacendado",
-      "precio": 2,
-      "precioReferencia": 8,
-      "formato": "Tableta",
-      "unidadesTotales": 0,
-      "tamañoUnidad": 0.25,
-      "formatoUnidad": "kg",
-      "pesoAproximado": true,
-      "sección": "Azúcar, caramelos y chocolate",
-      "subcategoria": "Turrones",
-      "imagen": "https://prod-mercadona.imgix.net/images/1462b8640c92fe4b1c61bc2a81af533c.jpg?fit=crop&h=300&w=300",
-      "url": "https://tienda.mercadona.es/product/36127/turron-chocolate-blanco-crujiente-hacendado-tableta",
-      "disponible": true
-    },
-    {
       "productoId": "36313",
       "nombre": "Turrón de chocolate con almendras Hacendado",
       "precio": 2.7,
@@ -67874,22 +67618,6 @@
       "subcategoria": "Turrones",
       "imagen": "https://prod-mercadona.imgix.net/images/eb4a4d7f6fa8af00200f78781dde6080.jpg?fit=crop&h=300&w=300",
       "url": "https://tienda.mercadona.es/product/36334/turron-fruta-hacendado-tableta",
-      "disponible": true
-    },
-    {
-      "productoId": "36143",
-      "nombre": "Turrón de pistacho Hacendado",
-      "precio": 2.75,
-      "precioReferencia": 18.334,
-      "formato": "Tableta",
-      "unidadesTotales": 0,
-      "tamañoUnidad": 0.15,
-      "formatoUnidad": "kg",
-      "pesoAproximado": true,
-      "sección": "Azúcar, caramelos y chocolate",
-      "subcategoria": "Turrones",
-      "imagen": "https://prod-mercadona.imgix.net/images/d9f78d12d908e8c66cd8facd9b6174b2.jpg?fit=crop&h=300&w=300",
-      "url": "https://tienda.mercadona.es/product/36143/turron-pistacho-hacendado-tableta",
       "disponible": true
     },
     {
@@ -68629,22 +68357,6 @@
       "disponible": true
     },
     {
-      "productoId": "62306",
-      "nombre": "Vieira Hacendado ultracongelada",
-      "precio": 2.35,
-      "precioReferencia": 19.584,
-      "formato": "Pieza",
-      "unidadesTotales": 0,
-      "tamañoUnidad": 0.12,
-      "formatoUnidad": "kg",
-      "pesoAproximado": true,
-      "sección": "Marisco y pescado",
-      "subcategoria": "Marisco de concha",
-      "imagen": "https://prod-mercadona.imgix.net/images/856e2a64babd0aa370286f3e8d4c22c5.jpg?fit=crop&h=300&w=300",
-      "url": "https://tienda.mercadona.es/product/62306/vieira-hacendado-ultracongelada-pieza",
-      "disponible": true
-    },
-    {
       "productoId": "26496",
       "nombre": "Vinagre balsámico de Módena Hacendado",
       "precio": 2.3,
@@ -69344,7 +69056,7 @@
       "pesoAproximado": true,
       "sección": "Bodega",
       "subcategoria": "Rioja",
-      "imagen": "https://prod-mercadona.imgix.net/images/ace1a195c2cb342f4cd12685947fe903.jpg?fit=crop&h=300&w=300",
+      "imagen": "https://prod-mercadona.imgix.net/images/0de7c8293e3d33df795ce88d463b8774.jpg?fit=crop&h=300&w=300",
       "url": "https://tienda.mercadona.es/product/66320/vino-tinto-do-rioja-coto-crianza-botella",
       "disponible": true
     },
