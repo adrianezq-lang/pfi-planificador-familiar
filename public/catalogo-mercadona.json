@@ -1,8 +1,8 @@
 {
-  "actualizado": "2026-12-24T12:29:12.659Z",
+  "actualizado": "2026-12-25T12:14:40.813Z",
   "codigoPostal": "48950",
   "almacen": "4293",
-  "totalProductos": 4419,
+  "totalProductos": 4418,
   "productos": [
     {
       "productoId": "40339",
@@ -8805,6 +8805,22 @@
       "disponible": true
     },
     {
+      "productoId": "18744",
+      "nombre": "Berlina rellena de crema de turrón con cobertura glaseada y trozos de almendra",
+      "precio": 1,
+      "precioReferencia": 10.527,
+      "formato": "Pieza",
+      "unidadesTotales": 0,
+      "tamañoUnidad": 0.095,
+      "formatoUnidad": "kg",
+      "pesoAproximado": true,
+      "sección": "Panadería y pastelería",
+      "subcategoria": "Bollería dulce",
+      "imagen": "https://prod-mercadona.imgix.net/images/df72657e309700c8aab89cf8917424ab.jpg?fit=crop&h=300&w=300",
+      "url": "https://tienda.mercadona.es/product/18744/berlina-con-cobertura-glaseada-trozos-almendra-rellena-crema-turron-pieza",
+      "disponible": true
+    },
+    {
       "productoId": "18593",
       "nombre": "Biberón 150 ml tetina silicona flujo lento anticólicos Deliplus +0 meses",
       "precio": 3.8,
@@ -10256,7 +10272,7 @@
       "pesoAproximado": true,
       "sección": "Marisco y pescado",
       "subcategoria": "Salazones",
-      "imagen": "https://prod-mercadona.imgix.net/images/a684e4c575e2e7a19c068b579afa2dc0.jpeg?fit=crop&h=300&w=300",
+      "imagen": "https://prod-mercadona.imgix.net/images/2d7d1f1b22c8b8d83ebaa56c1249d588.jpg?fit=crop&h=300&w=300",
       "url": "https://tienda.mercadona.es/product/52451/boquerones-alinados-hacendado-bandeja",
       "disponible": true
     },
@@ -25013,22 +25029,6 @@
       "disponible": true
     },
     {
-      "productoId": "18196",
-      "nombre": "Eau de parfum hombre Orion My Soul",
-      "precio": 15,
-      "precioReferencia": 15,
-      "formato": "Frasco",
-      "unidadesTotales": 0,
-      "tamañoUnidad": 0.1,
-      "formatoUnidad": "l",
-      "pesoAproximado": true,
-      "sección": "Cuidado facial y corporal",
-      "subcategoria": "Perfume y colonia hombre",
-      "imagen": "https://prod-mercadona.imgix.net/images/fbe00872992d125f24344b31267da68b.jpg?fit=crop&h=300&w=300",
-      "url": "https://tienda.mercadona.es/product/18196/eau-parfum-hombre-orion-my-soul-frasco",
-      "disponible": true
-    },
-    {
       "productoId": "19952",
       "nombre": "Eau de parfum hombre Quartz My Soul",
       "precio": 13,
@@ -28480,7 +28480,7 @@
       "pesoAproximado": true,
       "sección": "Marisco y pescado",
       "subcategoria": "Ahumados",
-      "imagen": "https://prod-mercadona.imgix.net/images/10f4e6e466e471beb3bfd594e6fb48c8.jpg?fit=crop&h=300&w=300",
+      "imagen": "https://prod-mercadona.imgix.net/images/859d6865cc26a9b79e3a742a938f101a.jpg?fit=crop&h=300&w=300",
       "url": "https://tienda.mercadona.es/product/18436/filetes-sardina-ahumada-hacendado-aceite-girasol-bandeja",
       "disponible": true
     },
@@ -39074,22 +39074,6 @@
       "subcategoria": "After shave",
       "imagen": "https://prod-mercadona.imgix.net/images/7c82bef5ca25b90264eb204ff34e4834.jpg?fit=crop&h=300&w=300",
       "url": "https://tienda.mercadona.es/product/18187/lote-corporal-nivea-men",
-      "disponible": true
-    },
-    {
-      "productoId": "18822",
-      "nombre": "Lote facial mujer Deliplus tratamiento intensivo de jalea real, NAD+ y colágeno",
-      "precio": 7.5,
-      "precioReferencia": 7.5,
-      "formato": "Caja",
-      "unidadesTotales": 0,
-      "tamañoUnidad": 1,
-      "formatoUnidad": "ud",
-      "pesoAproximado": true,
-      "sección": "Cuidado facial y corporal",
-      "subcategoria": "Sérum y ampollas",
-      "imagen": "https://prod-mercadona.imgix.net/images/abe236e9691052c67418096c43687474.jpg?fit=crop&h=300&w=300",
-      "url": "https://tienda.mercadona.es/product/18822/lote-facial-mujer-deliplus-tratamiento-intensivo-jalea-real-colageno-caja",
       "disponible": true
     },
     {
