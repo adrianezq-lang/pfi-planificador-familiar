@@ -1,8 +1,8 @@
 {
-  "actualizado": "2026-12-25T12:14:40.813Z",
+  "actualizado": "2026-12-26T11:42:11.712Z",
   "codigoPostal": "48950",
   "almacen": "4293",
-  "totalProductos": 4418,
+  "totalProductos": 4417,
   "productos": [
     {
       "productoId": "40339",
@@ -20485,6 +20485,22 @@
       "disponible": true
     },
     {
+      "productoId": "86352",
+      "nombre": "Compresa normal Evax Cottonlike con alas",
+      "precio": 3.85,
+      "precioReferencia": 0.121,
+      "formato": "Paquete",
+      "unidadesTotales": 32,
+      "tamañoUnidad": 1,
+      "formatoUnidad": "ud",
+      "pesoAproximado": true,
+      "sección": "Cuidado facial y corporal",
+      "subcategoria": "Compresas",
+      "imagen": "https://prod-mercadona.imgix.net/images/5a80404bcaef11fa213fcc367f6cef84.jpg?fit=crop&h=300&w=300",
+      "url": "https://tienda.mercadona.es/product/86352/compresa-con-alas-normal-evax-cotton-like-fresh-paquete",
+      "disponible": true
+    },
+    {
       "productoId": "16293",
       "nombre": "Compresa normal Evax Cottonlike sin alas",
       "precio": 3.9,
@@ -21890,6 +21906,22 @@
       "subcategoria": "Crema manos",
       "imagen": "https://prod-mercadona.imgix.net/images/a086654477e99eb9d9b5076f63366728.jpg?fit=crop&h=300&w=300",
       "url": "https://tienda.mercadona.es/product/74102/crema-manos-cara-cuerpo-nivea-soft-hidratante-intensiva-bote",
+      "disponible": true
+    },
+    {
+      "productoId": "8447",
+      "nombre": "Crema de marisco Hacendado",
+      "precio": 2,
+      "precioReferencia": 4,
+      "formato": "Brik",
+      "unidadesTotales": 0,
+      "tamañoUnidad": 0.5,
+      "formatoUnidad": "l",
+      "pesoAproximado": true,
+      "sección": "Conservas, caldos y cremas",
+      "subcategoria": "Cremas y puré",
+      "imagen": "https://prod-mercadona.imgix.net/images/0d8342773ae2a6bae230564c9ea13e55.jpg?fit=crop&h=300&w=300",
+      "url": "https://tienda.mercadona.es/product/8447/crema-marisco-hacendado-brick",
       "disponible": true
     },
     {
@@ -31863,8 +31895,8 @@
     {
       "productoId": "28775",
       "nombre": "Ginebra London Dry Gin Tanqueray",
-      "precio": 12.95,
-      "precioReferencia": 18.5,
+      "precio": 13.5,
+      "precioReferencia": 19.286,
       "formato": "Botella",
       "unidadesTotales": 0,
       "tamañoUnidad": 0.7,
@@ -33719,8 +33751,8 @@
     {
       "productoId": "87102",
       "nombre": "Huevo hilado",
-      "precio": 3.6,
-      "precioReferencia": 36,
+      "precio": 2.9,
+      "precioReferencia": 29,
       "formato": "Paquete",
       "unidadesTotales": 0,
       "tamañoUnidad": 0.1,
@@ -34850,22 +34882,6 @@
       "subcategoria": "Jamón serrano",
       "imagen": "https://prod-mercadona.imgix.net/images/984e3962a32d0374118407f2d7edef07.jpg?fit=crop&h=300&w=300",
       "url": "https://tienda.mercadona.es/product/8487/jamon-cebo-iberico-cortado-cuchillo-envasado-vacio-paquete",
-      "disponible": true
-    },
-    {
-      "productoId": "53523",
-      "nombre": "Jamón de pato curado Martiko lonchas",
-      "precio": 3,
-      "precioReferencia": 60,
-      "formato": "Paquete",
-      "unidadesTotales": 0,
-      "tamañoUnidad": 0.05,
-      "formatoUnidad": "kg",
-      "pesoAproximado": true,
-      "sección": "Charcutería y quesos",
-      "subcategoria": "Jamón serrano",
-      "imagen": "https://prod-mercadona.imgix.net/images/9eb89f60ce724722959cdac01b4b9130.jpg?fit=crop&h=300&w=300",
-      "url": "https://tienda.mercadona.es/product/53523/jamon-pato-curado-martiko-lonchas-paquete",
       "disponible": true
     },
     {
@@ -39282,22 +39298,6 @@
       "subcategoria": "Colonia infantil",
       "imagen": "https://prod-mercadona.imgix.net/images/0e718b9ed088f981ebe90a2b9a11d1e5.jpg?fit=crop&h=300&w=300",
       "url": "https://tienda.mercadona.es/product/18188/lote-infantil-granja-caja",
-      "disponible": true
-    },
-    {
-      "productoId": "18192",
-      "nombre": "Lote infantil maquillaje Color Up! Magic Makeup",
-      "precio": 12,
-      "precioReferencia": 12,
-      "formato": "Caja",
-      "unidadesTotales": 0,
-      "tamañoUnidad": 1,
-      "formatoUnidad": "ud",
-      "pesoAproximado": true,
-      "sección": "Cuidado facial y corporal",
-      "subcategoria": "Colonia infantil",
-      "imagen": "https://prod-mercadona.imgix.net/images/efa6f082885e2c1ab314cb32f93e16b1.jpg?fit=crop&h=300&w=300",
-      "url": "https://tienda.mercadona.es/product/18192/lote-infantil-maquillaje-color-up-magic-makeup-caja",
       "disponible": true
     },
     {
@@ -44279,8 +44279,8 @@
     {
       "productoId": "15984",
       "nombre": "Mousse de carne gato adulto Delikuit",
-      "precio": 2,
-      "precioReferencia": 5.883,
+      "precio": 1.95,
+      "precioReferencia": 5.736,
       "formato": "Tarrina",
       "unidadesTotales": 4,
       "tamañoUnidad": 0.34,
@@ -44359,8 +44359,8 @@
     {
       "productoId": "15985",
       "nombre": "Mousse de pescado gato adulto Delikuit",
-      "precio": 2,
-      "precioReferencia": 5.883,
+      "precio": 1.95,
+      "precioReferencia": 5.736,
       "formato": "Tarrina",
       "unidadesTotales": 4,
       "tamañoUnidad": 0.34,
@@ -50658,22 +50658,6 @@
       "subcategoria": "Perfilador de ojos",
       "imagen": "https://prod-mercadona.imgix.net/images/3a1d60836046606f93b70275dddbfe45.jpg?fit=crop&h=300&w=300",
       "url": "https://tienda.mercadona.es/product/52805/perfilador-ojos-deliplus-02-marron",
-      "disponible": true
-    },
-    {
-      "productoId": "17476",
-      "nombre": "Perfilador de ojos Eyeliner Multicromático Long Lasting Deliplus 02 verde",
-      "precio": 4,
-      "precioReferencia": 4,
-      "formato": "Envase",
-      "unidadesTotales": 0,
-      "tamañoUnidad": 1,
-      "formatoUnidad": "ud",
-      "pesoAproximado": true,
-      "sección": "Maquillaje",
-      "subcategoria": "Perfilador de ojos",
-      "imagen": "https://prod-mercadona.imgix.net/images/b0eb7a83003788f3f579776d5cf6fc5e.jpg?fit=crop&h=300&w=300",
-      "url": "https://tienda.mercadona.es/product/17476/perfilador-ojos-eyeliner-multicromatico-long-lasting-deliplus-02-verde",
       "disponible": true
     },
     {
@@ -67815,8 +67799,8 @@
     {
       "productoId": "86351",
       "nombre": "Vasos decoración Navidad Bosque Verde reutilizables",
-      "precio": 2.25,
-      "precioReferencia": 0.225,
+      "precio": 1.8,
+      "precioReferencia": 0.18,
       "formato": "Paquete",
       "unidadesTotales": 0,
       "tamañoUnidad": 10,
@@ -69527,8 +69511,8 @@
     {
       "productoId": "28604",
       "nombre": "Whisky escocés Ballantine's",
-      "precio": 12.95,
-      "precioReferencia": 18.5,
+      "precio": 12.5,
+      "precioReferencia": 17.858,
       "formato": "Botella",
       "unidadesTotales": 0,
       "tamañoUnidad": 0.7,
